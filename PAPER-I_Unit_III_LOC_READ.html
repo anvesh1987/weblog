@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Unit III &ndash; Discharge of Contracts | Paper I: Law of Contract &ndash; I | Anvesh Kumar Aavula</title>
+  <meta name="description" content="Detailed, unit-wise and topic-wise notes for Paper I: Law of Contract - I, LLB Semester I, Palamuru University, with definitions, essentials and leading case law.">
+  <meta name="keywords" content="LLB, Law of Contract, Palamuru University, Semester I, Contract Act 1872, Notes">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <style>
+  :root {
+    --bg: #0f1117;
+    --card: #171a23;
+    --row-hover: #1f2330;
+    --border: #262b3a;
+    --text: #eef0f5;
+    --muted: #9aa1b4;
+    --accent1: #6c8cff;
+    --accent2: #c792ea;
+    --accent3: #4dd4ac;
+    --accent4: #ffd166;
+  }
+  * { box-sizing: border-box; }
+
+  .llb-page {
+    background: var(--bg);
+    color: var(--text);
+    padding: 40px 0 80px;
+    min-height: 100vh;
+  }
+  .llb-header { text-align: center; margin-bottom: 10px; }
+  .llb-header h2 { color: var(--text); font-weight: 800; font-size: 2rem; }
+  .llb-header p { color: var(--muted); font-size: .95rem; font-style: italic; margin-top: 8px; }
+
+  .paper-meta {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: .82rem;
+    color: var(--muted);
+  }
+  .paper-meta span {
+    display: inline-block;
+    padding: 5px 14px;
+    border-radius: 999px;
+    background: rgba(199,146,234,.12);
+    border: 1px solid rgba(199,146,234,.25);
+    color: var(--accent2);
+    font-weight: 700;
+    margin: 0 4px;
+  }
+
+  /* Unit-level jump legend */
+  .unit-legend {
+    display: flex; flex-wrap: wrap; gap: 10px;
+    justify-content: center; margin-bottom: 40px;
+  }
+  .unit-legend a {
+    text-decoration: none; padding: 7px 16px; border-radius: 999px;
+    font-size: .8rem; font-weight: 700; color: var(--accent1);
+    background: rgba(108,140,255,.12); border: 1px solid rgba(108,140,255,.25);
+    transition: background .15s ease;
+  }
+  .unit-legend a:hover { background: rgba(108,140,255,.22); }
+
+  .unit-block { margin-bottom: 48px; scroll-margin-top: 150px; }
+  .unit-title {
+    color: var(--accent1); font-weight: 800; font-size: 1.25rem;
+    margin-bottom: 16px; padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  /* Topic-level jump pills within a unit */
+  .topic-legend {
+    display: flex; flex-wrap: wrap; gap: 8px;
+    margin-bottom: 20px;
+  }
+  .topic-legend a {
+    text-decoration: none; padding: 5px 12px; border-radius: 8px;
+    font-size: .74rem; font-weight: 600; color: var(--muted);
+    background: var(--card); border: 1px solid var(--border);
+    transition: all .15s ease;
+  }
+  .topic-legend a:hover { color: var(--accent3); border-color: rgba(77,212,172,.35); }
+
+  details.topic-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    margin-bottom: 12px;
+    overflow: hidden;
+    scroll-margin-top: 150px;
+    box-shadow: 0 6px 20px rgba(0,0,0,.18);
+  }
+  details.topic-card > summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 14px 20px;
+    font-weight: 700;
+    font-size: .95rem;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: background .15s ease;
+  }
+  details.topic-card > summary::-webkit-details-marker { display: none; }
+  details.topic-card > summary:hover { background: var(--row-hover); }
+  .t-num {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 26px; height: 26px; border-radius: 50%;
+    background: rgba(255,209,102,.15); color: var(--accent4);
+    font-size: .78rem; font-weight: 800; flex-shrink: 0;
+  }
+  details.topic-card[open] > summary {
+    border-bottom: 1px solid var(--border);
+    background: rgba(255,255,255,.02);
+  }
+
+  .topic-body { padding: 4px 22px 20px 58px; font-size: .87rem; line-height: 1.75; }
+  .topic-body p { margin: 0 0 12px; }
+  .topic-body p:last-child { margin-bottom: 0; }
+  .topic-body ul, .topic-body ol { margin: 0 0 12px 20px; padding: 0; }
+  .topic-body li { margin-bottom: 8px; }
+  .topic-body strong { color: var(--accent4); }
+  .topic-body em { color: var(--accent3); font-style: italic; }
+  .topic-body hr { display: none; }
+
+  .readings-block {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px 26px;
+    margin-top: 20px;
+  }
+  .readings-block h3 {
+    font-size: .8rem; text-transform: uppercase; letter-spacing: .6px;
+    color: var(--muted); font-weight: 700; margin: 0 0 14px;
+  }
+  .readings-block ol { margin: 0; padding-left: 20px; }
+  .readings-block li { font-size: .85rem; line-height: 1.7; color: var(--text); margin-bottom: 6px; }
+  .readings-block em { color: var(--muted); }
+
+  @media (max-width: 700px) {
+    .llb-page { padding: 110px 0 60px; }
+    .llb-header h2 { font-size: 1.4rem; }
+    .topic-body { padding: 4px 16px 18px 16px; }
+    details.topic-card > summary { padding: 12px 14px; font-size: .88rem; }
+  }
+  
+.toolbar{position:sticky;top:68px;z-index:20;display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:center;background:rgba(15,17,23,.92);backdrop-filter:blur(8px);padding:10px 12px;border-bottom:1px solid var(--border);margin:0 -12px 24px}
+.toolbar input{flex:1;min-width:180px;max-width:320px;background:var(--card);border:1px solid var(--border);color:var(--text);border-radius:999px;padding:7px 16px;font-size:.85rem;outline:none}.toolbar input:focus{border-color:var(--accent1)}
+.toolbar button{background:var(--card);border:1px solid var(--border);color:var(--muted);border-radius:999px;padding:7px 14px;font-size:.78rem;font-weight:700;cursor:pointer}.toolbar button:hover{color:var(--accent3);border-color:var(--accent3)}
+.llb-page{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}details.topic-card>summary:after{content:"+";margin-left:auto;color:var(--muted);font-size:1.2rem}details.topic-card[open]>summary:after{content:"–"}
+.topic-body h4{font-size:.9rem;color:var(--accent1);margin:18px 0 6px}.topic-body p.case{margin:0 0 8px;padding-left:12px;border-left:3px solid var(--accent2)}.topic-body p.lbl{color:var(--accent4);font-weight:700;margin:12px 0 4px}.topic-body p.ans{color:var(--accent3)}
+.topic-body{padding-left:22px}.tw{overflow-x:auto;margin:8px 0 14px}.topic-body table{width:100%;border-collapse:collapse;font-size:.82rem}.topic-body th,.topic-body td{border:1px solid var(--border);padding:7px 10px;text-align:left;vertical-align:top}.topic-body th{background:rgba(108,140,255,.14);color:var(--accent1)}
+.mcq-bar{display:flex;justify-content:space-between;margin-bottom:12px;font-weight:700}.mcq{border:1px solid var(--border);border-radius:10px;padding:10px 14px;margin-bottom:10px}.mq{font-weight:700;margin:0 0 6px!important}.qn{color:var(--accent4);margin-right:8px}
+.reveal,.mcq-reset{background:transparent;border:1px solid var(--border);color:var(--text);border-radius:8px;padding:4px 12px;cursor:pointer;font:inherit;font-size:.8rem}.reveal:hover{border-color:var(--accent3)}.mx{margin-top:8px;color:var(--accent3)}
+.hide{display:none!important}.pbar{position:fixed;left:0;top:0;height:3px;background:linear-gradient(90deg,var(--accent1),var(--accent3));width:0;z-index:1000}
+@media(max-width:700px){.topic-body{padding:4px 14px 16px}}
+</style>
+
+</head>
+
+<body class="index-page">
+
+   <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+	  <img src="assets/img/Anvesh Kumar Aavula.PNG" alt=""> 
+        <h1 class="sitename">@Anvesh</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html#hero">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+		 <li><a href="index.html#services">LLB - Bachelor of Legislative Law</a></li>
+		   		  <li class="dropdown"><a href="#"><span>LLB Notes</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+		  <ul>
+		   <!--<li><a href="#services2">First Year - Semester I</a></li> -->
+		     		     <li class="dropdown"><a href="#"><span>First Year - Semester I</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                 <ul>
+                  <li><a href="index.html#services2">1) LLB Notes - 5 Subjects</a></li>
+				   <li><a href="Bare_Acts_List_LLB_Syllabus_Links.html">2) LLB - Bare Acts</a></li>
+                  <li><a href="index.html#qpapers">3) Previous Question Papers</a></li>
+				  <li><a href="index.html#services3">4) Important Questions Unit Wise</a></li>
+                  <!--<li><a href="#">Deep Dropdown 3</a></li>
+                  <li><a href="#">Deep Dropdown 4</a></li>
+                  <li><a href="#">Deep Dropdown 5</a></li> -->
+                </ul>
+              </li>
+		   </ul>
+		   </li>
+		  		  
+				<!--  <li class="dropdown"><a href="#"><span>LLB - Bachelor of Legislative Law</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+               <li><a href="LLB_Syllabus_Semesterwise.html">LLB - Syllabus Semester Wise</a></li>
+             
+              <li><a href="LLB_Syllabus_Subjectwise_Table_Readings.html">LLB - Subject Wise Suggested Case Laws</a></li>
+			  <li><a href="LLB_Sem1_TimeTable.html">LLB - Semester I Time Table</a></li>
+			  <!--  <li><a href="LLB_Syllabus_Semesterwise.html">LLB - Bachelor of Legislative Law</a></li> -->
+			  <!-- <li class="dropdown"><a href="#"><span>Java Programming</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                 <ul>
+                  <li><a href="#">Deep Dropdown 1</a></li>
+                  <li><a href="#">Deep Dropdown 2</a></li>
+                  <li><a href="#">Deep Dropdown 3</a></li>
+                  <li><a href="#">Deep Dropdown 4</a></li>
+                  <li><a href="#">Deep Dropdown 5</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Dropdown 3</a></li>
+              <li><a href="#">Dropdown 4</a></li>
+            </ul>
+          </li> -->
+          <li><a href="index.html#resume">Resume</a></li>
+          <li><a href="index.html#portfolio">Portfolio</a></li>
+		  
+          <li class="dropdown"><a href="#"><span>B.Tech Subjects</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="Blockchain-Technology-Proj/Blockchain_HomePage.html">Blockchain Technology</a></li>
+              <li><a href="Java-Programming-Proj/JavaProgramming_HomePage.html">Java Programming</a></li>
+              <!--<li><a href="LLB_Syllabus_Semesterwise.html">LLB - Bachelor of Legislative Law</a></li>
+              <li><a href="LLB_Syllabus_Subjectwise_Table_Readings.html">LLB - Readings &amp; Case Laws</a></li> -->
+            </ul>
+          </li>
+		 
+        <!--   <li><a href="index.html#services">Services</a></li> -->
+          <li><a href="index.html#contact">Contact</a></li>
+ <!-- <li><a href="#calendar-check">Calendar</a></li> -->
+         <!-- <<li><a href="LLB_Syllabus_Subjectwise_Table_Readings.html" class="active">LLB - Readings &amp; Case Laws</a></li> -->
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted" href="index.html#calendar-check">Holidays Calendar</a>
+
+    </div>
+  </header>
+
+  <main class="main">
+<div class="pbar"></div>
+<section class="llb-page"><div class="container" style="max-width:900px;margin:0 auto;padding:0 16px"><div class="llb-header"><h2>Paper I: Law of Contract – I</h2><p>Unit III – Discharge of Contracts · Complete LL.B. Study Material<br>Palamuru University, Mahabubnagar</p></div><div class="paper-meta"><span>Unit III</span><span>Ss. 37–75 · Indian Contract Act, 1872</span></div><div class="toolbar"><input id="q" type="search" placeholder="Search topics, sections, cases…"><button data-all="1">Expand all</button><button data-all="0">Collapse all</button></div><div class="unit-legend"><a href="#g0">Detailed Topic-Wise Notes</a><a href="#g1">PART A – 2-Mark Questions</a><a href="#g2">PART B – 5-Mark Questions</a><a href="#g3">PART C – 15-Mark Questions</a><a href="#g4">Practice MCQs</a><a href="#g5">Fill in the Blanks</a></div><div class="unit-block" id="g0"><h3 class="unit-title">Detailed Topic-Wise Notes</h3><details class="topic-card" id="g0-t1" open><summary><span class="t-num">1</span>Discharge of Contract – Meaning &amp; Modes</summary><div class="topic-body"><p>Discharge = termination of contractual obligations; parties are released, subject to accrued rights.</p><div class="tw"><table><thead><tr><th>Mode</th><th>Section</th></tr></thead><tbody><tr><td>Performance</td><td>37–38</td></tr><tr><td>Mutual agreement (novation, rescission, alteration, remission)</td><td>62–63</td></tr><tr><td>Impossibility / frustration</td><td>56</td></tr><tr><td>Breach</td><td>39, 73–75</td></tr><tr><td>Operation of law (death in personal contracts, insolvency, material alteration, merger)</td><td>—</td></tr></tbody></table></div></div></details><details class="topic-card" id="g0-t2"><summary><span class="t-num">2</span>Discharge by Performance – Ss. 37–41, 46–50</summary><div class="topic-body"><p><b>S. 37:</b> parties must perform or offer to perform unless excused; legal representatives bound on death. <b>Actual performance</b> – complete fulfilment; <b>attempted performance (tender)</b> – s. 38.</p><h4>Essentials of valid tender (s. 38)</h4><ol><li>Unconditional</li><li>Proper time and place</li><li>Whole obligation</li><li>Reasonable opportunity to inspect goods</li></ol><p><b>S. 40:</b> personal performance where skill/choice intended; <b>s. 41:</b> acceptance from a third person bars suit against promisor. <b>Ss. 46–50:</b> time, place, manner.</p><h4>Startup v. Macdonald (1843)</h4><p class="case">Tender must be at proper time (reasonable hour on last day).</p><h4>Hoenig v. Isaacs (1952)</h4><p class="case">Substantial performance – price recoverable less defects.</p><h4>Cutter v. Powell (1795)</h4><p class="case">Entire contract – no payment without complete performance (subject to exceptions).</p></div></details><details class="topic-card" id="g0-t3"><summary><span class="t-num">3</span>Appropriation of Payments – Ss. 59–61</summary><div class="topic-body"><div class="tw"><table><thead><tr><th>Section</th><th>Rule</th></tr></thead><tbody><tr><td>59</td><td>Debtor indicates debt – creditor must follow</td></tr><tr><td>60</td><td>No indication – creditor may apply to any lawful debt due (even time-barred)</td></tr><tr><td>61</td><td>Neither appropriates – earliest debt first; equal debts proportionately</td></tr></tbody></table></div><p><i>Example:</i> A owes B Rs 10,000 (loan) and Rs 20,000 (goods). A pays Rs 10,000 “towards loan” – s. 59 applies.</p><h4>Cory Bros v. Turkish Steamship Mecca (1897)</h4><p class="case">Debtor’s right must be exercised at/before payment; otherwise creditor’s right.</p></div></details><details class="topic-card" id="g0-t4"><summary><span class="t-num">4</span>Performance by Joint Promisors – Ss. 42–45</summary><div class="topic-body"><div class="tw"><table><thead><tr><th>Section</th><th>Rule</th></tr></thead><tbody><tr><td>42</td><td>Joint promisors must perform jointly; on death, legal representatives with survivors</td></tr><tr><td>43</td><td>Promisee may compel any one to perform whole; right of equal contribution; loss from defaulter shared equally</td></tr><tr><td>44</td><td>Release of one does not discharge others</td></tr><tr><td>45</td><td>Devolution of joint rights</td></tr></tbody></table></div><p><i>Example:</i> A, B, C jointly promise D Rs 60,000. D may compel A to pay all; A claims Rs 20,000 each from B and C.</p></div></details><details class="topic-card" id="g0-t5"><summary><span class="t-num">5</span>Novation, Rescission, Alteration – S. 62</summary><div class="topic-body"><p>New contract substituted, or old rescinded/altered – original need not be performed.</p><ol><li>Existing valid contract</li><li>Mutual consent of all parties affected</li><li>New valid contract with consideration</li><li>Intention to discharge old contract</li></ol><h4>Scarf v. Jardine (1882)</h4><p class="case">Creditor’s election to accept new debtor/firm discharges old liability.</p><h4>Lata Construction v. Rameshchandra Shah (2000, SC)</h4><p class="case">Novation needs complete substitution; intention essential.</p><div class="tw"><table><thead><tr><th>Novation</th><th>Alteration</th></tr></thead><tbody><tr><td>New contract replaces old</td><td>Old contract modified</td></tr><tr><td>May change parties</td><td>Usually changes terms</td></tr></tbody></table></div></div></details><details class="topic-card" id="g0-t6"><summary><span class="t-num">6</span>Remission – S. 63</summary><div class="topic-body"><p>Promisee may dispense with or remit performance wholly/partly, extend time, or accept any satisfaction – <b>no fresh consideration required</b>.</p><p><i>Example:</i> A owes B Rs 50,000; B accepts Rs 35,000 in full satisfaction – balance discharged.</p><h4>Kapurchand Godha v. Mir Nawab Himayatali Khan (1963, SC)</h4><p class="case">Accepting lesser/other satisfaction under s. 63.</p><p>Contrast English rule: <i>Pinnel’s Case</i> / <i>Foakes v. Beer</i> – part payment is not good consideration.</p></div></details><details class="topic-card" id="g0-t7"><summary><span class="t-num">7</span>Accord and Satisfaction</summary><div class="topic-body"><p><b>Accord</b> = agreement to accept different performance; <b>satisfaction</b> = performance of that agreement. Executed accord discharges the original claim.</p><div class="tw"><table><thead><tr><th>Novation</th><th>Accord &amp; satisfaction</th><th>Remission</th></tr></thead><tbody><tr><td>S. 62; new contract</td><td>Ss. 62–63; settle by agreed alternative</td><td>S. 63; promisee alone</td></tr><tr><td>Needs all parties</td><td>Both agree</td><td>Promisee waives</td></tr></tbody></table></div></div></details><details class="topic-card" id="g0-t8"><summary><span class="t-num">8</span>Impossibility &amp; Frustration – S. 56</summary><div class="topic-body"><ol><li>Para 1: agreement to do an act impossible in itself – void</li><li>Para 2: contract becomes void when act becomes impossible/unlawful by an event the promisor could not prevent</li><li>Para 3: promisor who knew (or could have known) of impossibility compensates promisee</li></ol><h4>Grounds</h4><ul><li>Destruction of subject matter</li><li>Death/incapacity (personal contracts)</li><li>Change in law / government prohibition</li><li>War</li><li>Failure of foundation</li></ul><h4>Not frustration</h4><ul><li>Mere increase in cost</li><li>Commercial hardship</li><li>Self-induced impossibility</li><li>Risk allocated by contract / force majeure clause</li></ul><p><b>Effect:</b> contract void; <b>s. 65</b> restitution.</p><h4>Taylor v. Caldwell (1863)</h4><p class="case">Music hall burnt – contract discharged.</p><h4>Krell v. Henry (1903)</h4><p class="case">Coronation procession cancelled – foundation failed.</p><h4>Satyabrata Ghose v. Mugneeram Bangur (1954, SC)</h4><p class="case">S. 56 is positive law; “impossible” includes practical impossibility; temporary requisition did not frustrate.</p><h4>Alopi Parshad v. Union of India (1960, SC)</h4><p class="case">Increased cost ≠ frustration.</p><h4>Naihati Jute Mills v. Khyaliram Jagannath (1968, SC)</h4><p class="case">Frustration judged from terms and foundation of contract.</p><h4>Energy Watchdog v. CERC (2017, SC)</h4><p class="case">Fuel price rise not frustration; force majeure clause governs.</p></div></details><details class="topic-card" id="g0-t9"><summary><span class="t-num">9</span>Restitution – S. 65</summary><div class="topic-body"><p>A person who has received an advantage under an agreement discovered void, or a contract that becomes void, must restore it or compensate.</p><h4>Kuju Collieries v. Jharkhand Mines (1974, SC)</h4><p class="case">S. 65 not automatically applicable to every void transaction.</p></div></details><details class="topic-card" id="g0-t10"><summary><span class="t-num">10</span>Discharge by Breach – Anticipatory (S. 39) &amp; Actual</summary><div class="topic-body"><div class="tw"><table><thead><tr><th>Basis</th><th>Anticipatory</th><th>Actual</th></tr></thead><tbody><tr><td>Time</td><td>Before due date</td><td>On/during performance</td></tr><tr><td>Section</td><td>39</td><td>39, 73–75</td></tr><tr><td>Right</td><td>Sue at once or wait</td><td>Damages/other remedies</td></tr><tr><td>Case</td><td>Hochster v. De La Tour</td><td>Hadley v. Baxendale</td></tr></tbody></table></div><p><b>S. 39:</b> refusal or disablement from performing in entirety – promisee may end contract unless he signified acquiescence. Forms: express and implied repudiation.</p><h4>Hochster v. De La Tour (1853)</h4><p class="case">Courier dismissed before start date – immediate suit allowed.</p><h4>Frost v. Knight (1872)</h4><p class="case">Repudiation of promise to marry – suit before due date.</p><h4>Avery v. Bowden (1855)</h4><p class="case">Waiting after repudiation is at promisee’s risk (war intervened).</p></div></details><details class="topic-card" id="g0-t11"><summary><span class="t-num">11</span>Remedies for Breach – Ss. 73–75</summary><div class="topic-body"><ul><li><b>S. 73:</b> compensation for loss naturally arising or contemplated; no remote loss; duty to mitigate</li><li><b>S. 74:</b> reasonable compensation not exceeding stipulated sum</li><li><b>S. 75:</b> compensation to party rightfully rescinding</li><li>Specific performance and injunction – Specific Relief Act, 1963</li></ul><h4>Hadley v. Baxendale (1854)</h4><p class="case">Damages limited to natural loss or loss within contemplation of both.</p><h4>Fateh Chand v. Balkishan Das (1963, SC)</h4><p class="case">Stipulated sum is a ceiling; court awards reasonable compensation.</p><h4>ONGC v. Saw Pipes (2003, SC)</h4><p class="case">Genuine pre-estimate may be awarded where loss hard to prove.</p><h4>Murlidhar Chiranjilal v. Harishchandra Dwarkadas (1962, SC)</h4><p class="case">Measure of damages; mitigation.</p></div></details></div><div class="unit-block" id="g1"><h3 class="unit-title">PART A – 2-Mark Questions</h3><details class="topic-card" id="g1-t1"><summary><span class="t-num">1</span>What is discharge of contract?</summary><div class="topic-body"><p>Termination of contractual obligations, releasing the parties.</p></div></details><details class="topic-card" id="g1-t2"><summary><span class="t-num">2</span>Modes of discharge?</summary><div class="topic-body"><p>Performance, mutual agreement, impossibility, breach, operation of law.</p></div></details><details class="topic-card" id="g1-t3"><summary><span class="t-num">3</span>What is tender?</summary><div class="topic-body"><p>An offer by the promisor to perform; s. 38.</p></div></details><details class="topic-card" id="g1-t4"><summary><span class="t-num">4</span>Section 37?</summary><div class="topic-body"><p>Parties must perform or offer to perform unless excused.</p></div></details><details class="topic-card" id="g1-t5"><summary><span class="t-num">5</span>Rules of appropriation?</summary><div class="topic-body"><p>S. 59 debtor; s. 60 creditor; s. 61 earliest debt/proportionate.</p></div></details><details class="topic-card" id="g1-t6"><summary><span class="t-num">6</span>Section 43?</summary><div class="topic-body"><p>Promisee may compel any one joint promisor to perform the whole; contribution among them.</p></div></details><details class="topic-card" id="g1-t7"><summary><span class="t-num">7</span>Section 44?</summary><div class="topic-body"><p>Release of one joint promisor does not discharge others.</p></div></details><details class="topic-card" id="g1-t8"><summary><span class="t-num">8</span>What is novation?</summary><div class="topic-body"><p>Substitution of new contract for old by mutual consent (s. 62).</p></div></details><details class="topic-card" id="g1-t9"><summary><span class="t-num">9</span>What is remission?</summary><div class="topic-body"><p>Promisee’s waiver or acceptance of lesser performance (s. 63).</p></div></details><details class="topic-card" id="g1-t10"><summary><span class="t-num">10</span>Accord and satisfaction?</summary><div class="topic-body"><p>Accord – agreement for substitute; satisfaction – its performance.</p></div></details><details class="topic-card" id="g1-t11"><summary><span class="t-num">11</span>Doctrine of frustration?</summary><div class="topic-body"><p>Contract becomes void when supervening event makes performance impossible/unlawful (s. 56).</p></div></details><details class="topic-card" id="g1-t12"><summary><span class="t-num">12</span>Initial vs subsequent impossibility?</summary><div class="topic-body"><p>Initial – s. 56 para 1 (agreement void); subsequent – para 2 (contract becomes void).</p></div></details><details class="topic-card" id="g1-t13"><summary><span class="t-num">13</span>Anticipatory breach?</summary><div class="topic-body"><p>Refusal/disablement before due date (s. 39); <i>Hochster v. De La Tour</i>.</p></div></details><details class="topic-card" id="g1-t14"><summary><span class="t-num">14</span>Section 65?</summary><div class="topic-body"><p>Restitution of advantage under void agreement/contract that becomes void.</p></div></details><details class="topic-card" id="g1-t15"><summary><span class="t-num">15</span>Sections 73–75?</summary><div class="topic-body"><p>Compensation for breach; stipulated sum/penalty; compensation on rightful rescission.</p></div></details></div><div class="unit-block" id="g2"><h3 class="unit-title">PART B – 5-Mark Questions</h3><details class="topic-card" id="g2-t1"><summary><span class="t-num">1</span>Modes of discharge of contract.</summary><div class="topic-body"><p>Performance (s. 37), agreement (ss. 62–63), impossibility (s. 56), breach (ss. 39, 73–75), operation of law. Case: <i>Taylor v. Caldwell</i>.</p></div></details><details class="topic-card" id="g2-t2"><summary><span class="t-num">2</span>Discharge by performance and valid tender.</summary><div class="topic-body"><p>S. 37 actual/attempted; s. 38 essentials; ss. 40–41. Cases: <i>Startup v. Macdonald</i>; <i>Hoenig v. Isaacs</i>.</p></div></details><details class="topic-card" id="g2-t3"><summary><span class="t-num">3</span>Appropriation of payments.</summary><div class="topic-body"><p>Ss. 59–61 with illustration; <i>Cory Bros v. Mecca</i>; Clayton’s Case for running accounts.</p></div></details><details class="topic-card" id="g2-t4"><summary><span class="t-num">4</span>Liability of joint promisors.</summary><div class="topic-body"><p>Ss. 42–45; contribution example.</p></div></details><details class="topic-card" id="g2-t5"><summary><span class="t-num">5</span>Novation under s. 62.</summary><div class="topic-body"><p>Meaning, essentials, types; <i>Scarf v. Jardine</i>; <i>Lata Construction</i>.</p></div></details><details class="topic-card" id="g2-t6"><summary><span class="t-num">6</span>Remission and accord and satisfaction.</summary><div class="topic-body"><p>S. 63; <i>Kapurchand Godha</i>; contrast <i>Foakes v. Beer</i>.</p></div></details><details class="topic-card" id="g2-t7"><summary><span class="t-num">7</span>Doctrine of frustration.</summary><div class="topic-body"><p>S. 56 three paragraphs; grounds; limits; <i>Taylor</i>, <i>Satyabrata Ghose</i>, <i>Alopi Parshad</i>, <i>Energy Watchdog</i>.</p></div></details><details class="topic-card" id="g2-t8"><summary><span class="t-num">8</span>Anticipatory breach.</summary><div class="topic-body"><p>S. 39; express/implied; promisee’s options; <i>Hochster</i>, <i>Frost</i>, <i>Avery v. Bowden</i>.</p></div></details><details class="topic-card" id="g2-t9"><summary><span class="t-num">9</span>Remedies for breach.</summary><div class="topic-body"><p>Ss. 73–75, specific performance, injunction; <i>Hadley</i>, <i>Fateh Chand</i>, <i>Saw Pipes</i>.</p></div></details></div><div class="unit-block" id="g3"><h3 class="unit-title">PART C – 15-Mark Questions (Outlines)</h3><details class="topic-card" id="g3-t1"><summary><span class="t-num">1</span>1. Discharge of contract and its modes</summary><div class="topic-body"><p>Meaning; each mode with section, example and case; conclusion.</p></div></details><details class="topic-card" id="g3-t2"><summary><span class="t-num">2</span>2. Appropriation of payments and joint promisors</summary><div class="topic-body"><p>Ss. 59–61 + ss. 42–45; examples; <i>Cory Bros</i>.</p></div></details><details class="topic-card" id="g3-t3"><summary><span class="t-num">3</span>3. Novation, remission, accord and satisfaction</summary><div class="topic-body"><p>Ss. 62–63; essentials; comparison tables; <i>Scarf</i>, <i>Lata Construction</i>, <i>Kapurchand Godha</i>.</p></div></details><details class="topic-card" id="g3-t4"><summary><span class="t-num">4</span>4. Doctrine of frustration – s. 56</summary><div class="topic-body"><p>Three paragraphs, grounds, exclusions, s. 65, English evolution (<i>Paradine</i> → <i>Taylor</i> → <i>Krell</i> → <i>Davis Contractors</i>), Indian cases, criticism.</p></div></details><details class="topic-card" id="g3-t5"><summary><span class="t-num">5</span>5. Breach – anticipatory and actual, with remedies</summary><div class="topic-body"><p>S. 39; actual breach types; ss. 73–75; <i>Hochster</i>, <i>Hadley</i>, <i>Fateh Chand</i>; comparison table.</p></div></details><details class="topic-card" id="g3-t6"><summary><span class="t-num">6</span>6. Section 65 and restitution</summary><div class="topic-body"><p>Two situations, examples, <i>Kuju Collieries</i>, link with s. 56 and quantum meruit.</p></div></details></div><div class="unit-block" id="g4"><h3 class="unit-title">Practice MCQs</h3><div class="mcq-bar"><span class="mcq-score">Answers revealed: 0 / 16</span><button class="mcq-reset">Reset</button></div><div class="mcq"><p class="mq"><span class="qn">1</span>Section requiring parties to perform or offer to perform</p><ol type="A"><li>S. 37</li><li>S. 38</li><li>S. 39</li><li>S. 40</li></ol><button class="reveal">Show answer</button><div class="mx" hidden><b>Answer: A</b></div></div><div class="mcq"><p class="mq"><span class="qn">2</span>Refusal of tender of performance – effect</p><ol type="A"><li>S. 37</li><li>S. 38</li><li>S. 39</li><li>S. 40</li></ol><button class="reveal">Show answer</button><div class="mx" hidden><b>Answer: B</b></div></div><div class="mcq"><p class="mq"><span class="qn">3</span>Refusal to perform promise wholly</p><ol type="A"><li>S. 38</li><li>S. 39</li><li>S. 40</li><li>S. 41</li></ol><button class="reveal">Show answer</button><div class="mx" hidden><b>Answer: B</b></div></div><div class="mcq"><p class="mq"><span class="qn">4</span>Appropriation of payments</p><ol type="A"><li>Ss. 42–45</li><li>Ss. 46–50</li><li>Ss. 59–61</li><li>Ss. 73–75</li></ol><button class="reveal">Show answer</button><div class="mx" hidden><b>Answer: C</b></div></div><div class="mcq"><p class="mq"><span class="qn">5</span>Creditor’s right to appropriate</p><ol type="A"><li>S. 59</li><li>S. 60</li><li>S. 61</li><li>S. 62</li></ol><button class="reveal">Show answer</button><div class="mx" hidden><b>Answer: B</b></div></div><div class="mcq"><p class="mq"><span class="qn">6</span>Release of one joint promisor</p><ol type="A"><li>S. 42</li><li>S. 43</li><li>S. 44</li><li>S. 45</li></ol><button class="reveal">Show answer</button><div class="mx" hidden><b>Answer: C</b></div></div><div class="mcq"><p class="mq"><span class="qn">7</span>Novation</p><ol type="A"><li>S. 56</li><li>S. 59</li><li>S. 62</li><li>S. 63</li></ol><button class="reveal">Show answer</button><div class="mx" hidden><b>Answer: C</b></div></div><div class="mcq"><p class="mq"><span class="qn">8</span>Remission</p><ol type="A"><li>S. 60</li><li>S. 61</li><li>S. 62</li><li>S. 63</li></ol><button class="reveal">Show answer</button><div class="mx" hidden><b>Answer: D</b></div></div><div class="mcq"><p class="mq"><span class="qn">9</span>Frustration is based on</p><ol type="A"><li>S. 25</li><li>S. 39</li><li>S. 56</li><li>S. 75</li></ol><button class="reveal">Show answer</button><div class="mx" hidden><b>Answer: C</b></div></div><div class="mcq"><p class="mq"><span class="qn">10</span>Taylor v. Caldwell decided in</p><ol type="A"><li>1818</li><li>1853</li><li>1863</li><li>1882</li></ol><button class="reveal">Show answer</button><div class="mx" hidden><b>Answer: C</b></div></div><div class="mcq"><p class="mq"><span class="qn">11</span>Satyabrata Ghose decided in</p><ol type="A"><li>1947</li><li>1954</li><li>1960</li><li>1963</li></ol><button class="reveal">Show answer</button><div class="mx" hidden><b>Answer: B</b></div></div><div class="mcq"><p class="mq"><span class="qn">12</span>Commercial hardship is not frustration – case</p><ol type="A"><li>Alopi Parshad</li><li>Carlill</li><li>Hyde v. Wrench</li><li>Balfour</li></ol><button class="reveal">Show answer</button><div class="mx" hidden><b>Answer: A</b></div></div><div class="mcq"><p class="mq"><span class="qn">13</span>Anticipatory breach – section</p><ol type="A"><li>S. 37</li><li>S. 39</li><li>S. 43</li><li>S. 63</li></ol><button class="reveal">Show answer</button><div class="mx" hidden><b>Answer: B</b></div></div><div class="mcq"><p class="mq"><span class="qn">14</span>Hochster v. De La Tour decided in</p><ol type="A"><li>1843</li><li>1853</li><li>1863</li><li>1872</li></ol><button class="reveal">Show answer</button><div class="mx" hidden><b>Answer: B</b></div></div><div class="mcq"><p class="mq"><span class="qn">15</span>Compensation where penalty stipulated</p><ol type="A"><li>S. 63</li><li>S. 65</li><li>S. 73</li><li>S. 74</li></ol><button class="reveal">Show answer</button><div class="mx" hidden><b>Answer: D</b></div></div><div class="mcq"><p class="mq"><span class="qn">16</span>Compensation to party rightfully rescinding</p><ol type="A"><li>S. 62</li><li>S. 63</li><li>S. 74</li><li>S. 75</li></ol><button class="reveal">Show answer</button><div class="mx" hidden><b>Answer: D</b></div></div></div><div class="unit-block" id="g5"><h3 class="unit-title">Fill in the Blanks</h3><details class="topic-card" id="g5-t1"><summary><span class="t-num">1</span>Parties must perform or offer to perform – S. ___.</summary><div class="topic-body"><p><b>37</b></p></div></details><details class="topic-card" id="g5-t2"><summary><span class="t-num">2</span>Tender – S. ___.</summary><div class="topic-body"><p><b>38</b></p></div></details><details class="topic-card" id="g5-t3"><summary><span class="t-num">3</span>Debtor’s appropriation – S. ___; creditor’s – S. ___; neither – S. ___.</summary><div class="topic-body"><p><b>59; 60; 61</b></p></div></details><details class="topic-card" id="g5-t4"><summary><span class="t-num">4</span>Joint promisors – Ss. ___ to ___.</summary><div class="topic-body"><p><b>42 to 45</b></p></div></details><details class="topic-card" id="g5-t5"><summary><span class="t-num">5</span>Novation – S. ___; remission – S. ___.</summary><div class="topic-body"><p><b>62; 63</b></p></div></details><details class="topic-card" id="g5-t6"><summary><span class="t-num">6</span>Frustration – S. ___.</summary><div class="topic-body"><p><b>56</b></p></div></details><details class="topic-card" id="g5-t7"><summary><span class="t-num">7</span>Restitution – S. ___.</summary><div class="topic-body"><p><b>65</b></p></div></details><details class="topic-card" id="g5-t8"><summary><span class="t-num">8</span>Anticipatory breach – S. ___.</summary><div class="topic-body"><p><b>39</b></p></div></details><details class="topic-card" id="g5-t9"><summary><span class="t-num">9</span>Compensation for breach – S. ___; penalty – S. ___; rightful rescission – S. ___.</summary><div class="topic-body"><p><b>73; 74; 75</b></p></div></details><details class="topic-card" id="g5-t10"><summary><span class="t-num">10</span>Accord is the ___; satisfaction is its ___.</summary><div class="topic-body"><p><b>agreement; performance</b></p></div></details><details class="topic-card" id="g5-t11"><summary><span class="t-num">11</span>Case on remoteness of damages: ___ v. Baxendale.</summary><div class="topic-body"><p><b>Hadley</b></p></div></details><details class="topic-card" id="g5-t12"><summary><span class="t-num">12</span>Case on remission: Kapurchand ___.</summary><div class="topic-body"><p><b>Godha</b></p></div></details></div><p style="color:var(--muted);font-size:.78rem;margin-top:30px">Examination-oriented notes. Verify section wording, citations and your university’s prescribed cases against the Bare Act and law reports before relying on them.</p></div></section>
+  </main>
+
+  <footer id="footer" class="footer">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-5 col-md-12 footer-about">
+          <a href="index.html#hero" class="logo d-flex align-items-center">
+            <span class="sitename">@Anvesh</span>
+          </a>
+          <p>  17.348745 &deg; N, , 78.536249 &deg; E</p>
+
+          <div class="social-links d-flex mt-4">
+            <a href=""><i class="bi bi-twitter-x"></i></a>
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="index.html#hero">Home</a></li>
+            <li><a href="index.html#about">About us</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#portfolio">Terms of service</a></li>
+            <li><a href="index.html#contact">Privacy policy</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="index.html#portfolio">Web Design</a></li>
+            <li><a href="index.html#portfolio">Web Development</a></li>
+            <li><a href="index.html#portfolio">Product Management</a></li>
+            <li><a href="index.html#portfolio">Marketing</a></li>
+            <li><a href="index.html#portfolio">Graphic Design</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
+          <h4>Contact Us</h4>
+          <p>Anvesh Kumar aavula</p>
+          <p>Hyderabad, Telanagana</p>
+          <p>India</p>
+          <p class="mt-4"><strong>Phone:</strong> <span>+91 8121 957 441</span></p>
+          <p><strong>Email:</strong> <span>anveshkumaraavula1987@gmail.com</span></p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>&copy; <span>Copyright</span> <strong class="px-1 sitename">@.28.Leo</strong> <span>All Rights Reserved</span></p>
+      <div class="credits">
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> | <a href="https://bootstrapmade.com/tools/">DevTools</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+  <script>
+(function(){
+
+const $=s=>[...document.querySelectorAll(s)];
+$('[data-all]').forEach(b=>b.onclick=()=>$('details.topic-card').forEach(d=>d.open=b.dataset.all=='1'));
+document.getElementById('q').oninput=e=>{const v=e.target.value.toLowerCase().trim();$('details.topic-card').forEach(d=>{const m=!v||d.textContent.toLowerCase().includes(v);d.classList.toggle('hide',!m);if(v&&m)d.open=true})};
+addEventListener('scroll',()=>{document.querySelector('.pbar').style.width=(scrollY/(document.body.scrollHeight-innerHeight)*100)+'%'});
+document.addEventListener('click',e=>{const r=e.target.closest('.reveal');if(r){r.nextElementSibling.hidden=false;r.hidden=true;sc()}
+if(e.target.closest('.mcq-reset')){$('.mx').forEach(x=>x.hidden=true);$('.reveal').forEach(x=>x.hidden=false);sc()}});
+function sc(){const t=$('.mcq').length,s=$('.mx:not([hidden])').length;const el=document.querySelector('.mcq-score');if(el)el.textContent='Answers revealed: '+s+' / '+t}
+
+})();
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Unit I &ndash; Formation of a Valid Contract | Paper I: Law of Contract &ndash; I | Anvesh Kumar Aavula</title>
+  <meta name="description" content="Detailed, unit-wise and topic-wise notes for Paper I: Law of Contract - I, LLB Semester I, Palamuru University, with definitions, essentials and leading case law.">
+  <meta name="keywords" content="LLB, Law of Contract, Palamuru University, Semester I, Contract Act 1872, Notes">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <style>
+  :root {
+    --bg: #0f1117;
+    --card: #171a23;
+    --row-hover: #1f2330;
+    --border: #262b3a;
+    --text: #eef0f5;
+    --muted: #9aa1b4;
+    --accent1: #6c8cff;
+    --accent2: #c792ea;
+    --accent3: #4dd4ac;
+    --accent4: #ffd166;
+  }
+  * { box-sizing: border-box; }
+
+  .llb-page {
+    background: var(--bg);
+    color: var(--text);
+    padding: 40px 0 80px;
+    min-height: 100vh;
+  }
+  .llb-header { text-align: center; margin-bottom: 10px; }
+  .llb-header h2 { color: var(--text); font-weight: 800; font-size: 2rem; }
+  .llb-header p { color: var(--muted); font-size: .95rem; font-style: italic; margin-top: 8px; }
+
+  .paper-meta {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: .82rem;
+    color: var(--muted);
+  }
+  .paper-meta span {
+    display: inline-block;
+    padding: 5px 14px;
+    border-radius: 999px;
+    background: rgba(199,146,234,.12);
+    border: 1px solid rgba(199,146,234,.25);
+    color: var(--accent2);
+    font-weight: 700;
+    margin: 0 4px;
+  }
+
+  /* Unit-level jump legend */
+  .unit-legend {
+    display: flex; flex-wrap: wrap; gap: 10px;
+    justify-content: center; margin-bottom: 40px;
+  }
+  .unit-legend a {
+    text-decoration: none; padding: 7px 16px; border-radius: 999px;
+    font-size: .8rem; font-weight: 700; color: var(--accent1);
+    background: rgba(108,140,255,.12); border: 1px solid rgba(108,140,255,.25);
+    transition: background .15s ease;
+  }
+  .unit-legend a:hover { background: rgba(108,140,255,.22); }
+
+  .unit-block { margin-bottom: 48px; scroll-margin-top: 150px; }
+  .unit-title {
+    color: var(--accent1); font-weight: 800; font-size: 1.25rem;
+    margin-bottom: 16px; padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  /* Topic-level jump pills within a unit */
+  .topic-legend {
+    display: flex; flex-wrap: wrap; gap: 8px;
+    margin-bottom: 20px;
+  }
+  .topic-legend a {
+    text-decoration: none; padding: 5px 12px; border-radius: 8px;
+    font-size: .74rem; font-weight: 600; color: var(--muted);
+    background: var(--card); border: 1px solid var(--border);
+    transition: all .15s ease;
+  }
+  .topic-legend a:hover { color: var(--accent3); border-color: rgba(77,212,172,.35); }
+
+  details.topic-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    margin-bottom: 12px;
+    overflow: hidden;
+    scroll-margin-top: 150px;
+    box-shadow: 0 6px 20px rgba(0,0,0,.18);
+  }
+  details.topic-card > summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 14px 20px;
+    font-weight: 700;
+    font-size: .95rem;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: background .15s ease;
+  }
+  details.topic-card > summary::-webkit-details-marker { display: none; }
+  details.topic-card > summary:hover { background: var(--row-hover); }
+  .t-num {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 26px; height: 26px; border-radius: 50%;
+    background: rgba(255,209,102,.15); color: var(--accent4);
+    font-size: .78rem; font-weight: 800; flex-shrink: 0;
+  }
+  details.topic-card[open] > summary {
+    border-bottom: 1px solid var(--border);
+    background: rgba(255,255,255,.02);
+  }
+
+  .topic-body { padding: 4px 22px 20px 58px; font-size: .87rem; line-height: 1.75; }
+  .topic-body p { margin: 0 0 12px; }
+  .topic-body p:last-child { margin-bottom: 0; }
+  .topic-body ul, .topic-body ol { margin: 0 0 12px 20px; padding: 0; }
+  .topic-body li { margin-bottom: 8px; }
+  .topic-body strong { color: var(--accent4); }
+  .topic-body em { color: var(--accent3); font-style: italic; }
+  .topic-body hr { display: none; }
+
+  .readings-block {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px 26px;
+    margin-top: 20px;
+  }
+  .readings-block h3 {
+    font-size: .8rem; text-transform: uppercase; letter-spacing: .6px;
+    color: var(--muted); font-weight: 700; margin: 0 0 14px;
+  }
+  .readings-block ol { margin: 0; padding-left: 20px; }
+  .readings-block li { font-size: .85rem; line-height: 1.7; color: var(--text); margin-bottom: 6px; }
+  .readings-block em { color: var(--muted); }
+
+  @media (max-width: 700px) {
+    .llb-page { padding: 110px 0 60px; }
+    .llb-header h2 { font-size: 1.4rem; }
+    .topic-body { padding: 4px 16px 18px 16px; }
+    details.topic-card > summary { padding: 12px 14px; font-size: .88rem; }
+  }
+  
+.toolbar{position:sticky;top:68px;z-index:20;display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:center;background:rgba(15,17,23,.92);backdrop-filter:blur(8px);padding:10px 12px;border-bottom:1px solid var(--border);margin:0 -12px 24px}
+.toolbar input{flex:1;min-width:180px;max-width:320px;background:var(--card);border:1px solid var(--border);color:var(--text);border-radius:999px;padding:7px 16px;font-size:.85rem;outline:none}.toolbar input:focus{border-color:var(--accent1)}
+.toolbar button{background:var(--card);border:1px solid var(--border);color:var(--muted);border-radius:999px;padding:7px 14px;font-size:.78rem;font-weight:700;cursor:pointer}.toolbar button:hover{color:var(--accent3);border-color:var(--accent3)}
+.llb-page{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}details.topic-card>summary:after{content:"+";margin-left:auto;color:var(--muted);font-size:1.2rem}details.topic-card[open]>summary:after{content:"–"}
+.topic-body h4{font-size:.9rem;color:var(--accent1);margin:18px 0 6px}.topic-body p.case{margin:0 0 8px;padding-left:12px;border-left:3px solid var(--accent2)}.topic-body p.lbl{color:var(--accent4);font-weight:700;margin:12px 0 4px}.topic-body p.ans{color:var(--accent3)}
+.topic-body{padding-left:22px}.tw{overflow-x:auto;margin:8px 0 14px}.topic-body table{width:100%;border-collapse:collapse;font-size:.82rem}.topic-body th,.topic-body td{border:1px solid var(--border);padding:7px 10px;text-align:left;vertical-align:top}.topic-body th{background:rgba(108,140,255,.14);color:var(--accent1)}
+.mcq-bar{display:flex;justify-content:space-between;margin-bottom:12px;font-weight:700}.mcq{border:1px solid var(--border);border-radius:10px;padding:10px 14px;margin-bottom:10px}.mq{font-weight:700;margin:0 0 6px!important}.qn{color:var(--accent4);margin-right:8px}
+.reveal,.mcq-reset{background:transparent;border:1px solid var(--border);color:var(--text);border-radius:8px;padding:4px 12px;cursor:pointer;font:inherit;font-size:.8rem}.reveal:hover{border-color:var(--accent3)}.mx{margin-top:8px;color:var(--accent3)}
+.hide{display:none!important}.pbar{position:fixed;left:0;top:0;height:3px;background:linear-gradient(90deg,var(--accent1),var(--accent3));width:0;z-index:1000}
+@media(max-width:700px){.topic-body{padding:4px 14px 16px}}
+</style>
+
+</head>
+
+<body class="index-page">
+
+   <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+	  <img src="assets/img/Anvesh Kumar Aavula.PNG" alt=""> 
+        <h1 class="sitename">@Anvesh</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html#hero">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+		 <li><a href="index.html#services">LLB - Bachelor of Legislative Law</a></li>
+		   		  <li class="dropdown"><a href="#"><span>LLB Notes</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+		  <ul>
+		   <!--<li><a href="#services2">First Year - Semester I</a></li> -->
+		     		     <li class="dropdown"><a href="#"><span>First Year - Semester I</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                 <ul>
+                  <li><a href="index.html#services2">1) LLB Notes - 5 Subjects</a></li>
+				   <li><a href="Bare_Acts_List_LLB_Syllabus_Links.html">2) LLB - Bare Acts</a></li>
+                  <li><a href="index.html#qpapers">3) Previous Question Papers</a></li>
+				  <li><a href="index.html#services3">4) Important Questions Unit Wise</a></li>
+                  <!--<li><a href="#">Deep Dropdown 3</a></li>
+                  <li><a href="#">Deep Dropdown 4</a></li>
+                  <li><a href="#">Deep Dropdown 5</a></li> -->
+                </ul>
+              </li>
+		   </ul>
+		   </li>
+		  		  
+				<!--  <li class="dropdown"><a href="#"><span>LLB - Bachelor of Legislative Law</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+               <li><a href="LLB_Syllabus_Semesterwise.html">LLB - Syllabus Semester Wise</a></li>
+             
+              <li><a href="LLB_Syllabus_Subjectwise_Table_Readings.html">LLB - Subject Wise Suggested Case Laws</a></li>
+			  <li><a href="LLB_Sem1_TimeTable.html">LLB - Semester I Time Table</a></li>
+			  <!--  <li><a href="LLB_Syllabus_Semesterwise.html">LLB - Bachelor of Legislative Law</a></li> -->
+			  <!-- <li class="dropdown"><a href="#"><span>Java Programming</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                 <ul>
+                  <li><a href="#">Deep Dropdown 1</a></li>
+                  <li><a href="#">Deep Dropdown 2</a></li>
+                  <li><a href="#">Deep Dropdown 3</a></li>
+                  <li><a href="#">Deep Dropdown 4</a></li>
+                  <li><a href="#">Deep Dropdown 5</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Dropdown 3</a></li>
+              <li><a href="#">Dropdown 4</a></li>
+            </ul>
+          </li> -->
+          <li><a href="index.html#resume">Resume</a></li>
+          <li><a href="index.html#portfolio">Portfolio</a></li>
+		  
+          <li class="dropdown"><a href="#"><span>B.Tech Subjects</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="Blockchain-Technology-Proj/Blockchain_HomePage.html">Blockchain Technology</a></li>
+              <li><a href="Java-Programming-Proj/JavaProgramming_HomePage.html">Java Programming</a></li>
+              <!--<li><a href="LLB_Syllabus_Semesterwise.html">LLB - Bachelor of Legislative Law</a></li>
+              <li><a href="LLB_Syllabus_Subjectwise_Table_Readings.html">LLB - Readings &amp; Case Laws</a></li> -->
+            </ul>
+          </li>
+		 
+        <!--   <li><a href="index.html#services">Services</a></li> -->
+          <li><a href="index.html#contact">Contact</a></li>
+ <!-- <li><a href="#calendar-check">Calendar</a></li> -->
+         <!-- <<li><a href="LLB_Syllabus_Subjectwise_Table_Readings.html" class="active">LLB - Readings &amp; Case Laws</a></li> -->
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted" href="index.html#calendar-check">Holidays Calendar</a>
+
+    </div>
+  </header>
+
+  <main class="main">
+<div class="pbar"></div>
+<section class="llb-page"><div class="container" style="max-width:900px;margin:0 auto;padding:0 16px">
+<div class="llb-header"><h2>Paper I: Law of Contract – I</h2><p>Unit I – Formation of a Valid Contract · Complete LL.B. Study Material<br>Palamuru University, Mahabubnagar</p></div>
+<div class="paper-meta"><span>Unit I</span><span>44 Topics &amp; Questions</span><span>Indian Contract Act, 1872</span></div>
+<div class="toolbar"><input id="q" type="search" placeholder="Search topics, sections, cases…"><button data-all="1">Expand all</button><button data-all="0">Collapse all</button></div>
+<div class="unit-legend"><a href="#g0">Notes</a><a href="#g1">PART A</a><a href="#g2">PART B</a><a href="#g3">PART C</a><a href="#g4">PART D</a><a href="#g5">PART E</a><a href="#g6">Final Revision</a></div>
+<div class="unit-block" id="g0"><h3 class="unit-title">Detailed Topic-Wise Notes</h3>
+<details class="topic-card" id="g0-t1" open>
+<summary><span class="t-num">1</span>Definition and Essentials of a Valid Contract</summary><div class="topic-body">
+<h4>1.1 Definition and related terms</h4>
+<p><b>Section 2(h):</b> An agreement enforceable by law is a contract.<b> Section 2(e):</b> Every promise and every set of promises forming consideration for each other is an agreement.</p>
+<div class="tw"><table><thead><tr><th>Section</th><th>Meaning</th></tr></thead><tbody><tr><td>2(a)</td><td>Proposal / offer</td></tr><tr><td>2(b)</td><td>Acceptance; an accepted proposal becomes a promise</td></tr><tr><td>2(c)</td><td>Promisor and promisee</td></tr><tr><td>2(d)</td><td>Consideration</td></tr><tr><td>2(e)</td><td>Agreement</td></tr><tr><td>2(f)</td><td>Reciprocal promises</td></tr><tr><td>2(g)</td><td>Void agreement</td></tr><tr><td>2(h)</td><td>Contract</td></tr><tr><td>2(i)</td><td>Voidable contract</td></tr><tr><td>2(j)</td><td>Void contract</td></tr></tbody></table></div>
+<h4>1.2 Essentials under Section 10 and related principles</h4>
+<ol start="1">
+<li><b> Offer and acceptance:</b> A lawful proposal must be accepted in accordance with Sections 2(a), 2(b) and 7.</li>
+<li><b> Intention to create legal relations:</b> The parties must intend legal consequences; ordinary social arrangements usually lack this intention.</li>
+<li><b> Lawful consideration:</b> Consideration must satisfy Section 2(d) and must not be unlawful under Section 23.</li>
+<li><b> Competency:</b> Section 11 requires majority, sound mind and absence of legal disqualification.</li>
+<li><b> Free consent:</b> Section 14; consent must not be caused by coercion (15), undue influence (16), fraud (17), misrepresentation (18) or relevant mistake (20–22).</li>
+<li><b> Lawful object:</b> Section 23 excludes objects or consideration forbidden by law, defeating law, fraudulent, injurious, immoral or opposed to public policy.</li>
+<li><b> Certainty:</b> Section 29 makes uncertain agreements void where meaning cannot be made certain.</li>
+<li><b> Possibility:</b> Section 56 makes an agreement to do an impossible act void.</li>
+<li><b> Not expressly void:</b> The agreement must not fall within a category declared void by the Act.</li>
+</ol>
+<h4>1.3 Examples and cases</h4>
+<p>Example: A offers to sell a laptop to B for Rs. 40,000. B accepts without changing the terms. If the parties are competent, consent is free, and the consideration and object are lawful, the agreement may become an enforceable contract.</p>
+<h4>Mohori Bibee v. Dharmodas Ghose (1903)</h4>
+<p class="case"><b>Facts / context:</b> A minor executed a mortgage transaction. <b>Principle:</b> A minor&#x27;s agreement is void ab initio.</p>
+<h4>Balfour v. Balfour (1919)</h4>
+<p class="case"><b>Facts / context:</b> A husband promised an allowance to his wife in a domestic arrangement. <b>Principle:</b> Domestic arrangements ordinarily lack intention to create legal relations.</p>
+<h4>Carlill v. Carbolic Smoke Ball Co. (1893)</h4>
+<p class="case"><b>Facts / context:</b> A company advertised a reward to users who followed directions but still contracted influenza. <b>Principle:</b> A sufficiently definite general offer can be accepted by performing its conditions.</p>
+</div></details><details class="topic-card" id="g0-t2"><summary><span class="t-num">2</span>Definition and Essentials of a Valid Offer</summary><div class="topic-body">
+<p><b>Section 2(a):</b> A person makes a proposal when they signify willingness to do or abstain from doing something with a view to obtaining another person&#x27;s assent.</p>
+<h4>2.1 Essentials</h4>
+<ol start="1">
+<li>The offer must show willingness to do or abstain from doing something.</li>
+<li>It must be made with a view to obtaining the other person&#x27;s assent.</li>
+<li>It must be communicated to the offeree.</li>
+<li>Its terms must be clear, definite and capable of acceptance.</li>
+<li>It must be distinguished from an invitation to offer.</li>
+<li>It may be express (words) or implied (conduct), under Section 9.</li>
+<li>It may be specific (to a particular person) or general (to the public).</li>
+<li>It must be capable of creating legal obligations when accepted.</li>
+</ol>
+<h4>2.2 Types of offer</h4>
+<div class="tw"><table><thead><tr><th>Type</th><th>Meaning / example</th></tr></thead><tbody><tr><td>Express</td><td>Made by spoken or written words.</td></tr><tr><td>Implied</td><td>Inferred from conduct, such as operating a bus service.</td></tr><tr><td>Specific</td><td>Addressed to a particular person or group.</td></tr><tr><td>General</td><td>Addressed to the public; accepted by fulfilling its conditions.</td></tr><tr><td>Cross offers</td><td>Identical offers made independently without knowledge of one another; ordinarily no contract arises.</td></tr><tr><td>Counter-offer</td><td>A response that changes the terms; it is a new offer, not acceptance.</td></tr><tr><td>Standing offer</td><td>An offer intended to remain open for acceptance over a period, often through orders.</td></tr></tbody></table></div>
+<h4>2.3 Offer versus invitation to offer</h4>
+<div class="tw"><table><thead><tr><th>Offer</th><th>Invitation to offer</th></tr></thead><tbody><tr><td>Shows willingness to be bound on acceptance.</td><td>Invites others to make offers.</td></tr><tr><td>Acceptance may conclude a contract.</td><td>The response is generally the offer.</td></tr><tr><td>Example: a definite reward offer.</td><td>Example: ordinary shop display or price list.</td></tr></tbody></table></div>
+<h4>Carlill v. Carbolic Smoke Ball Co. (1893)</h4>
+<p class="case"><b>Facts / context:</b> Reward advertisement promised payment if stated conditions were fulfilled. <b>Principle:</b> A general offer may be made to the public and accepted by performance.</p>
+<h4>Harvey v. Facey (1893)</h4>
+<p class="case"><b>Facts / context:</b> A reply gave the lowest price of property after an inquiry. <b>Principle:</b> A statement of price alone is not necessarily an offer.</p>
+<h4>Lalman Shukla v. Gauri Dutt (1913)</h4>
+<p class="case"><b>Facts / context:</b> A servant searched for a missing boy before learning of a subsequently announced reward. <b>Principle:</b> A person cannot accept an offer without knowledge of it.</p>
+<h4>Pharmaceutical Society v. Boots (1953)</h4>
+<p class="case"><b>Facts / context:</b> Goods were displayed on shelves in a self-service shop. <b>Principle:</b> Display is generally an invitation to offer; the customer makes the offer at checkout.</p>
+</div></details><details class="topic-card" id="g0-t3"><summary><span class="t-num">3</span>Definition and Essentials of Valid Acceptance</summary><div class="topic-body">
+<p><b>Section 2(b):</b> When the person to whom a proposal is made signifies assent, the proposal is accepted and becomes a promise.</p>
+<h4>3.1 Essentials under Section 7</h4>
+<ol start="1">
+<li>Acceptance must be absolute and unqualified.</li>
+<li>It must be communicated, subject to the applicable rules and recognised exceptions.</li>
+<li>It must be made by the person to whom the offer is addressed.</li>
+<li>It must be made within the prescribed or reasonable time.</li>
+<li>It must occur before the offer is revoked or lapses.</li>
+<li>It should follow the prescribed mode; if a different mode is used, the proposer may insist on the prescribed mode within a reasonable time.</li>
+<li>Silence alone generally does not amount to acceptance.</li>
+<li>Under Section 8, performance of the conditions of a proposal, or acceptance of consideration for a reciprocal promise, may constitute acceptance.</li>
+</ol>
+<h4>3.2 Modes</h4>
+<ul>
+<li>•••••••• Express acceptance: by spoken or written words.</li>
+<li>•••••••• Implied acceptance: inferred from conduct.</li>
+<li>•••••••• Acceptance by performance: Section 8.</li>
+<li>•••••••• Electronic acceptance: email, platform interaction or other electronic record, subject to applicable law.</li>
+</ul>
+<h4>Hyde v. Wrench (1840)</h4>
+<p class="case"><b>Facts / context:</b> A counter-offer was made and rejected; the offeree later attempted to accept the original offer. <b>Principle:</b> A counter-offer rejects and terminates the original offer.</p>
+<h4>Felthouse v. Bindley (1862)</h4>
+<p class="case"><b>Facts / context:</b> An uncle stated that silence would count as acceptance of his offer to buy a horse. <b>Principle:</b> An offeror cannot generally impose acceptance by silence.</p>
+<h4>Bhagwandas Goverdhandas Kedia v. Girdharilal Parshottamdas &amp; Co. (1966)</h4>
+<p class="case"><b>Facts / context:</b> The Supreme Court considered contract formation through telephone communication. <b>Principle:</b> For instantaneous communication, acceptance is generally effective when and where it is received by the proposer.</p>
+</div></details><details class="topic-card" id="g0-t4"><summary><span class="t-num">4</span>Communication of Offer and Acceptance</summary><div class="topic-body">
+<p><b>Relevant sections:</b> Section 3 (communication, acceptance and revocation); Section 4 (when communication is complete); Sections 7–9 (acceptance and promises).</p>
+<h4>4.1 Section 3</h4>
+<p>Communication may be made by an act or omission intended to communicate a proposal, acceptance or revocation, or having the effect of communicating it.</p>
+<h4>4.2 Section 4 – completion</h4>
+<div class="tw"><table><thead><tr><th>Communication</th><th>When complete</th></tr></thead><tbody><tr><td>Offer / proposal</td><td>When it comes to the knowledge of the person to whom it is made.</td></tr><tr><td>Acceptance against proposer</td><td>When it is put into transmission so as to be out of the acceptor&#x27;s power.</td></tr><tr><td>Acceptance against acceptor</td><td>When it comes to the knowledge of the proposer.</td></tr><tr><td>Revocation against sender</td><td>When it is put into transmission beyond the sender&#x27;s power.</td></tr><tr><td>Revocation against recipient</td><td>When it comes to the recipient&#x27;s knowledge.</td></tr></tbody></table></div>
+<p>Postal illustration: A posts an offer to B. B receives it and posts acceptance. Against A, acceptance is complete when B posts it; against B, it is complete when A receives it. Apply the statutory wording carefully to the particular facts.</p>
+<h4>Bhagwandas Goverdhandas Kedia (1966)</h4>
+<p class="case"><b>Facts / context:</b> Telephone negotiations raised the question of where a contract was concluded. <b>Principle:</b> Instantaneous communication is distinguished from postal acceptance; receipt by the proposer is central.</p>
+</div></details><details class="topic-card" id="g0-t5"><summary><span class="t-num">5</span>Revocation of Offer and Acceptance</summary><div class="topic-body">
+<p><b>Section 5:</b> A proposal may be revoked before communication of its acceptance is complete as against the proposer, but not afterwards. An acceptance may be revoked before communication of acceptance is complete as against the acceptor, but not afterwards.</p>
+<p class="lbl"><b>Section 6 – modes of revocation:</b></p>
+<ol start="1">
+<li>Notice of revocation by the proposer.</li>
+<li>Lapse of the time prescribed for acceptance; if no time is prescribed, lapse of a reasonable time.</li>
+<li>Failure of the acceptor to fulfil a condition precedent to acceptance.</li>
+<li>Death or insanity of the proposer, if the fact becomes known to the acceptor before acceptance.</li>
+</ol>
+<h4>5.1 Electronic communications</h4>
+<p>Sections 3–6 of the Contract Act apply to electronic proposals and acceptances. The Information Technology Act, 2000 is also relevant: Section 4 recognises electronic records; Section 5 recognises electronic signatures; Section 10A confirms that a contract is not unenforceable merely because electronic means were used; Sections 11–13 address attribution, acknowledgement, and time and place of dispatch and receipt.</p>
+<h4>Byrne &amp; Co. v. Leon Van Tienhoven &amp; Co. (1880)</h4>
+<p class="case"><b>Facts / context:</b> A revocation was sent after an offer but reached the offeree after the offeree had posted acceptance. <b>Principle:</b> Revocation is effective against the recipient when communicated, not merely when posted.</p>
+<h4>Dickinson v. Dodds (1876)</h4>
+<p class="case"><b>Facts / context:</b> The offeree learned reliably that the property had been sold to another before accepting. <b>Principle:</b> Knowledge of conduct inconsistent with the offer may establish revocation.</p>
+</div></details><details class="topic-card" id="g0-t6"><summary><span class="t-num">6</span>Government Contracts</summary><div class="topic-body">
+<p><b>Constitutional provision: Article 299.</b> Article 299(1) prescribes formal requirements for contracts made in exercise of the executive power of the Union or a State.</p>
+<ol start="1">
+<li>The contract must be expressed to be made by the President or Governor, as applicable.</li>
+<li>It must be executed on behalf of the President or Governor.</li>
+<li>It must be executed by a person duly authorised and in the manner directed by them.</li>
+</ol>
+<p><b>Article 299(2):</b> The President or Governor is not personally liable in respect of such contracts made or executed on their behalf under the Article.</p>
+<p>Government contracts include construction, procurement, supply, infrastructure and service contracts. They must also comply with applicable public law principles, including Article 14. A contract not complying with Article 299 cannot ordinarily be enforced as a contract against the Government; restitution may be available under Section 70 if its conditions are met.</p>
+<h4>K.P. Chowdhry v. State of Madhya Pradesh (1966)</h4>
+<p class="case"><b>Facts / context:</b> The Supreme Court considered formal requirements for government contracts. <b>Principle:</b> Article 299 requirements are mandatory.</p>
+<h4>State of West Bengal v. B.K. Mondal &amp; Sons (1962)</h4>
+<p class="case"><b>Facts / context:</b> Work was performed and the Government enjoyed the benefit despite the absence of a valid formal contract. <b>Principle:</b> Section 70 may provide restitution for a lawful, non-gratuitous act whose benefit is enjoyed.</p>
+<h4>Bhikraj Jaipuria v. Union of India (1962)</h4>
+<p class="case"><b>Facts / context:</b> The Court considered constitutional formalities in government contracting. <b>Principle:</b> Government contracts must satisfy Article 299.</p>
+</div></details><details class="topic-card" id="g0-t7"><summary><span class="t-num">7</span>Consideration</summary><div class="topic-body">
+<p><b>Section 2(d):</b> When, at the desire of the promisor, the promisee or any other person has done or abstained from doing, does or abstains from doing, or promises to do or abstain from doing something, that act, abstinence or promise is consideration.</p>
+<h4>7.1 Salient features</h4>
+<ol start="1">
+<li>Must move at the desire of the promisor.</li>
+<li>May move from the promisee or any other person.</li>
+<li>May be past, present or future.</li>
+<li>Must be real and not illusory.</li>
+<li>Must be lawful under Section 23.</li>
+<li>Need not be adequate, though inadequacy may be relevant to free consent in appropriate cases.</li>
+<li>It must have legal value and be part of the exchange for the promise.</li>
+</ol>
+<h4>7.2 Types</h4>
+<ul>
+<li>•••••••• Past consideration: an act already performed at the promisor&#x27;s desire.</li>
+<li>•••••••• Present / executed consideration: performance given at the time of the promise.</li>
+<li>•••••••• Future / executory consideration: a promise to perform later.</li>
+</ul>
+<h4>7.3 Rule and exceptions – Section 25</h4>
+<p>General rule: an agreement made without consideration is void, subject to the following exceptions:</p>
+<ol start="1">
+<li><b> Natural love and affection – Section 25(1):</b> The promise must be in writing, registered, made because of natural love and affection, and between parties standing in near relation.</li>
+<li><b> Voluntary services – Section 25(2):</b> A promise to compensate a person who has already voluntarily done something for the promisor, or something the promisor was legally compellable to do.</li>
+<li><b> Time-barred debt – Section 25(3):</b> A written and signed promise by the debtor or authorised agent to pay wholly or partly a debt barred by limitation.</li>
+<li><b> Completed gifts:</b> Explanation 1 to Section 25 preserves completed gifts.</li>
+<li><b> Agency – Section 185:</b> No consideration is necessary to create an agency.</li>
+<li><b> Remission – Section 63:</b> A promisee may dispense with or remit performance, wholly or partly, without fresh consideration.</li>
+</ol>
+<h4>Durga Prasad v. Baldeo (1880)</h4>
+<p class="case"><b>Facts / context:</b> A person constructed shops at the direction of a public authority; shopkeepers later promised commission. <b>Principle:</b> Consideration must be at the desire of the promisor.</p>
+<h4>Chinnaya v. Ramaya (1882)</h4>
+<p class="case"><b>Facts / context:</b> A daughter promised an annuity to her mother&#x27;s brother in connection with a property gift. <b>Principle:</b> Under Indian law, consideration may move from the promisee or any other person.</p>
+<h4>Kedarnath Bhattacharji v. Gorie Mohamed (1886)</h4>
+<p class="case"><b>Facts / context:</b> A subscription was acted upon and liability incurred for a public hall. <b>Principle:</b> A subscription promise may be enforceable where liability is incurred on its strength.</p>
+<h4>Abdul Aziz v. Masum Ali (1914)</h4>
+<p class="case"><b>Facts / context:</b> A promise to contribute to mosque repairs was not supported by consideration or incurred liability. <b>Principle:</b> A purely gratuitous promise is generally unenforceable.</p>
+</div></details><details class="topic-card" id="g0-t8"><summary><span class="t-num">8</span>Doctrine of Privity of Contract</summary><div class="topic-body">
+<p>The doctrine means that, as a general rule, only a party to a contract may sue to enforce it. A third-party beneficiary who is not a party cannot ordinarily enforce the contract merely because it benefits them.</p>
+<h4>8.1 Privity of contract versus privity of consideration</h4>
+<div class="tw"><table><thead><tr><th>Privity of contract</th><th>Privity of consideration</th></tr></thead><tbody><tr><td>Concerns who is a party and may enforce contractual rights.</td><td>Concerns who provides consideration.</td></tr><tr><td>A stranger to the contract generally cannot sue.</td><td>Under Section 2(d), consideration may move from the promisee or any other person.</td></tr></tbody></table></div>
+<h4>M.C. Chacko v. State Bank of Travancore (1969)</h4>
+<p class="case"><b>Facts / context:</b> The Supreme Court considered whether a non-party could enforce contractual terms. <b>Principle:</b> A person who is not a party generally cannot enforce a contract, subject to recognised exceptions.</p>
+<h4>Tweddle v. Atkinson (1861)</h4>
+<p class="case"><b>Facts / context:</b> A husband attempted to enforce an agreement between the two fathers to pay him money. <b>Principle:</b> A third-party beneficiary could not sue under the traditional English rule.</p>
+</div></details><details class="topic-card" id="g0-t9"><summary><span class="t-num">9</span>Exceptions to Privity of Contract</summary><div class="topic-body">
+<p>The general rule has recognised exceptions and related legal routes. Whether an exception applies depends on the arrangement and the legal basis pleaded.</p>
+<ol start="1">
+<li><b> Trust:</b> A beneficiary may enforce rights under a valid trust.</li>
+<li><b> Family arrangements:</b> A beneficiary may enforce a benefit under a qualifying family arrangement.</li>
+<li><b> Marriage settlements:</b> A beneficiary may enforce a provision made for them in appropriate circumstances.</li>
+<li><b> Agency:</b> Under Section 182, an agent acts for a principal; Section 226 addresses enforcement of contracts made through an agent.</li>
+<li><b> Assignment:</b> Contractual benefits may be assigned where assignment is legally permitted.</li>
+<li><b> Charge:</b> A third party in whose favour a valid charge is created may enforce the charge.</li>
+<li><b> Acknowledgement / estoppel:</b> In appropriate circumstances, a separate doctrine such as estoppel may prevent denial of an obligation; it is not an automatic exception in every case.</li>
+</ol>
+<h4>Khwaja Muhammad Khan v. Husaini Begum (1910)</h4>
+<p class="case"><b>Facts / context:</b> A marriage arrangement provided an allowance for the bride. <b>Principle:</b> The beneficiary could enforce the provision in the circumstances of the case.</p>
+<h4>M.C. Chacko v. State Bank of Travancore (1969)</h4>
+<p class="case"><b>Facts / context:</b> The Supreme Court restated the general rule and its recognised limits. <b>Principle:</b> A stranger generally cannot sue, subject to established exceptions.</p>
+</div></details><details class="topic-card" id="g0-t10"><summary><span class="t-num">10</span>Standard Form of Contract</summary><div class="topic-body">
+<p>A standard form contract is a pre-drafted contract containing fixed terms prepared by one party for repeated use. The other party generally accepts it on a take-it-or-leave-it basis, with little individual negotiation.</p>
+<h4>10.1 Examples and features</h4>
+<ul>
+<li>•••••••• Insurance policies, bank account terms and loan documents.</li>
+<li>•••••••• Railway and airline tickets.</li>
+<li>•••••••• Online shopping terms and software licences.</li>
+<li>•••••••• Employment agreements and mobile service terms.</li>
+<li>•••••••• Terms are prepared in advance, are uniform and may include exclusion or limitation clauses.</li>
+</ul>
+<h4>10.2 Advantages and disadvantages</h4>
+<div class="tw"><table><thead><tr><th>Advantages</th><th>Disadvantages</th></tr></thead><tbody><tr><td>Saves time and transaction costs.</td><td>Unequal bargaining power.</td></tr><tr><td>Uniformity and consistency.</td><td>Unfair or one-sided clauses may be included.</td></tr><tr><td>Predictable terms for repeated transactions.</td><td>Customers may not read or understand all terms.</td></tr><tr><td>Simplifies mass transactions.</td><td>Little opportunity to negotiate.</td></tr></tbody></table></div>
+<h4>10.3 Legal control</h4>
+<ul>
+<li>•••••••• Section 10: general validity requirements.</li>
+<li>•••••••• Sections 14, 16 and 19A: free consent and undue influence.</li>
+<li>•••••••• Section 23: lawful object and public policy.</li>
+<li>•••••••• Section 28: restraints on legal proceedings, subject to statutory exceptions.</li>
+<li>•••••••• Consumer Protection Act, 2019, Section 2(46): definition of unfair contract; consumer remedies may be available under the Act.</li>
+</ul>
+<h4>Central Inland Water Transport Corp. v. Brojo Nath Ganguly (1986)</h4>
+<p class="case"><b>Facts / context:</b> Employees challenged an oppressive termination clause in service rules. <b>Principle:</b> An unconscionable term imposed by a party with overwhelming bargaining power may be void under Section 23 as opposed to public policy.</p>
+<h4>LIC of India v. Consumer Education &amp; Research Centre (1995)</h4>
+<p class="case"><b>Facts / context:</b> The Court considered fairness in insurance policy terms and the obligations of a public authority. <b>Principle:</b> Public authorities must act fairly; standard policy terms can be judicially scrutinised.</p>
+<h4>Bharathi Knitting Co. v. DHL Worldwide Express Courier Division (1996)</h4>
+<p class="case"><b>Facts / context:</b> A dispute concerned limitation of liability in a courier consignment document. <b>Principle:</b> Accepted contractual terms may bind parties, subject to applicable law and grounds for challenge.</p>
+</div></details><details class="topic-card" id="g0-t11"><summary><span class="t-num">11</span>Essential Sections – Quick Revision</summary><div class="topic-body">
+<div class="tw"><table><thead><tr><th>Section / Article</th><th>Topic</th></tr></thead><tbody><tr><td>2(a)–2(j)</td><td>Definitions: proposal, acceptance, consideration, agreement, contract, void and voidable contract</td></tr><tr><td>3</td><td>Communication, acceptance and revocation</td></tr><tr><td>4</td><td>When communication is complete</td></tr><tr><td>5</td><td>Revocation of proposals and acceptances</td></tr><tr><td>6</td><td>Modes of revocation</td></tr><tr><td>7</td><td>Acceptance must be absolute</td></tr><tr><td>8</td><td>Acceptance by performing conditions</td></tr><tr><td>9</td><td>Express and implied promises</td></tr><tr><td>10</td><td>What agreements are contracts</td></tr><tr><td>11–12</td><td>Competency and sound mind</td></tr><tr><td>13–19A</td><td>Consent, free consent and vitiating factors</td></tr><tr><td>23–25</td><td>Lawful object and consideration; agreements without consideration</td></tr><tr><td>29</td><td>Uncertainty</td></tr><tr><td>56</td><td>Impossibility</td></tr><tr><td>63</td><td>Remission</td></tr><tr><td>70</td><td>Non-gratuitous acts</td></tr><tr><td>182, 226</td><td>Agency and enforcement of agent&#x27;s contracts</td></tr><tr><td>Article 299</td><td>Government contracts</td></tr><tr><td>IT Act Section 10A</td><td>Electronic contracts</td></tr></tbody></table></div>
+</div></details><details class="topic-card" id="g0-t12"><summary><span class="t-num">12</span>Landmark Cases – Quick Revision</summary><div class="topic-body">
+<div class="tw"><table><thead><tr><th>Case</th><th>Principle</th></tr></thead><tbody><tr><td>Carlill v. Carbolic Smoke Ball (1893)</td><td>General offer; acceptance by performance</td></tr><tr><td>Harvey v. Facey (1893)</td><td>Price information is not necessarily an offer</td></tr></tbody></table></div>
+<div class="tw"><table><thead><tr><th>Case</th><th>Principle</th></tr></thead><tbody><tr><td>Lalman Shukla v. Gauri Dutt (1913)</td><td>Knowledge of offer</td></tr><tr><td>Pharmaceutical Society v. Boots (1953)</td><td>Shop display is invitation to offer</td></tr><tr><td>Hyde v. Wrench (1840)</td><td>Counter-offer</td></tr><tr><td>Felthouse v. Bindley (1862)</td><td>Silence is not acceptance</td></tr><tr><td>Bhagwandas Kedia (1966)</td><td>Instantaneous communication</td></tr><tr><td>Byrne v. Van Tienhoven (1880)</td><td>Communication of revocation</td></tr><tr><td>Dickinson v. Dodds (1876)</td><td>Knowledge of inconsistent conduct</td></tr><tr><td>Mohori Bibee (1903)</td><td>Minor&#x27;s agreement void</td></tr><tr><td>Balfour v. Balfour (1919)</td><td>Intention to create legal relations</td></tr><tr><td>Durga Prasad v. Baldeo (1880)</td><td>Consideration at promisor&#x27;s desire</td></tr><tr><td>Chinnaya v. Ramaya (1882)</td><td>Consideration may move from another person</td></tr><tr><td>Kedarnath v. Gorie Mohamed (1886)</td><td>Subscription; liability incurred</td></tr><tr><td>Abdul Aziz v. Masum Ali (1914)</td><td>Gratuitous promise</td></tr><tr><td>M.C. Chacko (1969)</td><td>Privity of contract</td></tr><tr><td>Khwaja Muhammad Khan (1910)</td><td>Marriage arrangement beneficiary</td></tr><tr><td>B.K. Mondal &amp; Sons (1962)</td><td>Section 70 restitution</td></tr><tr><td>K.P. Chowdhry (1966)</td><td>Article 299 formalities</td></tr><tr><td>Central Inland Water Transport (1986)</td><td>Unconscionable standard terms</td></tr><tr><td>LIC v. Consumer Education (1995)</td><td>Fairness of insurance terms</td></tr><tr><td>Bharathi Knitting v. DHL (1996)</td><td>Accepted standard terms</td></tr></tbody></table></div>
+</div></details></div><div class="unit-block" id="g1"><h3 class="unit-title">PART A – 2-Mark Questions with Answers</h3><details class="topic-card" id="g1-t0"><summary><span class="t-num">1</span>Define a contract.</summary><div class="topic-body">
+<p>Section 2(h): An agreement enforceable by law is a contract.</p>
+</div></details><details class="topic-card" id="g1-t1"><summary><span class="t-num">2</span>Define an offer.</summary><div class="topic-body">
+<p>Section 2(a): A proposal is willingness to do or abstain from doing something to obtain another&#x27;s assent.</p>
+</div></details><details class="topic-card" id="g1-t2"><summary><span class="t-num">3</span>What is acceptance?</summary><div class="topic-body">
+<p>Section 2(b): The assent of the person to whom a proposal is made; an accepted proposal becomes a promise.</p>
+</div></details><details class="topic-card" id="g1-t3"><summary><span class="t-num">4</span>What is consideration?</summary><div class="topic-body">
+<p>Section 2(d): An act, abstinence or promise given at the desire of the promisor.</p>
+</div></details><details class="topic-card" id="g1-t4"><summary><span class="t-num">5</span>What is a void agreement?</summary><div class="topic-body">
+<p>Section 2(g): An agreement not enforceable by law.</p>
+</div></details><details class="topic-card" id="g1-t5"><summary><span class="t-num">6</span>What is a voidable contract?</summary><div class="topic-body">
+<p>Section 2(i): A contract enforceable at the option of one or more parties, but not at the option of the others.</p>
+</div></details><details class="topic-card" id="g1-t6"><summary><span class="t-num">7</span>State the essentials of a valid contract.</summary><div class="topic-body">
+<p>Free consent, competent parties, lawful consideration, lawful object and not expressly void under Section 10, along with the other applicable requirements.</p>
+</div></details><details class="topic-card" id="g1-t7"><summary><span class="t-num">8</span>What is a general offer?</summary><div class="topic-body">
+<p>An offer made to the public at large, accepted by anyone who fulfils its conditions.</p>
+</div></details><details class="topic-card" id="g1-t8"><summary><span class="t-num">9</span>What is a counter-offer?</summary><div class="topic-body">
+<p>A response that changes the original offer&#x27;s terms; it is a new offer, not acceptance.</p>
+</div></details><details class="topic-card" id="g1-t9"><summary><span class="t-num">10</span>What is free consent?</summary><div class="topic-body">
+<p>Under Section 14, consent not caused by coercion, undue influence, fraud, misrepresentation or mistake.</p>
+</div></details><details class="topic-card" id="g1-t10"><summary><span class="t-num">11</span>What is revocation of an offer?</summary><div class="topic-body">
+<p>Withdrawal of an offer before acceptance becomes complete against the proposer, under Section 5.</p>
+</div></details><details class="topic-card" id="g1-t11"><summary><span class="t-num">12</span>What is privity of contract?</summary><div class="topic-body">
+<p>The general rule that only parties to a contract may enforce its terms.</p>
+</div></details><details class="topic-card" id="g1-t12"><summary><span class="t-num">13</span>What is a standard form contract?</summary><div class="topic-body">
+<p>A pre-drafted contract with fixed terms generally accepted without individual negotiation.</p>
+</div></details><details class="topic-card" id="g1-t13"><summary><span class="t-num">14</span>What is a government contract?</summary><div class="topic-body">
+<p>A contract made by or on behalf of the Union or a State, subject to Article 299 formalities.</p>
+</div></details><details class="topic-card" id="g1-t14"><summary><span class="t-num">15</span>State the rule in Section 25.</summary><div class="topic-body">
+<p>An agreement without consideration is generally void, subject to statutory exceptions.</p>
+</div></details></div><div class="unit-block" id="g2"><h3 class="unit-title">PART B – 5-Mark Questions with Model Answers</h3><details class="topic-card" id="g2-t0"><summary><span class="t-num">1</span>Explain the essentials of a valid contract.</summary><div class="topic-body">
+<p>Section 2(h) defines a contract as an agreement enforceable by law. Section 10 requires free consent, competent parties, lawful consideration and lawful object, and that the agreement is not expressly void. There must be a proposal and acceptance; acceptance must be absolute under Section 7. Terms should be certain under Section 29 and performance possible under Section 56.<b> Cases:</b> Mohori Bibee v. Dharmodas Ghose (minor&#x27;s agreement void); Balfour v. Balfour (intention); Carlill v. Carbolic Smoke Ball (general offer).</p>
+</div></details><details class="topic-card" id="g2-t1"><summary><span class="t-num">2</span>Explain the essentials of a valid offer.</summary><div class="topic-body">
+<p>Under Section 2(a), a proposal is willingness to do or abstain from doing something to obtain assent. It must be communicated, certain, intended to obtain assent and capable of acceptance. It may be express or implied (Section 9), specific or general. An invitation to offer is not itself an offer.<b> Cases:</b> Carlill (general offer); Harvey v. Facey (price statement); Lalman Shukla (knowledge of offer).</p>
+</div></details><details class="topic-card" id="g2-t2"><summary><span class="t-num">3</span>Explain the essentials of valid acceptance.</summary><div class="topic-body">
+<p>Acceptance is defined in Section 2(b). Section 7 requires it to be absolute and unqualified. It should be communicated by the offeree, within the prescribed or reasonable time, before revocation, and in the prescribed or usual manner. Section 8 recognises acceptance by performance. Silence generally does not amount to acceptance. <b>Cases:</b> Hyde v. Wrench; Felthouse v. Bindley; Bhagwandas Kedia.</p>
+</div></details><details class="topic-card" id="g2-t3"><summary><span class="t-num">4</span>Explain communication of offer and acceptance.</summary><div class="topic-body">
+<p>Sections 3 and 4 govern communication and completion. An offer is complete when it comes to the offeree&#x27;s knowledge. Acceptance is complete against the proposer when put into transmission beyond the acceptor&#x27;s control, and against the acceptor when it comes to the proposer&#x27;s knowledge. The rules differ for revocation.<b> Case:</b> Bhagwandas Goverdhandas Kedia v. Girdharilal (1966), on instantaneous telephone communication.</p>
+</div></details><details class="topic-card" id="g2-t4"><summary><span class="t-num">5</span>Explain revocation of offer and acceptance.</summary><div class="topic-body">
+<p>Section 5 permits revocation of a proposal before acceptance is complete against the proposer, and revocation of acceptance before it is complete against the acceptor. Section 6 recognises notice, lapse of prescribed or reasonable time, failure of a condition precedent, and death or insanity known to the acceptor before acceptance. <b>Cases:</b> Byrne v. Van Tienhoven (revocation effective on communication); Dickinson v. Dodds (knowledge of inconsistent sale).</p>
+</div></details><details class="topic-card" id="g2-t5"><summary><span class="t-num">6</span>Explain consideration and its salient features.</summary><div class="topic-body">
+<p>Section 2(d) defines consideration. It must be at the desire of the promisor; may move from the promisee or any other person; may be past, present or future; must be real and lawful; and need not be adequate.<b> Cases:</b> Durga Prasad v. Baldeo (promisor&#x27;s desire); Chinnaya v. Ramaya (third-party consideration); Kedarnath v. Gorie Mohamed (liability incurred on subscription).</p>
+</div></details><details class="topic-card" id="g2-t6"><summary><span class="t-num">7</span>Explain exceptions to no consideration, no contract.</summary><div class="topic-body">
+<p>Section 25 makes an agreement without consideration generally void. Exceptions include a written and registered promise based on natural love and affection between near relatives (25(1)); promise to compensate for voluntary services (25(2)); and a written, signed promise to pay a time-barred debt (25(3)). Completed gifts are preserved by Explanation 1. Section 185 says no consideration is necessary to create agency; Section 63 permits remission. <b>Case:</b> Chinnaya v. Ramaya.</p>
+</div></details><details class="topic-card" id="g2-t7"><summary><span class="t-num">8</span>Explain privity of contract and its exceptions.</summary><div class="topic-body">
+<p>Privity means a stranger to a contract generally cannot sue to enforce it. Recognised routes include trust beneficiaries, certain family or marriage arrangements, agency (Sections 182 and 226), assignment and enforcement of a valid charge. Estoppel may apply on its own requirements.<b> Cases:</b> M.C. Chacko v. State Bank of Travancore (general rule); Khwaja Muhammad Khan v. Husaini Begum (marriage arrangement beneficiary).</p>
+</div></details></div><div class="unit-block" id="g3"><h3 class="unit-title">PART C – 15-Mark Essay Questions with Model Answers</h3><details class="topic-card" id="g3-t0"><summary><span class="t-num">1</span>Define a contract and explain the essentials of a valid contract with landmark cases.</summary><div class="topic-body">
+<p><b>Introduction:</b> The Indian Contract Act, 1872 governs general contractual relationships. Section 2(h) defines a contract as an agreement enforceable by law. Section 2(e) defines an agreement as promises forming consideration for each other. Thus, an agreement plus legal enforceability amounts to a contract.</p>
+<p><b>Essentials:</b> (1) A proposal and acceptance are required under Sections 2(a) and 2(b). (2) Parties must intend legal consequences. (3) Consideration must be lawful under Sections 2(d) and 23. (4) Parties must be competent under Section 11. (5) Consent must be free under Section 14. (6) Object must be lawful under Section 23. (7) Terms must be certain under Section 29. (8) Performance must be possible under Section 56. (9) The agreement must not be expressly declared void.</p>
+<p><b>Cases:</b> Carlill v. Carbolic Smoke Ball Co. (general offer); Balfour v. Balfour (intention); Mohori Bibee v. Dharmodas Ghose (minor&#x27;s agreement); Durga Prasad v. Baldeo (consideration at promisor&#x27;s desire).</p>
+<p><b>Conclusion:</b> Section 10 is the central statutory test. An agreement becomes a valid contract only when the applicable legal requirements are fulfilled.</p>
+</div></details><details class="topic-card" id="g3-t1"><summary><span class="t-num">2</span>Define offer and acceptance. Explain their essentials and rules of communication and revocation.</summary><div class="topic-body">
+<p><b>Introduction:</b> Offer and acceptance are the foundation of contract formation.</p>
+<p><b>Offer:</b> Section 2(a) defines a proposal as willingness to do or abstain from doing something to obtain assent. A valid offer must be communicated, certain, intended to obtain assent and capable of acceptance. It may be express or implied (Section 9), and specific or general. An invitation to offer must be distinguished from an offer.</p>
+<p><b>Acceptance:</b> Section 2(b) defines acceptance as assent to the proposal. Under Section 7 it must be absolute and unqualified. It should be communicated by the offeree, within time, before revocation and in the prescribed or usual manner. Section 8 recognises acceptance by performance.</p>
+<p><b>Communication:</b> Sections 3 and 4 govern communication and when it becomes complete. Offer is complete when known to the offeree. Acceptance is complete against the proposer on dispatch beyond the acceptor&#x27;s control, and against the acceptor when received by the proposer.</p>
+<p><b>Revocation:</b> Section 5 governs the time for revoking proposals and acceptances. Section 6 lists notice, lapse of time, failure of a condition precedent and death or insanity known before acceptance. Electronic contracts are recognised by Section 10A of the IT Act, 2000.</p>
+<p><b>Cases:</b> Carlill; Lalman Shukla; Hyde v. Wrench; Felthouse v. Bindley; Bhagwandas Kedia; Byrne v. Van Tienhoven.</p>
+<p><b>Conclusion:</b> A valid offer followed by absolute acceptance creates a promise; communication and revocation rules determine whether the contract has arisen.</p>
+</div></details><details class="topic-card" id="g3-t2"><summary><span class="t-num">3</span>Define consideration and explain its essentials, types and exceptions with cases.</summary><div class="topic-body">
+<p><b>Introduction:</b> Section 2(d) defines consideration as an act, abstinence or promise done at the desire of the promisor by the promisee or any other person.</p>
+<p><b>Essentials:</b> It must be at the promisor&#x27;s desire; may move from the promisee or any other person; may be past, present or future; must be real and lawful; and need not be adequate.</p>
+<p><b>Types:</b> Past consideration is an act already done at the promisor&#x27;s desire; present consideration is performed at the time of the promise; future consideration is a promise of later performance.</p>
+<p><b>General rule:</b> Section 25 says an agreement without consideration is generally void. Exceptions include: (1) written and registered promise based on natural love and affection between near relatives; (2) promise to compensate for voluntary services; (3) written and signed promise to pay a time-barred debt. Completed gifts are protected by Explanation 1. Section 185 removes the need for consideration to create agency; Section 63 permits remission.</p>
+<p><b>Cases:</b> Durga Prasad v. Baldeo; Chinnaya v. Ramaya; Kedarnath v. Gorie Mohamed; Abdul Aziz v. Masum Ali.</p>
+<p><b>Conclusion:</b> Consideration supplies legal value to a promise, while Section 25 recognises defined exceptions.</p>
+</div></details><details class="topic-card" id="g3-t3"><summary><span class="t-num">4</span>Explain the doctrine of privity of contract and its exceptions with landmark cases.</summary><div class="topic-body">
+<p><b>Introduction:</b> The doctrine of privity provides that only a party to a contract can ordinarily enforce its terms. A third-party beneficiary cannot sue merely because the contract benefits them.</p>
+<p><b>General rule:</b> A stranger to a contract cannot ordinarily enforce contractual rights. This differs from privity of consideration: Section 2(d) allows consideration to move from the promisee or any other person, but it does not make every beneficiary a contracting party.</p>
+<p><b>Exceptions / recognised routes:</b> (1) Beneficiary under a valid trust; (2) qualifying family arrangement; (3) marriage settlement; (4) agency under Sections 182 and 226; (5) assignment of contractual rights where permitted; (6) valid charge created for a third party; and (7) estoppel or acknowledgement where the independent requirements of that doctrine are met.</p>
+<p><b>Cases:</b> M.C. Chacko v. State Bank of Travancore reaffirmed the general rule. Khwaja Muhammad Khan v. Husaini Begum recognised enforcement by a beneficiary under a marriage arrangement. Tweddle v. Atkinson is the classic English authority on the general rule.</p>
+<p><b>Conclusion:</b> Privity protects contractual boundaries, while established exceptions protect beneficiaries in legally recognised circumstances.</p>
+</div></details><details class="topic-card" id="g3-t4"><summary><span class="t-num">5</span>Explain standard form contracts, their advantages, disadvantages and judicial control.</summary><div class="topic-body">
+<p><b>Introduction:</b> A standard form contract is pre-drafted for repeated use and is usually accepted without individual negotiation. Examples include insurance, banking, travel, online shopping and software terms.</p>
+<p><b>Features:</b> Terms are prepared in advance, uniform, often lengthy and may include exclusion or limitation clauses. One party may have stronger bargaining power.</p>
+<p><b>Advantages:</b> Saves time and cost, promotes uniformity, simplifies mass transactions and makes terms predictable.</p>
+<p><b>Disadvantages:</b> Unequal bargaining power, lack of negotiation, unread terms and possible unfair or oppressive clauses.</p>
+<p><b>Judicial and statutory control:</b> Sections 10, 14, 16, 19A, 23 and 28 of the Contract Act may be relevant. Section 2(46) of the Consumer Protection Act, 2019 defines unfair contract in the consumer context.</p>
+<p><b>Cases:</b> Central Inland Water Transport Corp. v. Brojo Nath Ganguly (unconscionable term); LIC v. Consumer Education &amp; Research Centre (fairness of policy terms); Bharathi Knitting Co. v. DHL (accepted terms and liability conditions).</p>
+<p><b>Conclusion:</b> Standard forms are commercially useful, but unfair clauses may be scrutinised under contract, constitutional and consumer law.</p>
+</div></details><details class="topic-card" id="g3-t5"><summary><span class="t-num">6</span>Explain government contracts under Article 299 with case laws.</summary><div class="topic-body">
+<p><b>Introduction:</b> Government contracts are agreements made by or on behalf of the Union or a State for public works, supplies, services and procurement.</p>
+<p><b>Article 299(1):</b> A government contract must be expressed to be made by the President or Governor, as applicable; executed on their behalf; and executed by an authorised person in the manner directed. Article 299(2) protects the President or Governor from personal liability in respect of such contracts.</p>
+<p><b>Features:</b> Compliance with Article 299 is mandatory. Authority and execution must be proper. Government action must also comply with applicable public law requirements, including Article 14. A defective contract cannot ordinarily be enforced as a contract against Government, but Section 70 restitution may be available if its conditions are satisfied.</p>
+<p><b>Cases:</b> K.P. Chowdhry v. State of Madhya Pradesh (mandatory formalities); State of West Bengal v. B.K. Mondal &amp; Sons (Section 70 benefit); Bhikraj Jaipuria v. Union of India (Article 299 requirements).</p>
+<p><b>Conclusion:</b> Article 299 ensures constitutional formality and authorised execution, while Section 70 may prevent unjust retention of benefits.</p>
+</div></details></div><div class="unit-block" id="g4"><h3 class="unit-title">PART D – Multiple-Choice Questions (25)</h3><details class="topic-card" id="g4-t0"><summary><span class="t-num">?</span>PART D – Multiple-Choice Questions (25)</summary><div class="topic-body">
+<div class="mcq-set" data-total="25"><div class="mcq-bar"><span class="mcq-score">Answers revealed: 0 / 25</span><button class="mcq-reset" type="button">Reset</button></div><div class="mcq" data-ans="A"><p class="mq"><span class="qn">1</span>Who defines a contract under the Indian Contract Act?</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: A. Section 2(h)</b></div></div><div class="mcq" data-ans="A"><p class="mq"><span class="qn">2</span>Which section defines an offer?</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: A. Section 2(a)</b></div></div><div class="mcq" data-ans="B"><p class="mq"><span class="qn">3</span>Which section defines acceptance?</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: B. Section 2(b)</b></div></div><div class="mcq" data-ans="C"><p class="mq"><span class="qn">4</span>Which section defines consideration?</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: C. Section 2(d)</b></div></div><div class="mcq" data-ans="C"><p class="mq"><span class="qn">5</span>Which section states the essentials of a valid contract?</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: C. Section 10</b></div></div><div class="mcq" data-ans="B"><p class="mq"><span class="qn">6</span>Competency to contract is governed by:</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: B. Section 11</b></div></div><div class="mcq" data-ans="B"><p class="mq"><span class="qn">7</span>Which case held a minor&#x27;s agreement void?</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: B. Mohori Bibee v. Dharmodas Ghose</b></div></div><div class="mcq" data-ans="A"><p class="mq"><span class="qn">8</span>Communication of proposals is governed by:</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: A. Section 3</b></div></div><div class="mcq" data-ans="B"><p class="mq"><span class="qn">9</span>Completion of communication is governed by:</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: B. Section 4</b></div></div><div class="mcq" data-ans="B"><p class="mq"><span class="qn">10</span>Acceptance must be what under Section 7?</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: B. Absolute and unqualified</b></div></div><div class="mcq" data-ans="A"><p class="mq"><span class="qn">11</span>Counter-offer is associated with:</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: A. Hyde v. Wrench</b></div></div><div class="mcq" data-ans="B"><p class="mq"><span class="qn">12</span>Silence is generally not acceptance in:</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: B. Felthouse v. Bindley</b></div></div><div class="mcq" data-ans="C"><p class="mq"><span class="qn">13</span>Revocation of proposals and acceptances is governed by:</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: C. Section 5</b></div></div><div class="mcq" data-ans="A"><p class="mq"><span class="qn">14</span>Modes of revocation are governed by:</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: A. Section 6</b></div></div><div class="mcq" data-ans="B"><p class="mq"><span class="qn">15</span>Electronic contracts are recognised by Section 10A of:</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: B. Information Technology Act, 2000</b></div></div><div class="mcq" data-ans="C"><p class="mq"><span class="qn">16</span>Government contracts are governed constitutionally by:</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: C. Article 299</b></div></div><div class="mcq" data-ans="C"><p class="mq"><span class="qn">17</span>No consideration, no contract is the general rule in:</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: C. Section 25</b></div></div><div class="mcq" data-ans=""><p class="mq"><span class="qn">18</span>Consideration may move from:</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: C. Promisee or any other person</b></div></div><div class="mcq" data-ans=""><p class="mq"><span class="qn">19</span>Lawful consideration and object are addressed in:</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: C. Section 23</b></div></div><div class="mcq" data-ans=""><p class="mq"><span class="qn">20</span>Third-party consideration is illustrated by:</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: A. Chinnaya v. Ramaya</b></div></div><div class="mcq" data-ans=""><p class="mq"><span class="qn">21</span>Privity of contract is associated with:</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: A. M.C. Chacko v. State Bank of Travancore</b></div></div><div class="mcq" data-ans=""><p class="mq"><span class="qn">22</span>Marriage arrangement beneficiary case:</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: A. Khwaja Muhammad Khan v. Husaini Begum</b></div></div><div class="mcq" data-ans=""><p class="mq"><span class="qn">23</span>Unconscionable standard form terms case:</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: A. Central Inland Water Transport v. Brojo Nath Ganguly</b></div></div><div class="mcq" data-ans=""><p class="mq"><span class="qn">24</span>Agent and principal are defined in:</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: D. Section 182</b></div></div><div class="mcq" data-ans=""><p class="mq"><span class="qn">25</span>Non-gratuitous acts are addressed by:</p><button type="button" class="reveal">Show answer</button><div class="mx" hidden><b>Answer: B. Section 70</b></div></div></div>
+</div></details></div><div class="unit-block" id="g5"><h3 class="unit-title">PART E – Fill in the Blanks with Answers</h3><details class="topic-card" id="g5-t0"><summary><span class="t-num">✎</span>PART E – Fill in the Blanks with Answers</summary><div class="topic-body">
+<ol start="1">
+<li>An agreement enforceable by law is called a ______. <b>Answer:</b> Contract</li>
+<li>Section ______ defines an offer. <b>Answer:</b> 2(a)</li>
+<li>Section ______ defines acceptance. <b>Answer:</b> 2(b)</li>
+<li>Section ______ defines consideration. <b>Answer:</b> 2(d)</li>
+<li>Section ______ defines a contract. <b>Answer:</b> 2(h)</li>
+<li>Section ______ deals with essentials of a valid contract. <b>Answer:</b> 10</li>
+<li>Section ______ deals with competency to contract. <b>Answer:</b> 11</li>
+<li>Section ______ defines free consent. <b>Answer:</b> 14</li>
+<li>Section ______ deals with lawful consideration and object. <b>Answer:</b> 23</li>
+<li>Section ______ deals with agreements without consideration. <b>Answer:</b> 25</li>
+<li>Section ______ deals with communication of proposals. <b>Answer:</b> 3</li>
+<li>Section ______ deals with completion of communication. <b>Answer:</b> 4</li>
+<li>Section ______ deals with revocation of proposals and acceptances. <b>Answer:</b> 5</li>
+<li>Acceptance must be absolute and unqualified under Section ______. <b>Answer:</b> 7</li>
+<li>Section ______ deals with acceptance by performance. <b>Answer:</b> 8</li>
+<li>Government contracts are addressed by Article ______ of the Constitution. <b>Answer:</b> 299</li>
+<li>Electronic contracts are recognised by Section ______ of the IT Act. <b>Answer:</b> 10A</li>
+<li>The minor&#x27;s agreement case is ______. <b>Answer:</b> Mohori Bibee v. Dharmodas Ghose</li>
+<li>The general offer case is ______. <b>Answer:</b> Carlill v. Carbolic Smoke Ball Co.</li>
+<li>The counter-offer case is ______. <b>Answer:</b> Hyde v. Wrench</li>
+<li>The silence and acceptance case is ______. <b>Answer:</b> Felthouse v. Bindley</li>
+<li>Consideration at the promisor&#x27;s desire is illustrated by ______. <b>Answer:</b> Durga Prasad v. Baldeo</li>
+<li>Third-party consideration is illustrated by ______. <b>Answer:</b> Chinnaya v. Ramaya</li>
+<li>The doctrine preventing strangers from enforcing contracts is ______. <b>Answer:</b> Privity of contract</li>
+<li>Section ______ defines agent and principal. <b>Answer:</b> 182</li>
+</ol>
+</div></details></div><div class="unit-block" id="g6"><h3 class="unit-title">Final Revision</h3><details class="topic-card" id="g6-t0"><summary><span class="t-num">★</span>Final Exam Preparation Checklist</summary><div class="topic-body">
+<ul>
+<li>•••••••• Memorise Sections 2(a)–2(j), 3–10, 11–14, 23, 25, 29, 56, 63, 70, 182 and 226.</li>
+<li>•••••••• Prepare Article 299 and IT Act Section 10A separately.</li>
+<li>•••••••• Learn at least one or two landmark cases for each major topic.</li>
+<li>•••••••• For a 15-mark answer, use headings and explain facts and legal principle of cases.</li>
+<li>•••••••• Do not confuse privity of contract with privity of consideration.</li>
+<li>•••••••• Do not state that every advertisement is an offer; distinguish general offers from invitations to offer.</li>
+<li>•••••••• Do not state that every third-party beneficiary can sue; explain the general rule and recognised exceptions.</li>
+</ul>
+<h4>Reference Sources</h4>
+<ol start="1">
+<li>India Code – The Indian Contract Act, 1872: Official India Code Act page.</li>
+<li>India Code – PDF of the Indian Contract Act, 1872: Bare Act PDF.</li>
+<li>India Code – Section 10: Section 10 text.</li>
+<li>India Code – Section 25: Section 25 text.</li>
+<li>Information Technology Act, 2000 – Section 10A: refer to the current official Act text.</li>
+<li>Constitution of India – Article 299: refer to the current official Constitution text.</li>
+</ol>
+<p><b>Disclaimer:</b> This is an examination-oriented study aid, not legal advice. Verify statutory wording, amendments and full judgments from authoritative sources and follow your university&#x27;s prescribed syllabus.</p></div></details></div>
+<p style="text-align:center;color:var(--muted);font-size:.78rem;margin-top:30px">Examination-oriented study aid, not legal advice. Verify statutory wording and follow your university's syllabus.</p>
+</div></section>
+  </main>
+
+  <footer id="footer" class="footer">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-5 col-md-12 footer-about">
+          <a href="index.html#hero" class="logo d-flex align-items-center">
+            <span class="sitename">@Anvesh</span>
+          </a>
+          <p>  17.348745 &deg; N, , 78.536249 &deg; E</p>
+
+          <div class="social-links d-flex mt-4">
+            <a href=""><i class="bi bi-twitter-x"></i></a>
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="index.html#hero">Home</a></li>
+            <li><a href="index.html#about">About us</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#portfolio">Terms of service</a></li>
+            <li><a href="index.html#contact">Privacy policy</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="index.html#portfolio">Web Design</a></li>
+            <li><a href="index.html#portfolio">Web Development</a></li>
+            <li><a href="index.html#portfolio">Product Management</a></li>
+            <li><a href="index.html#portfolio">Marketing</a></li>
+            <li><a href="index.html#portfolio">Graphic Design</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
+          <h4>Contact Us</h4>
+          <p>Anvesh Kumar aavula</p>
+          <p>Hyderabad, Telanagana</p>
+          <p>India</p>
+          <p class="mt-4"><strong>Phone:</strong> <span>+91 8121 957 441</span></p>
+          <p><strong>Email:</strong> <span>anveshkumaraavula1987@gmail.com</span></p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>&copy; <span>Copyright</span> <strong class="px-1 sitename">@.28.Leo</strong> <span>All Rights Reserved</span></p>
+      <div class="credits">
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> | <a href="https://bootstrapmade.com/tools/">DevTools</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+  <script>
+(function(){
+
+const $=s=>[...document.querySelectorAll(s)];
+$('[data-all]').forEach(b=>b.onclick=()=>$('details.topic-card').forEach(d=>d.open=b.dataset.all=='1'));
+document.getElementById('q').oninput=e=>{const v=e.target.value.toLowerCase().trim();$('details.topic-card').forEach(d=>{const m=!v||d.textContent.toLowerCase().includes(v);d.classList.toggle('hide',!m);if(v&&m)d.open=true})};
+addEventListener('scroll',()=>{document.querySelector('.pbar').style.width=(scrollY/(document.body.scrollHeight-innerHeight)*100)+'%'});
+document.addEventListener('click',e=>{const r=e.target.closest('.reveal');if(r){r.nextElementSibling.hidden=false;r.hidden=true;sc()}
+if(e.target.closest('.mcq-reset')){$('.mx').forEach(x=>x.hidden=true);$('.reveal').forEach(x=>x.hidden=false);sc()}});
+function sc(){const t=$('.mcq').length,s=$('.mx:not([hidden])').length;const el=document.querySelector('.mcq-score');if(el)el.textContent='Answers revealed: '+s+' / '+t}
+
+})();
+</script>
+
+</body>
+
+</html>

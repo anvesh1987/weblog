@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Paper IV: Law of Torts | Unit-wise Essential Sections &amp; Landmark Case Laws | Anvesh Kumar Aavula</title>
+  <meta name="description" content="Paper IV: Law of Torts: Unit-wise Essential Sections &amp; Landmark Case Laws, LLB Semester I, Palamuru University.">
+  <meta name="keywords" content="LLB, Paper IV: Law of Torts, Palamuru University, Semester I">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <style>
+  :root {
+    --bg: #0f1117;
+    --card: #171a23;
+    --row-hover: #1f2330;
+    --border: #262b3a;
+    --text: #eef0f5;
+    --muted: #9aa1b4;
+    --accent1: #6c8cff;
+    --accent2: #c792ea;
+    --accent3: #4dd4ac;
+    --accent4: #ffd166;
+  }
+  * { box-sizing: border-box; }
+
+  .llb-page {
+    background: var(--bg);
+    color: var(--text);
+    padding: 40px 0 80px;
+    min-height: 100vh;
+  }
+  .llb-header { text-align: center; margin-bottom: 10px; }
+  .llb-header h2 { color: var(--text); font-weight: 800; font-size: 2rem; }
+  .llb-header p { color: var(--muted); font-size: .95rem; font-style: italic; margin-top: 8px; }
+
+  .paper-meta {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: .82rem;
+    color: var(--muted);
+  }
+  .paper-meta span {
+    display: inline-block;
+    padding: 5px 14px;
+    border-radius: 999px;
+    background: rgba(199,146,234,.12);
+    border: 1px solid rgba(199,146,234,.25);
+    color: var(--accent2);
+    font-weight: 700;
+    margin: 0 4px;
+  }
+
+  /* Unit-level jump legend */
+  .unit-legend {
+    display: flex; flex-wrap: wrap; gap: 10px;
+    justify-content: center; margin-bottom: 40px;
+  }
+  .unit-legend a {
+    text-decoration: none; padding: 7px 16px; border-radius: 999px;
+    font-size: .8rem; font-weight: 700; color: var(--accent1);
+    background: rgba(108,140,255,.12); border: 1px solid rgba(108,140,255,.25);
+    transition: background .15s ease;
+  }
+  .unit-legend a:hover { background: rgba(108,140,255,.22); }
+
+  .unit-block { margin-bottom: 48px; scroll-margin-top: 150px; }
+  .unit-title {
+    color: var(--accent1); font-weight: 800; font-size: 1.25rem;
+    margin-bottom: 16px; padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  /* Topic-level jump pills within a unit */
+  .topic-legend {
+    display: flex; flex-wrap: wrap; gap: 8px;
+    margin-bottom: 20px;
+  }
+  .topic-legend a {
+    text-decoration: none; padding: 5px 12px; border-radius: 8px;
+    font-size: .74rem; font-weight: 600; color: var(--muted);
+    background: var(--card); border: 1px solid var(--border);
+    transition: all .15s ease;
+  }
+  .topic-legend a:hover { color: var(--accent3); border-color: rgba(77,212,172,.35); }
+
+  details.topic-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    margin-bottom: 12px;
+    overflow: hidden;
+    scroll-margin-top: 150px;
+    box-shadow: 0 6px 20px rgba(0,0,0,.18);
+  }
+  details.topic-card > summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 14px 20px;
+    font-weight: 700;
+    font-size: .95rem;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: background .15s ease;
+  }
+  details.topic-card > summary::-webkit-details-marker { display: none; }
+  details.topic-card > summary:hover { background: var(--row-hover); }
+  .t-num {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 26px; height: 26px; border-radius: 50%;
+    background: rgba(255,209,102,.15); color: var(--accent4);
+    font-size: .78rem; font-weight: 800; flex-shrink: 0;
+  }
+  details.topic-card[open] > summary {
+    border-bottom: 1px solid var(--border);
+    background: rgba(255,255,255,.02);
+  }
+
+  .topic-body { padding: 4px 22px 20px 58px; font-size: .87rem; line-height: 1.75; }
+  .topic-body p { margin: 0 0 12px; }
+  .topic-body p:last-child { margin-bottom: 0; }
+  .topic-body ul, .topic-body ol { margin: 0 0 12px 20px; padding: 0; }
+  .topic-body li { margin-bottom: 8px; }
+  .topic-body strong { color: var(--accent4); }
+  .topic-body em { color: var(--accent3); font-style: italic; }
+  .topic-body hr { display: none; }
+
+  .readings-block {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px 26px;
+    margin-top: 20px;
+  }
+  .readings-block h3 {
+    font-size: .8rem; text-transform: uppercase; letter-spacing: .6px;
+    color: var(--muted); font-weight: 700; margin: 0 0 14px;
+  }
+  .readings-block ol { margin: 0; padding-left: 20px; }
+  .readings-block li { font-size: .85rem; line-height: 1.7; color: var(--text); margin-bottom: 6px; }
+  .readings-block em { color: var(--muted); }
+
+  @media (max-width: 700px) {
+    .llb-page { padding: 110px 0 60px; }
+    .llb-header h2 { font-size: 1.4rem; }
+    .topic-body { padding: 4px 16px 18px 16px; }
+    details.topic-card > summary { padding: 12px 14px; font-size: .88rem; }
+  }
+  
+.toolbar{position:sticky;top:68px;z-index:20;display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:center;background:rgba(15,17,23,.92);backdrop-filter:blur(8px);padding:10px 12px;border-bottom:1px solid var(--border);margin:0 -12px 24px}
+.toolbar input{flex:1;min-width:180px;max-width:320px;background:var(--card);border:1px solid var(--border);color:var(--text);border-radius:999px;padding:7px 16px;font-size:.85rem;outline:none}.toolbar input:focus{border-color:var(--accent1)}
+.toolbar button{background:var(--card);border:1px solid var(--border);color:var(--muted);border-radius:999px;padding:7px 14px;font-size:.78rem;font-weight:700;cursor:pointer}.toolbar button:hover{color:var(--accent3);border-color:var(--accent3)}
+.llb-page{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}details.topic-card>summary:after{content:"+";margin-left:auto;color:var(--muted);font-size:1.2rem}details.topic-card[open]>summary:after{content:"–"}
+.topic-body h4{font-size:.9rem;color:var(--accent1);margin:18px 0 6px}.topic-body p.case{margin:0 0 8px;padding-left:12px;border-left:3px solid var(--accent2)}.topic-body p.lbl{color:var(--accent4);font-weight:700;margin:12px 0 4px}.topic-body p.ans{color:var(--accent3)}
+.topic-body{padding-left:22px}.tw{overflow-x:auto;margin:8px 0 14px}.topic-body table{width:100%;border-collapse:collapse;font-size:.82rem}.topic-body th,.topic-body td{border:1px solid var(--border);padding:7px 10px;text-align:left;vertical-align:top}.topic-body th{background:rgba(108,140,255,.14);color:var(--accent1)}
+.mcq-bar{display:flex;justify-content:space-between;margin-bottom:12px;font-weight:700}.mcq{border:1px solid var(--border);border-radius:10px;padding:10px 14px;margin-bottom:10px}.mq{font-weight:700;margin:0 0 6px!important}.qn{color:var(--accent4);margin-right:8px}
+.reveal,.mcq-reset{background:transparent;border:1px solid var(--border);color:var(--text);border-radius:8px;padding:4px 12px;cursor:pointer;font:inherit;font-size:.8rem}.reveal:hover{border-color:var(--accent3)}.mx{margin-top:8px;color:var(--accent3)}
+.hide{display:none!important}.pbar{position:fixed;left:0;top:0;height:3px;background:linear-gradient(90deg,var(--accent1),var(--accent3));width:0;z-index:1000}
+@media(max-width:700px){.topic-body{padding:4px 14px 16px}}
+.unit-intro{color:var(--muted);font-size:.88rem;line-height:1.7;margin:0 0 16px}
+</style>
+
+</head>
+
+<body class="index-page">
+
+   <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+	  <img src="assets/img/Anvesh Kumar Aavula.PNG" alt=""> 
+        <h1 class="sitename">@Anvesh</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html#hero">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+		 <li><a href="index.html#services">LLB - Bachelor of Legislative Law</a></li>
+		   		  <li class="dropdown"><a href="#"><span>LLB Notes</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+		  <ul>
+		   <!--<li><a href="#services2">First Year - Semester I</a></li> -->
+		     		     <li class="dropdown"><a href="#"><span>First Year - Semester I</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                 <ul>
+                  <li><a href="index.html#services2">1) LLB Notes - 5 Subjects</a></li>
+				   <li><a href="Bare_Acts_List_LLB_Syllabus_Links.html">2) LLB - Bare Acts</a></li>
+                  <li><a href="index.html#qpapers">3) Previous Question Papers</a></li>
+				  <li><a href="index.html#services3">4) Important Questions Unit Wise</a></li>
+                  <!--<li><a href="#">Deep Dropdown 3</a></li>
+                  <li><a href="#">Deep Dropdown 4</a></li>
+                  <li><a href="#">Deep Dropdown 5</a></li> -->
+                </ul>
+              </li>
+		   </ul>
+		   </li>
+		  		  
+				<!--  <li class="dropdown"><a href="#"><span>LLB - Bachelor of Legislative Law</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+               <li><a href="LLB_Syllabus_Semesterwise.html">LLB - Syllabus Semester Wise</a></li>
+             
+              <li><a href="LLB_Syllabus_Subjectwise_Table_Readings.html">LLB - Subject Wise Suggested Case Laws</a></li>
+			  <li><a href="LLB_Sem1_TimeTable.html">LLB - Semester I Time Table</a></li>
+			  <!--  <li><a href="LLB_Syllabus_Semesterwise.html">LLB - Bachelor of Legislative Law</a></li> -->
+			  <!-- <li class="dropdown"><a href="#"><span>Java Programming</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                 <ul>
+                  <li><a href="#">Deep Dropdown 1</a></li>
+                  <li><a href="#">Deep Dropdown 2</a></li>
+                  <li><a href="#">Deep Dropdown 3</a></li>
+                  <li><a href="#">Deep Dropdown 4</a></li>
+                  <li><a href="#">Deep Dropdown 5</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Dropdown 3</a></li>
+              <li><a href="#">Dropdown 4</a></li>
+            </ul>
+          </li> -->
+          <li><a href="index.html#resume">Resume</a></li>
+          <li><a href="index.html#portfolio">Portfolio</a></li>
+		  
+          <li class="dropdown"><a href="#"><span>B.Tech Subjects</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="Blockchain-Technology-Proj/Blockchain_HomePage.html">Blockchain Technology</a></li>
+              <li><a href="Java-Programming-Proj/JavaProgramming_HomePage.html">Java Programming</a></li>
+              <!--<li><a href="LLB_Syllabus_Semesterwise.html">LLB - Bachelor of Legislative Law</a></li>
+              <li><a href="LLB_Syllabus_Subjectwise_Table_Readings.html">LLB - Readings &amp; Case Laws</a></li> -->
+            </ul>
+          </li>
+		 
+        <!--   <li><a href="index.html#services">Services</a></li> -->
+          <li><a href="index.html#contact">Contact</a></li>
+ <!-- <li><a href="#calendar-check">Calendar</a></li> -->
+         <!-- <<li><a href="LLB_Syllabus_Subjectwise_Table_Readings.html" class="active">LLB - Readings &amp; Case Laws</a></li> -->
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted" href="index.html#calendar-check">Holidays Calendar</a>
+
+    </div>
+  </header>
+
+  <main class="main">
+<div class="pbar"></div>
+<section class="llb-page"><div class="container" style="max-width:900px;margin:0 auto;padding:0 16px">
+<div class="llb-header"><h2>Paper IV: Law of Torts</h2><p>Including Motor Vehicle Accidents and Consumer Protection Laws<br>Unit-wise Essential Sections, Legal Principles &amp; Landmark Case Laws<br>Palamuru University, Mahabubnagar</p></div>
+<div class="paper-meta"><span>Quick Reference</span><span>Units I–V · MV Act 1988 · CP Act 2019</span></div>
+<div class="toolbar"><input id="q" type="search" placeholder="Search topics, sections, cases…"><button data-all="1">Expand all</button><button data-all="0">Collapse all</button></div>
+<div class="unit-legend"><a href="#g0">Overview</a><a href="#g1">UNIT–I – Nature, Definition and General Principles of Tort</a><a href="#g2">UNIT–II – General Defences, Vicarious Liability and Special Liability</a><a href="#g3">UNIT–III – Specific Torts – Person and Immovable Property</a><a href="#g4">UNIT–IV – Movable Property, Accidents, Defamation and Business Torts</a><a href="#g5">UNIT–V – Consumer Protection Laws</a><a href="#g6">Quick Revision</a></div>
+<div class="unit-block" id="g0"><h3 class="unit-title">Overview</h3>
+<details class="topic-card" id="g0-t1" open><summary><span class="t-num">1</span>PAPER-IV: LAW OF TORTS</summary><div class="topic-body">
+<p><b>LL.B. Examination Reference | Indian Law | Tabular Format</b></p>
+<p><b>Important note:</b> Indian tort law is largely uncodified and develops through common-law principles and judicial decisions. The Motor Vehicles Act, 1988 and Consumer Protection Act, 2019 contain specific statutory provisions.</p>
+</div></details></div>
+<div class="unit-block" id="g1"><h3 class="unit-title">UNIT–I – Nature, Definition and General Principles of Tort</h3>
+<details class="topic-card" id="g1-t1"><summary><span class="t-num">1</span>A. Essential legal principles and statutory references</summary><div class="topic-body">
+<div class="tw"><table>
+<tr><th><b>No.</b></th><th><b>Topic</b></th><th><b>Essential section / legal principle</b></th><th><b>Functionality and examination points</b></th></tr>
+<tr><td>1</td><td>Nature of tort</td><td>Common law; no single comprehensive Indian Tort Act</td><td>Civil remedy for wrongful acts causing legal injury; usual remedy is unliquidated damages.</td></tr>
+<tr><td>2</td><td>Definition</td><td>Winfield and Salmond theories</td><td>Civil wrong, other than breach of contract or trust, for which the usual remedy is an action for unliquidated damages.</td></tr>
+<tr><td>3</td><td>Elements</td><td>Wrongful act/omission; legal damage; legal remedy</td><td>Basic requirements for tortious liability.</td></tr>
+<tr><td>4</td><td>Development</td><td>English common law applied and developed by Indian courts</td><td>Applied where suitable to Indian conditions and not inconsistent with Indian law.</td></tr>
+<tr><td>5</td><td>Wrongful act and legal damage</td><td>Injuria = violation of legal right</td><td>Actual financial loss is not always necessary where a legal right is violated.</td></tr>
+<tr><td>6</td><td>Damnum sine injuria</td><td>Damage without legal injury</td><td>Actual loss without violation of a legal right is generally not actionable.</td></tr>
+<tr><td>7</td><td>Injuria sine damno</td><td>Legal injury without actual damage</td><td>Action may lie even where no monetary loss is proved.</td></tr>
+<tr><td>8</td><td>Tort and crime</td><td>Civil liability vs criminal liability under BNS, 2023</td><td>Tort primarily compensates; crime is prosecuted by the State and attracts punishment. One act may create both.</td></tr>
+<tr><td>9</td><td>Tort and contract</td><td>Tortious duties generally imposed by law; contractual duties arise from agreement</td><td>Tort liability may arise without a contractual relationship.</td></tr>
+<tr><td>10</td><td>Fault, intent and malice</td><td>Common-law principles</td><td>Relevant to negligence, deceit, malicious prosecution and defamation; fault is not essential to every tort.</td></tr>
+<tr><td>11</td><td>Negligence</td><td>Duty, breach, causation and damage</td><td>Failure to exercise reasonable care causing foreseeable harm.</td></tr>
+<tr><td>12</td><td>Liability without fault</td><td>Strict and absolute liability</td><td>Liability may arise without proof of negligence or intention, subject to the applicable rule.</td></tr>
+<tr><td>13</td><td>Statutory liability</td><td>Motor Vehicles Act, 1988; Consumer Protection Act, 2019</td><td>Statutes create duties, compensation rights and remedies.</td></tr>
+<tr><td>14</td><td>Parties</td><td>Plaintiff/claimant and defendant/tortfeasor</td><td>Identifies who may sue and who may be liable; survival of claims depends on the cause of action and statute.</td></tr>
+</table></div>
+</div></details>
+<details class="topic-card" id="g1-t2"><summary><span class="t-num">2</span>B. Landmark cases and functionality</summary><div class="topic-body">
+<div class="tw"><table>
+<tr><th><b>No.</b></th><th><b>Case and citation</b></th><th><b>Principle / functionality</b></th></tr>
+<tr><td>1</td><td>Ashby v. White (1703) 2 Ld Raym 938</td><td>Injuria sine damno: violation of a legal right is actionable without proof of monetary loss.</td></tr>
+<tr><td>2</td><td>Gloucester Grammar School Case (1410) Y.B. 11 Hen. IV, f. 47, pl. 21</td><td>Damnum sine injuria: loss caused by lawful competition is not actionable without violation of a legal right.</td></tr>
+<tr><td>3</td><td>Donoghue v. Stevenson [1932] AC 562</td><td>Established the neighbour principle and duty of care in negligence.</td></tr>
+<tr><td>4</td><td>Municipal Corporation of Delhi v. Subhagwanti, AIR 1966 SC 1750</td><td>Public authority may be liable where negligent failure to maintain a structure causes injury.</td></tr>
+<tr><td>5</td><td>Jacob Mathew v. State of Punjab (2005) 6 SCC 1</td><td>Explained negligence, duty of care and professional negligence, particularly in medical cases.</td></tr>
+<tr><td>6</td><td>Rudul Sah v. State of Bihar (1983) 4 SCC 141</td><td>Recognised public-law compensation for violation of fundamental rights.</td></tr>
+<tr><td>7</td><td>Nilabati Behera v. State of Orissa (1993) 2 SCC 746</td><td>Public-law compensation for custodial death; sovereign immunity is no defence to constitutional compensation.</td></tr>
+<tr><td>8</td><td>Hall v. Brooklands Auto-Racing Club [1933] 1 KB 205</td><td>Discussed foreseeable risks and limits of negligence liability.</td></tr>
+</table></div>
+</div></details>
+</div>
+<div class="unit-block" id="g2"><h3 class="unit-title">UNIT–II – General Defences, Vicarious Liability and Special Liability</h3>
+<details class="topic-card" id="g2-t1"><summary><span class="t-num">1</span>A. Essential legal principles</summary><div class="topic-body">
+<div class="tw"><table>
+<tr><th><b>No.</b></th><th><b>Topic</b></th><th><b>Essential section / principle</b></th><th><b>Functionality and examination points</b></th></tr>
+<tr><td>1</td><td>Volenti non fit injuria</td><td>Common-law defence</td><td>Free and informed consent to a risk may bar a claim for harm within the scope of consent.</td></tr>
+<tr><td>2</td><td>Inevitable accident</td><td>Common-law defence</td><td>May apply where the accident could not be prevented despite reasonable care.</td></tr>
+<tr><td>3</td><td>Act of God</td><td>Common-law defence</td><td>Extraordinary natural event not reasonably foreseeable or preventable may provide a defence.</td></tr>
+<tr><td>4</td><td>Contributory negligence</td><td>Common-law principle</td><td>Damages may be reduced according to claimant's contribution, depending on applicable law.</td></tr>
+<tr><td>5</td><td>Necessity / private defence</td><td>Common-law defences</td><td>Reasonable action to prevent greater harm or protect person/property may be justified, subject to limits.</td></tr>
+<tr><td>6</td><td>Statutory authority</td><td>Common-law defence</td><td>Authorised act may provide a defence if within statutory limits and relevant duties are observed.</td></tr>
+<tr><td>7</td><td>Vicarious liability</td><td>Employer–employee relationship; course of employment</td><td>Employer may be liable for employee's tort committed in the course of employment.</td></tr>
+<tr><td>8</td><td>State liability</td><td>Constitution Articles 32 and 226; public-law compensation</td><td>State liability may arise for wrongful acts of public servants; constitutional compensation differs from private tort action.</td></tr>
+<tr><td>9</td><td>Sovereign immunity</td><td>Historical common-law doctrine</td><td>Government cannot automatically avoid liability merely by labelling an activity sovereign.</td></tr>
+<tr><td>10</td><td>Joint liability</td><td>Common-law principles</td><td>Persons responsible for the same injury may be jointly and severally liable, subject to facts and law.</td></tr>
+<tr><td>11</td><td>Strict liability</td><td>Rylands v. Fletcher (1868) LR 3 HL 330</td><td>Dangerous thing brought onto land escapes and causes damage; recognised exceptions may apply.</td></tr>
+<tr><td>12</td><td>Absolute liability</td><td>M.C. Mehta v. Union of India (1987) 1 SCC 395</td><td>Hazardous enterprises are absolutely liable for harm caused; traditional strict-liability exceptions are unavailable.</td></tr>
+<tr><td>13</td><td>Occupiers' liability</td><td>Common-law duty of reasonable care</td><td>Occupier must take reasonable care to keep lawful visitors reasonably safe.</td></tr>
+<tr><td>14</td><td>Waiver, acquiescence and release</td><td>Common-law principles</td><td>A right may be relinquished or a defendant discharged by a valid release, subject to legal requirements.</td></tr>
+<tr><td>15</td><td>Accord and satisfaction</td><td>Common-law principle</td><td>Claim may be discharged by agreement to accept and receive substitute performance.</td></tr>
+<tr><td>16</td><td>Limitation</td><td>Limitation Act, 1963, Section 3; Section 5 where applicable</td><td>Claims must be brought within limitation; Section 5 generally does not extend limitation for suits.</td></tr>
+<tr><td>17</td><td>Death of parties</td><td>Survival of causes of action; applicable statutes</td><td>Effect of death depends on the nature of the claim and legislation.</td></tr>
+</table></div>
+</div></details>
+<details class="topic-card" id="g2-t2"><summary><span class="t-num">2</span>B. Landmark cases and functionality</summary><div class="topic-body">
+<div class="tw"><table>
+<tr><th><b>No.</b></th><th><b>Case and citation</b></th><th><b>Principle / functionality</b></th></tr>
+<tr><td>1</td><td>Hall v. Brooklands Auto-Racing Club [1933] 1 KB 205</td><td>Voluntary acceptance of an obvious risk may defeat a claim under volenti.</td></tr>
+<tr><td>2</td><td>Nichols v. Marsland (1876) 2 Ex D 1</td><td>Recognised extraordinary and unforeseeable natural event as Act of God.</td></tr>
+<tr><td>3</td><td>State of Rajasthan v. Vidhyawati, AIR 1962 SC 933</td><td>State liability for negligence of a government driver in a non-sovereign activity.</td></tr>
+<tr><td>4</td><td>Kasturi Lal Ralia Ram Jain v. State of U.P., AIR 1965 SC 1039</td><td>Applied traditional sovereign-function immunity; read with later decisions restricting the doctrine.</td></tr>
+<tr><td>5</td><td>N. Nagendra Rao &amp; Co. v. State of A.P. (1994) 6 SCC 205</td><td>Restricted sovereign immunity and emphasised State accountability.</td></tr>
+<tr><td>6</td><td>Sitaram Motilal Kalal v. Santanuprasad Jaishankar Bhatt, AIR 1966 SC 1697</td><td>Explained vicarious liability and connection with employment.</td></tr>
+<tr><td>7</td><td>State Bank of India v. Shyama Devi (1978) 3 SCC 399</td><td>Employer is not automatically liable for every employee wrong; course-of-employment connection is required.</td></tr>
+<tr><td>8</td><td>Rylands v. Fletcher (1868) LR 3 HL 330</td><td>Established strict liability for escape of a dangerous thing brought onto land for non-natural use.</td></tr>
+<tr><td>9</td><td>M.C. Mehta v. Union of India (1987) 1 SCC 395</td><td>Established absolute liability for hazardous or inherently dangerous enterprises.</td></tr>
+<tr><td>10</td><td>Indian Council for Enviro-Legal Action v. Union of India (1996) 3 SCC 212</td><td>Applied Polluter Pays Principle and responsibility for environmental remediation.</td></tr>
+</table></div>
+<p><b>Strict vs absolute liability:</b> Rylands liability is subject to recognised exceptions, including Act of God and plaintiff's default. The Indian absolute-liability rule for hazardous enterprises does not permit traditional strict-liability exceptions.</p>
+</div></details>
+</div>
+<div class="unit-block" id="g3"><h3 class="unit-title">UNIT–III – Specific Torts – Person and Immovable Property</h3>
+<details class="topic-card" id="g3-t1"><summary><span class="t-num">1</span>A. Essential provisions and principles</summary><div class="topic-body">
+<div class="tw"><table>
+<tr><th><b>No.</b></th><th><b>Topic</b></th><th><b>Essential section / principle</b></th><th><b>Functionality and examination points</b></th></tr>
+<tr><td>1</td><td>Assault</td><td>Common-law tort</td><td>Act creating reasonable apprehension of immediate unlawful physical contact; actual contact is unnecessary.</td></tr>
+<tr><td>2</td><td>Battery</td><td>Common-law tort</td><td>Intentional and direct application of unlawful physical force without lawful justification.</td></tr>
+<tr><td>3</td><td>False imprisonment</td><td>Common-law tort</td><td>Total restraint of freedom of movement without lawful justification.</td></tr>
+<tr><td>4</td><td>Malicious prosecution</td><td>Common-law tort</td><td>Proceedings instituted/continued maliciously, without reasonable and probable cause, ending in claimant's favour and causing damage.</td></tr>
+<tr><td>5</td><td>Nervous shock</td><td>Negligence principles</td><td>Recovery may be available for recognised psychiatric injury, subject to foreseeability and proximity.</td></tr>
+<tr><td>6</td><td>Digital torts</td><td>IT Act, 2000; common-law principles</td><td>Online defamation, privacy invasion, cyber harassment and misuse of personal information may create civil liability; IT Act does not codify every digital tort.</td></tr>
+<tr><td>7</td><td>Trespass to land</td><td>Common-law tort</td><td>Direct and unjustified interference with possession, including unauthorised entry or remaining.</td></tr>
+<tr><td>8</td><td>Nuisance</td><td>Common-law tort</td><td>Unreasonable interference with use/enjoyment of land or a public right.</td></tr>
+<tr><td>9</td><td>Private nuisance</td><td>Common-law tort</td><td>Interference with an individual's use or enjoyment of land, e.g. excessive noise, smoke or vibration.</td></tr>
+<tr><td>10</td><td>Public nuisance</td><td>BNS 2023, Sections 270, 292–293; BNSS 2023, Sections 152–162</td><td>BNS defines public nuisance and provides penalties; BNSS provides preventive procedure for removal of public nuisance.</td></tr>
+<tr><td>11</td><td>Civil action for public nuisance</td><td>CPC, 1908, Section 91</td><td>Permits proceedings concerning public nuisance or wrongful acts affecting the public, subject to statutory requirements.</td></tr>
+<tr><td>12</td><td>Injunction</td><td>Specific Relief Act, 1963, Sections 36–42</td><td>Provides temporary, perpetual and mandatory injunctive relief.</td></tr>
+</table></div>
+</div></details>
+<details class="topic-card" id="g3-t2"><summary><span class="t-num">2</span>B. Landmark cases and functionality</summary><div class="topic-body">
+<div class="tw"><table>
+<tr><th><b>No.</b></th><th><b>Case and citation</b></th><th><b>Principle / functionality</b></th></tr>
+<tr><td>1</td><td>Stephens v. Myers (1830) 4 C &amp; P 349</td><td>Assault: reasonable apprehension of immediate unlawful force may be actionable.</td></tr>
+<tr><td>2</td><td>Collins v. Wilcock [1984] 1 WLR 1172</td><td>Explains battery and limits of lawful physical contact.</td></tr>
+<tr><td>3</td><td>Bird v. Jones (1845) 7 QB 742</td><td>False imprisonment requires total restraint; partial obstruction is insufficient.</td></tr>
+<tr><td>4</td><td>Bhim Singh v. State of J&amp;K (1985) 4 SCC 677</td><td>Unlawful detention resulted in compensation for violation of personal liberty.</td></tr>
+<tr><td>5</td><td>West Bengal State Electricity Board v. Dilip Kumar Ray (2007) 14 SCC 568</td><td>Discussed elements of malicious prosecution, including malice and absence of reasonable cause.</td></tr>
+<tr><td>6</td><td>Dulieu v. White &amp; Sons [1901] 2 KB 669</td><td>Recognised psychiatric injury caused by negligence where claimant reasonably feared for personal safety.</td></tr>
+<tr><td>7</td><td>McLoughlin v. O'Brian [1983] 1 AC 410</td><td>Explained limits of recovery for psychiatric injury suffered by close relatives witnessing aftermath of accident.</td></tr>
+<tr><td>8</td><td>Entick v. Carrington (1765) 19 State Tr 1029</td><td>Entry into private property requires lawful authority; leading trespass authority.</td></tr>
+<tr><td>9</td><td>Kharak Singh v. State of U.P., AIR 1963 SC 1295</td><td>Considered privacy and personal liberty in police surveillance.</td></tr>
+<tr><td>10</td><td>K.S. Puttaswamy v. Union of India (2017) 10 SCC 1</td><td>Recognised privacy as a fundamental right; important for digital privacy.</td></tr>
+<tr><td>11</td><td>St. Helen's Smelting Co. v. Tipping (1865) 11 HL Cas 642</td><td>Distinguished material injury to property from personal discomfort in nuisance.</td></tr>
+<tr><td>12</td><td>Municipal Council, Ratlam v. Vardhichand (1980) 4 SCC 162</td><td>Public authorities may be directed to remove public nuisance and perform statutory duties.</td></tr>
+<tr><td>13</td><td>M.C. Mehta v. Kamal Nath (1997) 1 SCC 388</td><td>Applied Public Trust Doctrine to protect natural resources.</td></tr>
+<tr><td>14</td><td>In Re: Noise Pollution (2005) 5 SCC 733</td><td>Balanced freedom of expression with the public's right to peaceful environment.</td></tr>
+<tr><td>15</td><td>Church of God v. K.K.R. Majestic Colony Welfare Association (2000) 7 SCC 282</td><td>Religious freedom does not include unrestricted right to create disturbing noise.</td></tr>
+</table></div>
+<p><b>Distinctions:</b> Assault = apprehension of immediate unlawful force; battery = actual unlawful contact; false imprisonment = total unlawful restraint. Trespass protects possession; private nuisance protects use and enjoyment of land; public nuisance concerns interference with a public right.</p>
+</div></details>
+</div>
+<div class="unit-block" id="g4"><h3 class="unit-title">UNIT–IV – Movable Property, Accidents, Defamation and Business Torts</h3>
+<details class="topic-card" id="g4-t1"><summary><span class="t-num">1</span>A. Essential statutory provisions and principles</summary><div class="topic-body">
+<div class="tw"><table>
+<tr><th><b>No.</b></th><th><b>Topic</b></th><th><b>Essential section / principle</b></th><th><b>Functionality and examination points</b></th></tr>
+<tr><td>1</td><td>Trespass to goods</td><td>Common-law tort</td><td>Direct and wrongful interference with another's possession of movable property.</td></tr>
+<tr><td>2</td><td>Conversion</td><td>Common-law tort</td><td>Wrongful dealing with goods inconsistent with the owner's rights.</td></tr>
+<tr><td>3</td><td>Detinue</td><td>Common-law historical tort</td><td>Wrongful detention and failure to return goods; modern remedies depend on applicable civil law.</td></tr>
+<tr><td>4</td><td>Negligence in accidents</td><td>Duty, breach, causation and damage</td><td>Determines liability for accidents caused by failure to exercise reasonable care.</td></tr>
+<tr><td>5</td><td>Motor Vehicles Act definitions</td><td>Section 2</td><td>Definitions relevant to motor vehicle claims and regulation.</td></tr>
+<tr><td>6</td><td>Third-party insurance</td><td>Section 146</td><td>Requires insurance against third-party risks for use of motor vehicles in public places, subject to the Act.</td></tr>
+<tr><td>7</td><td>Insurance policy requirements</td><td>Section 147</td><td>Specifies policy requirements and limits of third-party insurance.</td></tr>
+<tr><td>8</td><td>Insurer's liability</td><td>Section 149</td><td>Deals with insurer's duty to satisfy judgments and awards for third-party risks, subject to statutory conditions.</td></tr>
+<tr><td>9</td><td>Hit-and-run compensation</td><td>Section 161</td><td>Provides statutory compensation for victims of hit-and-run motor accidents.</td></tr>
+<tr><td>10</td><td>No-fault compensation</td><td>Section 164</td><td>Provides compensation for death or grievous hurt arising from use of motor vehicles without proof of wrongful act, neglect or default, subject to the scheme.</td></tr>
+<tr><td>11</td><td>Motor Accident Claims Tribunal</td><td>Section 165</td><td>Provides for constitution of Motor Accidents Claims Tribunals.</td></tr>
+<tr><td>12</td><td>Application for compensation</td><td>Section 166</td><td>Procedure for making motor accident compensation claim.</td></tr>
+<tr><td>13</td><td>Award of compensation</td><td>Section 168</td><td>Requires Tribunal to determine and award just compensation.</td></tr>
+<tr><td>14</td><td>Appeals</td><td>Section 173</td><td>Appeal against Claims Tribunal award, subject to statutory conditions.</td></tr>
+<tr><td>15</td><td>Civil defamation</td><td>Common-law tort</td><td>Protects reputation against defamatory statements.</td></tr>
+<tr><td>16</td><td>Criminal defamation</td><td>BNS 2023, Section 356</td><td>Defines criminal defamation and provides punishment and exceptions.</td></tr>
+<tr><td>17</td><td>Defamation complaint procedure</td><td>BNSS 2023, Section 222</td><td>Generally requires complaint by an aggrieved person for prosecution.</td></tr>
+<tr><td>18</td><td>Injurious falsehood</td><td>Common-law tort</td><td>Malicious false statements about goods, business or economic interests causing financial loss.</td></tr>
+<tr><td>19</td><td>Negligent misstatement</td><td>Negligence principles</td><td>Careless statement may create liability where duty of care and foreseeable reliance exist.</td></tr>
+<tr><td>20</td><td>Passing off</td><td>Common law; Trade Marks Act, 1999, Section 27(2)</td><td>Protects goodwill against misrepresentation likely to confuse consumers about source of goods/services.</td></tr>
+<tr><td>21</td><td>Conspiracy</td><td>Common-law tort</td><td>Combination to cause loss by unlawful means or, in certain cases, predominant intent to injure.</td></tr>
+<tr><td>22</td><td>Family relations torts</td><td>Common-law principles subject to Indian law</td><td>Historical torts such as enticement and loss of consortium are jurisdiction-specific; do not assume automatic application in India.</td></tr>
+</table></div>
+</div></details>
+<details class="topic-card" id="g4-t2"><summary><span class="t-num">2</span>B. Landmark cases and functionality</summary><div class="topic-body">
+<div class="tw"><table>
+<tr><th><b>No.</b></th><th><b>Case and citation</b></th><th><b>Principle / functionality</b></th></tr>
+<tr><td>1</td><td>Armory v. Delamirie (1722) 1 Strange 505</td><td>Important principle concerning possession of goods and rights of a finder against a wrongdoer.</td></tr>
+<tr><td>2</td><td>Fouldes v. Willoughby (1841) 8 M &amp; W 540</td><td>Distinguished trespass to goods from conversion; mere removal does not necessarily amount to conversion.</td></tr>
+<tr><td>3</td><td>Donoghue v. Stevenson [1932] AC 562</td><td>Neighbour principle and modern foundation of negligence.</td></tr>
+<tr><td>4</td><td>Municipal Corporation of Delhi v. Subhagwanti, AIR 1966 SC 1750</td><td>Liability for failure to maintain public structure resulting in fatal injury.</td></tr>
+<tr><td>5</td><td>Sarla Verma v. Delhi Transport Corporation (2009) 6 SCC 121</td><td>Guidelines for calculating motor accident compensation, including multiplier and personal-expense deductions.</td></tr>
+<tr><td>6</td><td>National Insurance Co. Ltd. v. Pranay Sethi (2017) 16 SCC 680</td><td>Clarified future prospects and conventional heads of compensation.</td></tr>
+<tr><td>7</td><td>National Insurance Co. Ltd. v. Swaran Singh (2004) 3 SCC 297</td><td>Explained insurer liability and effect of certain policy breaches in third-party claims.</td></tr>
+<tr><td>8</td><td>Skandia Insurance Co. Ltd. v. Kokilaben Chandravadan (1987) 2 SCC 654</td><td>Interpreted insurer defences and statutory protection of third-party victims.</td></tr>
+<tr><td>9</td><td>R. Rajagopal v. State of Tamil Nadu (1994) 6 SCC 632</td><td>Explained privacy, publication and limits of liability for publication concerning private life.</td></tr>
+<tr><td>10</td><td>D.P. Choudhary v. Manjulata, AIR 1997 Raj 170</td><td>Recognised damages for defamation caused by a false newspaper report.</td></tr>
+<tr><td>11</td><td>Reckitt &amp; Colman Products Ltd. v. Borden Inc. [1990] 1 WLR 491</td><td>Classic passing-off elements: goodwill, misrepresentation and damage.</td></tr>
+<tr><td>12</td><td>Cadila Health Care Ltd. v. Cadila Pharmaceuticals Ltd. (2001) 5 SCC 73</td><td>Factors for deceptive similarity and likelihood of confusion.</td></tr>
+<tr><td>13</td><td>Hedley Byrne &amp; Co. Ltd. v. Heller &amp; Partners Ltd. [1964] AC 465</td><td>Foundation for liability for negligent misstatement causing economic loss where special relationship and reliance exist.</td></tr>
+<tr><td>14</td><td>Mogul Steamship Co. v. McGregor, Gow &amp; Co. [1892] AC 25</td><td>Discussed lawful commercial competition and limits of liability for conspiracy.</td></tr>
+</table></div>
+<p><b>Motor accident revision:</b> Sarla Verma and Pranay Sethi for compensation calculations; Swaran Singh and Skandia Insurance for insurer liability and third-party protection.</p>
+</div></details>
+</div>
+<div class="unit-block" id="g5"><h3 class="unit-title">UNIT–V – Consumer Protection Laws</h3>
+<details class="topic-card" id="g5-t1"><summary><span class="t-num">1</span>A. Consumer Protection Act, 2019 – essential sections</summary><div class="topic-body">
+<div class="tw"><table>
+<tr><th><b>No.</b></th><th><b>Topic</b></th><th><b>Section</b></th><th><b>Functionality and examination points</b></th></tr>
+<tr><td>1</td><td>Definitions</td><td>Section 2</td><td>Defines consumer, complainant, complaint, defect, deficiency, service, unfair/restrictive trade practice, misleading advertisement and product liability.</td></tr>
+<tr><td>2</td><td>Consumer</td><td>Section 2(7)</td><td>Covers purchase of goods/hiring of services for consideration, including online transactions; excludes resale/commercial purpose subject to self-employment livelihood exception.</td></tr>
+<tr><td>3</td><td>Consumer rights</td><td>Section 2(9)</td><td>Safety, information, choice, being heard, redressal and consumer awareness.</td></tr>
+<tr><td>4</td><td>Consumer Protection Councils</td><td>Sections 3–9</td><td>Central, State and District Councils promote and protect consumer rights; advisory bodies.</td></tr>
+<tr><td>5</td><td>CCPA establishment</td><td>Section 10</td><td>Establishes Central Consumer Protection Authority to protect, promote and enforce consumer rights as a class.</td></tr>
+<tr><td>6</td><td>CCPA inquiry/investigation</td><td>Sections 15–17</td><td>Provides inquiry and investigation into consumer-rights violations and complaints.</td></tr>
+<tr><td>7</td><td>CCPA powers</td><td>Section 18</td><td>Protects consumer rights, prevents unfair trade practices and addresses misleading advertisements.</td></tr>
+<tr><td>8</td><td>Recall / reimbursement</td><td>Section 20</td><td>Orders recall of unsafe goods, withdrawal of unsafe services and reimbursement of prices.</td></tr>
+<tr><td>9</td><td>Misleading advertisements</td><td>Section 21</td><td>Directions to discontinue or modify misleading ads and penalties under the Act.</td></tr>
+<tr><td>10</td><td>District Commission</td><td>Sections 28–41</td><td>Establishment, jurisdiction, procedure and powers.</td></tr>
+<tr><td>11</td><td>State Commission</td><td>Sections 42–52</td><td>Establishment, jurisdiction, powers and appeals.</td></tr>
+<tr><td>12</td><td>National Commission</td><td>Sections 53–68</td><td>Establishment, jurisdiction, powers and appeals.</td></tr>
+<tr><td>13</td><td>Filing complaint</td><td>Section 35</td><td>Who may file and manner of filing a complaint.</td></tr>
+<tr><td>14</td><td>Orders and remedies</td><td>Section 39</td><td>Repair, replacement, refund, compensation, punitive damages, removal of defects and other reliefs.</td></tr>
+<tr><td>15</td><td>Appeal from District Commission</td><td>Section 41</td><td>Appeal to State Commission, subject to statutory conditions.</td></tr>
+<tr><td>16</td><td>Appeal from State Commission</td><td>Section 51</td><td>Appeal to National Commission in specified circumstances.</td></tr>
+<tr><td>17</td><td>Appeal from National Commission</td><td>Section 67</td><td>Appeal to Supreme Court against orders in original jurisdiction, subject to statutory requirements.</td></tr>
+<tr><td>18</td><td>Limitation</td><td>Section 69</td><td>Complaint ordinarily within two years from cause of action; delay may be condoned for sufficient cause recorded in writing.</td></tr>
+<tr><td>19</td><td>Enforcement</td><td>Section 71</td><td>Enforcement of Consumer Commission orders.</td></tr>
+<tr><td>20</td><td>Review</td><td>Section 40 and corresponding provisions</td><td>Review for error apparent on face of record; corresponding review provisions apply to higher Commissions.</td></tr>
+<tr><td>21</td><td>Mediation</td><td>Sections 74–81</td><td>Mediation cells, empanelment, appointment, duties, procedure and settlement.</td></tr>
+<tr><td>22</td><td>Product liability</td><td>Sections 82–87</td><td>Actions against manufacturers, product service providers and product sellers.</td></tr>
+<tr><td>23</td><td>Product liability action</td><td>Section 83</td><td>Compensation action for harm caused by defective product.</td></tr>
+<tr><td>24</td><td>Manufacturer liability</td><td>Section 84</td><td>Circumstances in which product manufacturer may be liable.</td></tr>
+<tr><td>25</td><td>Service provider liability</td><td>Section 85</td><td>Circumstances in which product service provider may be liable.</td></tr>
+<tr><td>26</td><td>Product seller liability</td><td>Section 86</td><td>Circumstances in which product seller may be liable.</td></tr>
+<tr><td>27</td><td>Exceptions</td><td>Section 87</td><td>Circumstances in which product liability may not arise.</td></tr>
+<tr><td>28</td><td>Misleading advertisement offence</td><td>Section 89</td><td>Punishment for manufacturer/service provider causing false or misleading advertisement prejudicial to consumers.</td></tr>
+<tr><td>29</td><td>Adulterated products</td><td>Section 90</td><td>Punishment for manufacture or sale of products containing adulterants.</td></tr>
+<tr><td>30</td><td>Spurious goods</td><td>Section 91</td><td>Punishment for manufacture or sale of spurious goods.</td></tr>
+<tr><td>31</td><td>Cognizance</td><td>Section 92</td><td>Cognizance of offences under the Act.</td></tr>
+<tr><td>32</td><td>Compounding</td><td>Section 96</td><td>Compounding of specified offences subject to statutory conditions.</td></tr>
+</table></div>
+</div></details>
+<details class="topic-card" id="g5-t2"><summary><span class="t-num">2</span>B. Consumer Protection Act, 1986 – historical provisions</summary><div class="topic-body">
+<div class="tw"><table>
+<tr><th><b>No.</b></th><th><b>1986 Act provision</b></th><th><b>Functionality</b></th></tr>
+<tr><td>1</td><td>Section 2(1)(d)</td><td>Definition of consumer.</td></tr>
+<tr><td>2</td><td>Section 2(1)(g)</td><td>Definition of deficiency in service.</td></tr>
+<tr><td>3</td><td>Section 2(1)(f)</td><td>Definition of defect in goods.</td></tr>
+<tr><td>4</td><td>Section 2(1)(r)</td><td>Definition of unfair trade practice.</td></tr>
+<tr><td>5</td><td>Section 6</td><td>Objects of Central Consumer Protection Council.</td></tr>
+<tr><td>6</td><td>Sections 10–15</td><td>District Forum: composition, jurisdiction, complaint procedure, orders and appeal.</td></tr>
+<tr><td>7</td><td>Sections 17 and 19</td><td>State Commission: jurisdiction and appeals.</td></tr>
+<tr><td>8</td><td>Sections 21 and 23</td><td>National Commission: jurisdiction and appeal to Supreme Court.</td></tr>
+<tr><td>9</td><td>Section 24A</td><td>Limitation period for consumer complaints.</td></tr>
+<tr><td>10</td><td>Section 27</td><td>Penalties for non-compliance with orders.</td></tr>
+</table></div>
+<p><b>Note:</b> The 1986 Act is no longer the principal operative consumer statute. Use the 2019 Act for current provisions; cite the 1986 Act when asked about its historical features or development.</p>
+</div></details>
+<details class="topic-card" id="g5-t3"><summary><span class="t-num">3</span>C. Consumer dispute redressal machinery and pecuniary jurisdiction</summary><div class="topic-body">
+<div class="tw"><table>
+<tr><th><b>No.</b></th><th><b>Redressal body</b></th><th><b>Current pecuniary jurisdiction</b></th><th><b>Main functionality</b></th></tr>
+<tr><td>1</td><td>District Consumer Commission</td><td>Consideration paid does not exceed ₹50 lakh</td><td>Hears complaints within jurisdiction and grants statutory relief.</td></tr>
+<tr><td>2</td><td>State Consumer Commission</td><td>Consideration paid exceeds ₹50 lakh but does not exceed ₹2 crore</td><td>Original jurisdiction, appeals from District Commissions and revisional powers.</td></tr>
+<tr><td>3</td><td>National Consumer Commission</td><td>Consideration paid exceeds ₹2 crore</td><td>Original jurisdiction, appeals from State Commissions and revisional powers.</td></tr>
+<tr><td>4</td><td>Supreme Court</td><td>Section 67 appellate jurisdiction</td><td>Appeals against National Commission orders passed in original jurisdiction, subject to statutory requirements.</td></tr>
+</table></div>
+<p>Pecuniary limits are based on value of consideration paid, not simply compensation demanded. These limits are prescribed by the Consumer Protection (Jurisdiction of the District Commission, the State Commission and the National Commission) Rules, 2021.</p>
+</div></details>
+<details class="topic-card" id="g5-t4"><summary><span class="t-num">4</span>D. Landmark consumer protection cases</summary><div class="topic-body">
+<div class="tw"><table>
+<tr><th><b>No.</b></th><th><b>Case and citation</b></th><th><b>Principle / functionality</b></th></tr>
+<tr><td>1</td><td>Lucknow Development Authority v. M.K. Gupta (1994) 1 SCC 243</td><td>Public authorities providing housing services can be liable for deficiency; compensation may address harassment and mental agony.</td></tr>
+<tr><td>2</td><td>Indian Medical Association v. V.P. Shantha (1995) 6 SCC 651</td><td>Medical services generally fall within 'service' under the 1986 Act, subject to exceptions for services rendered entirely free of charge.</td></tr>
+<tr><td>3</td><td>Spring Meadows Hospital v. Harjol Ahluwalia (1998) 4 SCC 39</td><td>Recognised consumer claims arising from medical negligence and claims by parents/guardians and child in the circumstances.</td></tr>
+<tr><td>4</td><td>National Insurance Co. Ltd. v. Harsolia Motors (2023) 8 SCC 362</td><td>Insurance obtained to indemnify business loss is not automatically excluded as a commercial-purpose transaction.</td></tr>
+<tr><td>5</td><td>Laxmi Engineering Works v. P.S.G. Industrial Institute (1995) 3 SCC 583</td><td>Explained commercial-purpose exclusion and self-employment livelihood exception.</td></tr>
+<tr><td>6</td><td>National Seeds Corporation Ltd. v. M. Madhusudhan Reddy (2012) 2 SCC 506</td><td>Farmers purchasing defective seeds may seek consumer remedies; another statutory remedy does not automatically bar proceedings.</td></tr>
+<tr><td>7</td><td>Emaar MGF Land Ltd. v. Aftab Singh (2019) 12 SCC 751</td><td>Arbitration clause does not by itself bar a consumer complaint.</td></tr>
+<tr><td>8</td><td>Pioneer Urban Land &amp; Infrastructure Ltd. v. Govindan Raghavan (2019) 5 SCC 725</td><td>One-sided and unfair builder-buyer terms cannot necessarily be imposed on consumers.</td></tr>
+<tr><td>9</td><td>Ireo Grace Realtech Pvt. Ltd. v. Abhishek Khanna (2021) 3 SCC 241</td><td>Addressed unfair builder-buyer terms and remedies for delay in housing delivery.</td></tr>
+<tr><td>10</td><td>Ghaziabad Development Authority v. Balbir Singh (2004) 5 SCC 65</td><td>Principles governing compensation for deficiency in service and reasoned assessment.</td></tr>
+<tr><td>11</td><td>Kishore Lal v. Chairman, Employees' State Insurance Corporation (2007) 4 SCC 579</td><td>Considered consumer jurisdiction in relation to statutory services.</td></tr>
+<tr><td>12</td><td>Bar of Indian Lawyers v. D.K. Gandhi PS National Institute of Communicable Diseases (2024) 5 SCC 311</td><td>Held that services rendered by advocates in the course of legal profession are not covered as consumer services under the Act.</td></tr>
+</table></div>
+</div></details>
+<details class="topic-card" id="g5-t5"><summary><span class="t-num">5</span>E. Consumer rights and remedies</summary><div class="topic-body">
+<div class="tw"><table>
+<tr><th><b>No.</b></th><th><b>Right / remedy</b></th><th><b>Provision</b></th><th><b>Functionality</b></th></tr>
+<tr><td>1</td><td>Safety; information; choice; heard; redressal; awareness</td><td>Section 2(9)</td><td>Six recognised consumer rights.</td></tr>
+<tr><td>2</td><td>Removal of defect / replacement / refund</td><td>Section 39</td><td>Commission may direct removal of defects, replacement or refund as appropriate.</td></tr>
+<tr><td>3</td><td>Compensation / punitive damages</td><td>Section 39</td><td>Commission may award compensation for loss or injury and punitive damages where justified.</td></tr>
+<tr><td>4</td><td>Discontinuance of unfair practice</td><td>Section 39</td><td>Commission may order discontinuance of unfair or restrictive trade practices.</td></tr>
+<tr><td>5</td><td>Recall / withdrawal of unsafe goods or services</td><td>Section 20 and Section 39</td><td>CCPA and Consumer Commissions may issue relevant orders within their respective powers.</td></tr>
+<tr><td>6</td><td>Product liability compensation</td><td>Sections 82–87</td><td>Claims may be brought against responsible manufacturers, product service providers or sellers for harm caused by defective products.</td></tr>
+</table></div>
+</div></details>
+<details class="topic-card" id="g5-t6"><summary><span class="t-num">6</span>F. Mediation, e-filing and related legislation</summary><div class="topic-body">
+<div class="tw"><table>
+<tr><th><b>No.</b></th><th><b>Topic</b></th><th><b>Provision</b></th><th><b>Functionality</b></th></tr>
+<tr><td>1</td><td>Consumer mediation cells</td><td>Section 74</td><td>Mediation cells attached to District and State Commissions and National Commission.</td></tr>
+<tr><td>2</td><td>Empanelment of mediators</td><td>Section 75</td><td>Empanelment according to prescribed qualifications and procedures.</td></tr>
+<tr><td>3</td><td>Appointment / reference</td><td>Section 76</td><td>Reference of suitable disputes to mediation and appointment of mediators.</td></tr>
+<tr><td>4</td><td>Duties of mediator</td><td>Section 77</td><td>Mediator must follow statutory duties and prescribed process.</td></tr>
+<tr><td>5</td><td>Settlement</td><td>Section 80</td><td>Settlement through mediation and reporting to Commission.</td></tr>
+<tr><td>6</td><td>Recording settlement</td><td>Section 81</td><td>Orders based on settlement and disposal of dispute.</td></tr>
+<tr><td>7</td><td>E-filing</td><td>Section 35 and applicable rules</td><td>Electronic complaint filing; e-Daakhil facilitates online filing.</td></tr>
+<tr><td>8</td><td>Indian Contract Act, 1872</td><td>Sections 73–75</td><td>Compensation principles for breach of contract.</td></tr>
+<tr><td>9</td><td>Sale of Goods Act, 1930</td><td>Sections 12–17; especially Section 16</td><td>Conditions, warranties and implied terms concerning quality and fitness.</td></tr>
+<tr><td>10</td><td>Bharatiya Nyaya Sanhita, 2023</td><td>Section 318</td><td>Cheating may apply to fraudulent consumer transactions if its ingredients are met.</td></tr>
+<tr><td>11</td><td>Legal Services Authorities Act, 1987</td><td>Section 19</td><td>Lok Adalats may resolve eligible disputes through compromise or settlement.</td></tr>
+</table></div>
+</div></details>
+</div>
+<div class="unit-block" id="g6"><h3 class="unit-title">Quick Revision</h3>
+<details class="topic-card" id="g6-t1"><summary><span class="t-num">1</span>High-Priority Case Law Revision</summary><div class="topic-body">
+<div class="tw"><table>
+<tr><th><b>No.</b></th><th><b>Unit</b></th><th><b>Case to prioritise</b></th><th><b>Principle to remember</b></th></tr>
+<tr><td>1</td><td>I</td><td>Ashby v. White</td><td>Injuria sine damno.</td></tr>
+<tr><td>2</td><td>I</td><td>Gloucester Grammar School Case</td><td>Damnum sine injuria.</td></tr>
+<tr><td>3</td><td>I</td><td>Donoghue v. Stevenson</td><td>Neighbour principle and duty of care.</td></tr>
+<tr><td>4</td><td>II</td><td>State of Rajasthan v. Vidhyawati</td><td>State liability.</td></tr>
+<tr><td>5</td><td>II</td><td>Kasturi Lal v. State of U.P.</td><td>Historical sovereign immunity.</td></tr>
+<tr><td>6</td><td>II</td><td>Rylands v. Fletcher</td><td>Strict liability.</td></tr>
+<tr><td>7</td><td>II</td><td>M.C. Mehta v. Union of India</td><td>Absolute liability.</td></tr>
+<tr><td>8</td><td>III</td><td>Bhim Singh v. State of J&amp;K</td><td>False imprisonment and compensation.</td></tr>
+<tr><td>9</td><td>III</td><td>Municipal Council, Ratlam v. Vardhichand</td><td>Public nuisance.</td></tr>
+<tr><td>10</td><td>III</td><td>K.S. Puttaswamy v. Union of India</td><td>Privacy and digital rights.</td></tr>
+<tr><td>11</td><td>IV</td><td>Sarla Verma v. DTC</td><td>Motor accident compensation.</td></tr>
+<tr><td>12</td><td>IV</td><td>Pranay Sethi</td><td>Future prospects and compensation calculation.</td></tr>
+<tr><td>13</td><td>IV</td><td>Reckitt &amp; Colman v. Borden</td><td>Passing off.</td></tr>
+<tr><td>14</td><td>IV</td><td>Hedley Byrne v. Heller</td><td>Negligent misstatement.</td></tr>
+<tr><td>15</td><td>V</td><td>Lucknow Development Authority v. M.K. Gupta</td><td>Deficiency in service.</td></tr>
+<tr><td>16</td><td>V</td><td>Indian Medical Association v. V.P. Shantha</td><td>Medical services and consumer law.</td></tr>
+<tr><td>17</td><td>V</td><td>Laxmi Engineering Works v. PSG Industrial Institute</td><td>Commercial purpose and consumer status.</td></tr>
+<tr><td>18</td><td>V</td><td>National Seeds Corporation v. M. Madhusudhan Reddy</td><td>Defective seeds and consumer remedies.</td></tr>
+<tr><td>19</td><td>V</td><td>Emaar MGF v. Aftab Singh</td><td>Arbitration clause and consumer jurisdiction.</td></tr>
+</table></div>
+</div></details>
+<details class="topic-card" id="g6-t2"><summary><span class="t-num">2</span>Official reference sources</summary><div class="topic-body">
+<ul><li>India Code – Central Acts and Rules: <a href="https://www.indiacode.nic.in/" target="_blank" rel="noopener">https://www.indiacode.nic.in/</a></li><li>Department of Consumer Affairs – Consumer Protection Acts: <a href="https://consumeraffairs.gov.in/pages/consumer-protection-acts" target="_blank" rel="noopener">https://consumeraffairs.gov.in/pages/consumer-protection-acts</a></li><li>Motor Vehicles Act, 1988 and Bharatiya Nyaya Sanhita, 2023: available through India Code.</li></ul>
+<p><b>Study method:</b> For each problem question, identify the tort or statutory provision, state its essential ingredients, apply the facts, cite the leading case and conclude whether liability arises. Verify exact statutory wording and amendments from the latest bare Act before examinations or court use.</p>
+</div></details>
+</div>
+</div></div></section>
+  </main>
+
+  <footer id="footer" class="footer">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-5 col-md-12 footer-about">
+          <a href="index.html#hero" class="logo d-flex align-items-center">
+            <span class="sitename">@Anvesh</span>
+          </a>
+          <p>  17.348745 &deg; N, , 78.536249 &deg; E</p>
+
+          <div class="social-links d-flex mt-4">
+            <a href=""><i class="bi bi-twitter-x"></i></a>
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="index.html#hero">Home</a></li>
+            <li><a href="index.html#about">About us</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#portfolio">Terms of service</a></li>
+            <li><a href="index.html#contact">Privacy policy</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="index.html#portfolio">Web Design</a></li>
+            <li><a href="index.html#portfolio">Web Development</a></li>
+            <li><a href="index.html#portfolio">Product Management</a></li>
+            <li><a href="index.html#portfolio">Marketing</a></li>
+            <li><a href="index.html#portfolio">Graphic Design</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
+          <h4>Contact Us</h4>
+          <p>Anvesh Kumar aavula</p>
+          <p>Hyderabad, Telanagana</p>
+          <p>India</p>
+          <p class="mt-4"><strong>Phone:</strong> <span>+91 8121 957 441</span></p>
+          <p><strong>Email:</strong> <span>anveshkumaraavula1987@gmail.com</span></p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>&copy; <span>Copyright</span> <strong class="px-1 sitename">@.28.Leo</strong> <span>All Rights Reserved</span></p>
+      <div class="credits">
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> | <a href="https://bootstrapmade.com/tools/">DevTools</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+  <script>
+(function(){
+
+const $=s=>[...document.querySelectorAll(s)];
+$('[data-all]').forEach(b=>b.onclick=()=>$('details.topic-card').forEach(d=>d.open=b.dataset.all=='1'));
+document.getElementById('q').oninput=e=>{const v=e.target.value.toLowerCase().trim();$('details.topic-card').forEach(d=>{const m=!v||d.textContent.toLowerCase().includes(v);d.classList.toggle('hide',!m);if(v&&m)d.open=true})};
+addEventListener('scroll',()=>{document.querySelector('.pbar').style.width=(scrollY/(document.body.scrollHeight-innerHeight)*100)+'%'});
+document.addEventListener('click',e=>{const r=e.target.closest('.reveal');if(r){r.nextElementSibling.hidden=false;r.hidden=true;sc()}
+if(e.target.closest('.mcq-reset')){$('.mx').forEach(x=>x.hidden=true);$('.reveal').forEach(x=>x.hidden=false);sc()}});
+function sc(){const t=$('.mcq').length,s=$('.mx:not([hidden])').length;const el=document.querySelector('.mcq-score');if(el)el.textContent='Answers revealed: '+s+' / '+t}
+
+})();
+</script>
+
+</body>
+
+</html>

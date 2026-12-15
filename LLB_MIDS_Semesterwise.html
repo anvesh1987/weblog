@@ -175,7 +175,11 @@
   
   .sem-block { margin-bottom: 32px; scroll-margin-top: 110px; }
   .sem-title { color: var(--accent1); font-weight: 800; font-size: 1.05rem; text-transform: uppercase; letter-spacing: .5px; margin: 0 0 12px 4px; }
-  </style>
+    thead th.col-ba { text-align: center; width: 120px; vertical-align: middle; }
+  td.col-ba { padding-left: 8px; padding-right: 8px; }
+  td.col-ba a.lnk { color: var(--accent3); background: rgba(77,212,172,.10); border-color: rgba(77,212,172,.3); white-space: nowrap; }
+  @media (max-width: 700px) { td.col-ba { display: block; width: auto; padding: 6px 0 2px; } }
+</style>
 
 </head>
 
@@ -282,56 +286,72 @@
               <tr>
                 <th rowspan="2" style="width:90px;">Code</th>
                 <th rowspan="2">Subjects</th>
-                <th colspan="3" class="grp grp-start">MID - I </th>
-                <th colspan="2" class="grp grp-start">MID - II </th>
+                <th rowspan="2" class="col-ba grp-start">Unit Wise Bare Acts &amp; Landmark Case Laws<br></th>
+                <th colspan="2" class="grp grp-start"> MID - I </th>
+                <th colspan="3" class="grp grp-start"> MID - II </th>
               </tr>
               <tr>
-                <th class="col-year grp-start">UNIT 1</th><th class="col-year">UNIT 2</th><th class="col-year">UNIT 3</th>
-                <th class="col-year grp-start">UNIT 4</th><th class="col-year">UNIT 5</th>
+                <th class="col-year grp-start"> UNIT 1 </th><th class="col-year"> UNIT 2 </th>
+                <th class="col-year grp-start"> UNIT 3 </th><th class="col-year"> UNIT 4 </th><th class="col-year">UNIT 5</th>
               </tr>
             </thead>
               <tbody>
         <tr>
           <td class="idx nowrap">LLB-101</td>
           <td><div class="title">Law of Contracts-I</div></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="BARE ACTS_LOC-1.html">LOC-1</a></td>
           <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="MID-I_Unit_I_LOC_READ.html">UNIT 1</a></td>
 		  <td class="col-year center" data-label="UNIT 2"><a class="lnk" href="MID-I_Unit_II_LOC_READ.html">UNIT 2</a></td>
-		  <td class="col-year center" data-label="UNIT 3"><a class="lnk" href="MID-II_Unit_III_LOC_READ.html">UNIT 3</a></td>
-		  <td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="MID-II_Unit_IV_LOC_READ.html">UNIT 4</a></td>
+		  <td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="MID-II_Unit_III_LOC_READ.html">UNIT 3</a></td>
+		  <td class="col-year center" data-label="UNIT 4"><a class="lnk" href="MID-II_Unit_IV_LOC_READ.html">UNIT 4</a></td>
 		  <td class="col-year center" data-label="UNIT 5"><a class="lnk" href="MID-II_Unit_V_LOC_READ.html">UNIT 5</a></td>
         </tr>
         <tr>
           <td class="idx nowrap">LLB-102</td>
           <td><div class="title">Family Law-I (Hindu Law)</div></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="BARE ACTS_FL-1.html">FL-1</a></td>
           <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="MID-I_Unit_I_FL_READ.html">UNIT 1</a></td>
 		  <td class="col-year center" data-label="UNIT 2"><a class="lnk" href="MID-I_Unit_II_FL_READ.html">UNIT 2</a></td>
-		  <td class="col-year center" data-label="UNIT 3"><a class="lnk" href="MID-I_Unit_III_FL_READ.html">UNIT 3</a></td>
-		  <td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="MID-II_Unit_IV_FL_READ.html">UNIT 4</a></td>
+		  <td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="MID-II_Unit_III_FL_READ.html">UNIT 3</a></td>
+		  <td class="col-year center" data-label="UNIT 4"><a class="lnk" href="MID-II_Unit_IV_FL_READ.html">UNIT 4</a></td>
 		  <td class="col-year center" data-label="UNIT 5"><a class="lnk" href="MID-II_Unit_V_FL_READ.html">UNIT 5</a></td>
 		  </tr>
         <tr>
           <td class="idx nowrap">LLB-103</td>
           <td><div class="title">Constitutional Law-I</div></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="BARE ACTS_CL-1.html">CL-1</a></td>
 		  <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="MID-I_Unit_I_CL_READ.html">UNIT 1</a></td>
 		  <td class="col-year center" data-label="UNIT 2"><a class="lnk" href="MID-I_Unit_II_CL_READ.html">UNIT 2</a></td>
-		  <td class="col-year center" data-label="UNIT 3"><a class="lnk" href="MID-I_Unit_III_CL_READ.html">UNIT 3</a></td>
-		  <td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="MID-II_Unit_IV_CL_READ.html">UNIT 4</a></td>
+		  <td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="MID-II_Unit_III_CL_READ.html">UNIT 3</a></td>
+		  <td class="col-year center" data-label="UNIT 4"><a class="lnk" href="MID-II_Unit_IV_CL_READ.html">UNIT 4</a></td>
 		  <td class="col-year center" data-label="UNIT 5"><a class="lnk" href="MID-II_Unit_V_CL_READ.html">UNIT 5</a></td>
           </tr>
         <tr>
           <td class="idx nowrap">LLB-104</td>
           <td><div class="title">Law of Torts incl. Motor Vehicle Accidents &amp; Consumer Protection</div></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="BARE_ACTS_LOT-1.html">LOT-1</a></td>
+		  <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="MID-I_Unit_I_LOT_READ.html">UNIT 1</a></td>
+		  <td class="col-year center" data-label="UNIT 2"><a class="lnk" href="MID-I_Unit_II_LOT_READ.html">UNIT 2</a></td>
+		  <td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="MID-II_Unit_III_LOT_READ.html">UNIT 3</a></td>
+		  <td class="col-year center" data-label="UNIT 4"><a class="lnk" href="MID-II_Unit_IV_LOT_READ.html">UNIT 4</a></td>
+		  <td class="col-year center" data-label="UNIT 5"><a class="lnk" href="MID-II_Unit_V_LOT_READ.html">UNIT 5</a></td>
              </tr>
         <tr>
           <td class="idx nowrap">LLB-105</td>
           <td><div class="title">Environmental Law</div></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="BARE_ACTS_EL-1.html">EL</a></td>
+		  <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="MID-I_Unit_I_EL_READ.html">UNIT 1</a></td>
+		  <td class="col-year center" data-label="UNIT 2"><a class="lnk" href="MID-I_Unit_II_EL_READ.html">UNIT 2</a></td>
+		  <td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="MID-II_Unit_III_EL_READ.html">UNIT 3</a></td>
+		  <td class="col-year center" data-label="UNIT 4"><a class="lnk" href="MID-II_Unit_IV_EL_READ.html">UNIT 4</a></td>
+		  <td class="col-year center" data-label="UNIT 5"><a class="lnk" href="MID-II_Unit_V_EL_READ.html">UNIT 5</a></td>
              </tr>
               </tbody>
             </table>
           </div>
         </div>
 
-        <div class="sem-block" id="sem-II" data-aos="fade-up">
+      <!-- <div class="sem-block" id="sem-II" data-aos="fade-up">
           <h3 class="sem-title">Semester II</h3>
           <div class="table-wrap">
             <table>
@@ -339,39 +359,45 @@
               <tr>
                 <th rowspan="2" style="width:90px;">Code</th>
                 <th rowspan="2">Subjects</th>
-                <th colspan="3" class="grp grp-start">MID - I </th>
-                <th colspan="2" class="grp grp-start">MID - II </th>
+                <th rowspan="2" class="col-ba grp-start">Bare Acts &amp; Landmark Case Laws<br><small>Unit Wise</small></th>
+                <th colspan="2" class="grp grp-start">MID - I </th>
+                <th colspan="3" class="grp grp-start">MID - II </th>
               </tr>
               <tr>
-                <th class="col-year grp-start">UNIT 1</th><th class="col-year">UNIT 2</th><th class="col-year">UNIT 3</th>
-                <th class="col-year grp-start">UNIT 4</th><th class="col-year">UNIT 5</th>
+                <th class="col-year grp-start">UNIT 1</th><th class="col-year">UNIT 2</th><th class="col-year grp-start">UNIT 3</th>
+                <th class="col-year">UNIT 4</th><th class="col-year">UNIT 5</th>
               </tr>
             </thead>
               <tbody>
         <tr>
           <td class="idx nowrap">LLB-201</td>
           <td><div class="title">Law of Contracts-II</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-201/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-201/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-201/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-201/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-201/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-201/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-201/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-201/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-201/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-201/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-201/unit-5.html">UNIT 5</a></td>
         </tr>
         <tr>
           <td class="idx nowrap">LLB-202</td>
           <td><div class="title">Family Law-II (Muslim &amp; Other Personal Laws)</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-202/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-202/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-202/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-202/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-202/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-202/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-202/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-202/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-202/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-202/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-202/unit-5.html">UNIT 5</a></td>
         </tr>
         <tr>
           <td class="idx nowrap">LLB-203</td>
           <td><div class="title">Constitutional Law-II</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-203/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-203/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-203/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-203/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-203/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-203/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-203/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-203/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-203/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-203/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-203/unit-5.html">UNIT 5</a></td>
         </tr>
         <tr>
           <td class="idx nowrap">LLB-204</td>
           <td><div class="title">Law of Crimes (Bharatiya Nyaya Sanhita, 2023)</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-204/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-204/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-204/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-204/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-204/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-204/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-204/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-204/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-204/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-204/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-204/unit-5.html">UNIT 5</a></td>
         </tr>
         <tr>
           <td class="idx nowrap">LLB-205</td>
           <td><div class="title">Law of Evidence (Bharatiya Sakshya Adhiniyam, 2023)</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-205/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-205/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-205/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-205/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-205/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-205/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-205/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-205/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-205/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-205/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-205/unit-5.html">UNIT 5</a></td>
         </tr>
               </tbody>
             </table>
@@ -386,39 +412,45 @@
               <tr>
                 <th rowspan="2" style="width:90px;">Code</th>
                 <th rowspan="2">Subjects</th>
-                <th colspan="3" class="grp grp-start">MID - I </th>
-                <th colspan="2" class="grp grp-start">MID - II </th>
+                <th rowspan="2" class="col-ba grp-start">Bare Acts &amp; Landmark Case Laws<br><small>Unit Wise</small></th>
+                <th colspan="2" class="grp grp-start">MID - I </th>
+                <th colspan="3" class="grp grp-start">MID - II </th>
               </tr>
               <tr>
-                <th class="col-year grp-start">UNIT 1</th><th class="col-year">UNIT 2</th><th class="col-year">UNIT 3</th>
-                <th class="col-year grp-start">UNIT 4</th><th class="col-year">UNIT 5</th>
+                <th class="col-year grp-start">UNIT 1</th><th class="col-year">UNIT 2</th><th class="col-year grp-start">UNIT 3</th>
+                <th class="col-year">UNIT 4</th><th class="col-year">UNIT 5</th>
               </tr>
             </thead>
               <tbody>
         <tr>
           <td class="idx nowrap">LLB-301</td>
           <td><div class="title">Jurisprudence</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-301/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-301/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-301/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-301/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-301/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-301/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-301/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-301/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-301/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-301/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-301/unit-5.html">UNIT 5</a></td>
         </tr>
         <tr>
           <td class="idx nowrap">LLB-302</td>
           <td><div class="title">Law of Property</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-302/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-302/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-302/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-302/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-302/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-302/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-302/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-302/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-302/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-302/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-302/unit-5.html">UNIT 5</a></td>
         </tr>
         <tr>
           <td class="idx nowrap">LLB-303</td>
           <td><div class="title">Administrative Law</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-303/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-303/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-303/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-303/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-303/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-303/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-303/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-303/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-303/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-303/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-303/unit-5.html">UNIT 5</a></td>
         </tr>
         <tr>
           <td class="idx nowrap">LLB-304</td>
           <td><div class="title">Company Law</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-304/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-304/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-304/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-304/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-304/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-304/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-304/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-304/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-304/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-304/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-304/unit-5.html">UNIT 5</a></td>
         </tr>
         <tr>
           <td class="idx nowrap">LLB-305</td>
           <td><div class="title">Labour Law-I</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-305/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-305/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-305/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-305/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-305/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-305/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-305/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-305/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-305/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-305/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-305/unit-5.html">UNIT 5</a></td>
         </tr>
               </tbody>
             </table>
@@ -433,39 +465,45 @@
               <tr>
                 <th rowspan="2" style="width:90px;">Code</th>
                 <th rowspan="2">Subjects</th>
-                <th colspan="3" class="grp grp-start">MID - I </th>
-                <th colspan="2" class="grp grp-start">MID - II </th>
+                <th rowspan="2" class="col-ba grp-start">Bare Acts &amp; Landmark Case Laws<br><small>Unit Wise</small></th>
+                <th colspan="2" class="grp grp-start">MID - I </th>
+                <th colspan="3" class="grp grp-start">MID - II </th>
               </tr>
               <tr>
-                <th class="col-year grp-start">UNIT 1</th><th class="col-year">UNIT 2</th><th class="col-year">UNIT 3</th>
-                <th class="col-year grp-start">UNIT 4</th><th class="col-year">UNIT 5</th>
+                <th class="col-year grp-start">UNIT 1</th><th class="col-year">UNIT 2</th><th class="col-year grp-start">UNIT 3</th>
+                <th class="col-year">UNIT 4</th><th class="col-year">UNIT 5</th>
               </tr>
             </thead>
               <tbody>
         <tr>
           <td class="idx nowrap">LLB-401</td>
           <td><div class="title">Labour Law-II</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-401/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-401/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-401/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-401/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-401/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-401/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-401/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-401/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-401/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-401/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-401/unit-5.html">UNIT 5</a></td>
         </tr>
         <tr>
           <td class="idx nowrap">LLB-402</td>
           <td><div class="title">Public International Law</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-402/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-402/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-402/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-402/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-402/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-402/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-402/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-402/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-402/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-402/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-402/unit-5.html">UNIT 5</a></td>
         </tr>
         <tr>
           <td class="idx nowrap">LLB-403</td>
           <td><div class="title">Interpretation of Statutes</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-403/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-403/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-403/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-403/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-403/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-403/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-403/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-403/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-403/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-403/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-403/unit-5.html">UNIT 5</a></td>
         </tr>
         <tr>
           <td class="idx nowrap">LLB-404</td>
           <td><div class="title">Land Laws</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-404/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-404/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-404/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-404/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-404/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-404/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-404/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-404/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-404/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-404/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-404/unit-5.html">UNIT 5</a></td>
         </tr>
         <tr>
           <td class="idx nowrap">LLB-405</td>
           <td><div class="title">Intellectual Property Law</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-405/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-405/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-405/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-405/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-405/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-405/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-405/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-405/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-405/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-405/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-405/unit-5.html">UNIT 5</a></td>
         </tr>
               </tbody>
             </table>
@@ -480,39 +518,45 @@
               <tr>
                 <th rowspan="2" style="width:90px;">Code</th>
                 <th rowspan="2">Subjects</th>
-                <th colspan="3" class="grp grp-start">MID - I </th>
-                <th colspan="2" class="grp grp-start">MID - II </th>
+                <th rowspan="2" class="col-ba grp-start">Bare Acts &amp; Landmark Case Laws<br><small>Unit Wise</small></th>
+                <th colspan="2" class="grp grp-start">MID - I </th>
+                <th colspan="3" class="grp grp-start">MID - II </th>
               </tr>
               <tr>
-                <th class="col-year grp-start">UNIT 1</th><th class="col-year">UNIT 2</th><th class="col-year">UNIT 3</th>
-                <th class="col-year grp-start">UNIT 4</th><th class="col-year">UNIT 5</th>
+                <th class="col-year grp-start">UNIT 1</th><th class="col-year">UNIT 2</th><th class="col-year grp-start">UNIT 3</th>
+                <th class="col-year">UNIT 4</th><th class="col-year">UNIT 5</th>
               </tr>
             </thead>
               <tbody>
         <tr>
           <td class="idx nowrap">LLB-501</td>
           <td><div class="title">Civil Procedure Code &amp; Law of Limitation</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-501/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-501/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-501/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-501/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-501/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-501/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-501/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-501/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-501/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-501/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-501/unit-5.html">UNIT 5</a></td>
         </tr>
         <tr>
           <td class="idx nowrap">LLB-502</td>
           <td><div class="title">Bharatiya Nagarik Suraksha Sanhita, Juvenile Justice &amp; Probation of Offenders Act</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-502/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-502/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-502/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-502/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-502/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-502/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-502/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-502/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-502/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-502/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-502/unit-5.html">UNIT 5</a></td>
         </tr>
         <tr>
           <td class="idx nowrap">LLB-503</td>
           <td><div class="title">Law of Banking &amp; Negotiable Instruments</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-503/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-503/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-503/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-503/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-503/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-503/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-503/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-503/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-503/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-503/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-503/unit-5.html">UNIT 5</a></td>
         </tr>
         <tr>
           <td class="idx nowrap">LLB-504</td>
           <td><div class="title">Alternate Dispute Resolution</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-504/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-504/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-504/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-504/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-504/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-504/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-504/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-504/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-504/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-504/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-504/unit-5.html">UNIT 5</a></td>
         </tr>
         <tr>
           <td class="idx nowrap">LLB-505</td>
           <td><div class="title">Professional Ethics &amp; Professional Accounting System</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-505/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-505/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-505/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-505/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-505/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-505/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-505/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-505/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-505/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-505/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-505/unit-5.html">UNIT 5</a></td>
         </tr>
               </tbody>
             </table>
@@ -527,54 +571,62 @@
               <tr>
                 <th rowspan="2" style="width:90px;">Code</th>
                 <th rowspan="2">Subjects</th>
-                <th colspan="3" class="grp grp-start">MID - I </th>
-                <th colspan="2" class="grp grp-start">MID - II </th>
+                <th rowspan="2" class="col-ba grp-start">Bare Acts &amp; Landmark Case Laws<br><small>Unit Wise</small></th>
+                <th colspan="2" class="grp grp-start">MID - I </th>
+                <th colspan="3" class="grp grp-start">MID - II </th>
               </tr>
               <tr>
-                <th class="col-year grp-start">UNIT 1</th><th class="col-year">UNIT 2</th><th class="col-year">UNIT 3</th>
-                <th class="col-year grp-start">UNIT 4</th><th class="col-year">UNIT 5</th>
+                <th class="col-year grp-start">UNIT 1</th><th class="col-year">UNIT 2</th><th class="col-year grp-start">UNIT 3</th>
+                <th class="col-year">UNIT 4</th><th class="col-year">UNIT 5</th>
               </tr>
             </thead>
               <tbody>
         <tr>
           <td class="idx nowrap">LLB-601</td>
           <td><div class="title">Law of Taxation</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-601/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-601/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-601/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-601/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-601/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-601/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-601/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-601/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-601/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-601/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-601/unit-5.html">UNIT 5</a></td>
         </tr>
         <tr>
           <td class="idx nowrap">LLB-602</td>
           <td><div class="title">Information Technology Law</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-602/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-602/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-602/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-602/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-602/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-602/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-602/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-602/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-602/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-602/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-602/unit-5.html">UNIT 5</a></td>
         </tr>
         <tr>
           <td class="idx nowrap">LLB-603A</td>
           <td><div class="title">Optional (A): Law Relating to Women</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-603a/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-603a/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-603a/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-603a/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-603a/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-603a/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-603a/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-603a/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-603a/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-603a/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-603a/unit-5.html">UNIT 5</a></td>
         </tr>
         <tr>
           <td class="idx nowrap">LLB-603B</td>
           <td><div class="title">Optional (B): Human Rights Law</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-603b/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-603b/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-603b/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-603b/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-603b/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-603b/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-603b/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-603b/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-603b/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-603b/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-603b/unit-5.html">UNIT 5</a></td>
         </tr>
         <tr>
           <td class="idx nowrap">LLB-603C</td>
           <td><div class="title">Optional (C): Law of Investments &amp; Securities</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-603c/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-603c/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-603c/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-603c/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-603c/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-603c/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-603c/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-603c/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-603c/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-603c/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-603c/unit-5.html">UNIT 5</a></td>
         </tr>
         <tr>
           <td class="idx nowrap">LLB-604</td>
           <td><div class="title">Drafting, Pleadings &amp; Conveyancing</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-604/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-604/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-604/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-604/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-604/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-604/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-604/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-604/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-604/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-604/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-604/unit-5.html">UNIT 5</a></td>
         </tr>
         <tr>
           <td class="idx nowrap">LLB-605</td>
           <td><div class="title">Moot Courts, Observation of Trial, Pre-Trial Prep &amp; Internship</div></td>
-          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-605/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-605/unit-2.html">UNIT 2</a></td><td class="col-year center" data-label="UNIT 3"><a class="lnk" href="notes/llb-605/unit-3.html">UNIT 3</a></td><td class="col-year center grp-start" data-label="UNIT 4"><a class="lnk" href="notes/llb-605/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-605/unit-5.html">UNIT 5</a></td>
+          <td class="col-ba center grp-start" data-label="Bare Acts &amp; Case Laws"><a class="lnk" href="notes/llb-605/bare-acts.html">Bare Acts &amp; Cases</a></td>
+          <td class="col-year center grp-start" data-label="UNIT 1"><a class="lnk" href="notes/llb-605/unit-1.html">UNIT 1</a></td><td class="col-year center" data-label="UNIT 2"><a class="lnk" href="notes/llb-605/unit-2.html">UNIT 2</a></td><td class="col-year center grp-start" data-label="UNIT 3"><a class="lnk" href="notes/llb-605/unit-3.html">UNIT 3</a></td><td class="col-year center" data-label="UNIT 4"><a class="lnk" href="notes/llb-605/unit-4.html">UNIT 4</a></td><td class="col-year center" data-label="UNIT 5"><a class="lnk" href="notes/llb-605/unit-5.html">UNIT 5</a></td>
         </tr>
               </tbody>
             </table>
           </div>
-        </div>
+        </div> -->
 
       </div>
     </section>

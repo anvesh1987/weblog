@@ -373,6 +373,10 @@
       </div>
 
     </section><!-- /Contact Section -->
+	
+	
+	
+	
 
     <!-- About Section -->
     <section id="about" class="about section">
@@ -1084,7 +1088,251 @@
 			<th class="col-link">UNIT - 5</th>
           </tr>
         </thead>
-        <tbody>
+		
+		
+		
+		<!-- =======================================================
+     LLB UPDATE ANNOUNCEMENT BANNER (GLITCH & DATA-STREAM WIPE)
+     Paste directly inside <main class="main"> in index.html
+     ======================================================= -->
+<section id="llb-glitch-banner-section" class="section" style="padding: 30px 0;">
+  <style>
+    .glitch-wipe-container {
+      position: relative;
+      width: 100%;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #080a0f;
+      border: 1px solid rgba(77, 212, 172, 0.45);
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.65), 0 0 28px rgba(108, 140, 255, 0.18);
+    }
+
+    /* Base Image Layer */
+    .glitch-wipe-base {
+      display: block;
+      width: 100%;
+      height: auto;
+      position: relative;
+      z-index: 1;
+      user-select: none;
+    }
+
+    /* RGB Chromatic Glitch Slice Layers */
+    .glitch-slice {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+      opacity: 0;
+    }
+
+    .glitch-slice.cyan-shift {
+      z-index: 2;
+      mix-blend-mode: screen;
+      filter: drop-shadow(-4px 0 0 #00f0ff) hue-rotate(15deg);
+      animation: glitchSliceCyan 4.2s infinite;
+    }
+
+    .glitch-slice.magenta-shift {
+      z-index: 2;
+      mix-blend-mode: screen;
+      filter: drop-shadow(4px 0 0 #ff007f) hue-rotate(-25deg);
+      animation: glitchSliceMagenta 4.2s infinite;
+    }
+
+    /* High-Speed Data-Stream Wipe Beam */
+    .data-stream-wipe {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: -35%;
+      width: 35%;
+      background: linear-gradient(
+        90deg,
+        rgba(77, 212, 172, 0) 0%,
+        rgba(77, 212, 172, 0.15) 45%,
+        rgba(199, 146, 234, 0.35) 85%,
+        rgba(255, 255, 255, 0.95) 98%,
+        rgba(77, 212, 172, 0) 100%
+      );
+      box-shadow: 6px 0 30px rgba(77, 212, 172, 0.85);
+      mix-blend-mode: screen;
+      pointer-events: none;
+      z-index: 4;
+      animation: dataWipeSweep 4.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    /* Binary / Hex Code Matrix Rain Strip Inside the Wipe */
+    .data-stream-code {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: -35%;
+      width: 35%;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 5;
+      opacity: 0.7;
+      mask-image: linear-gradient(90deg, transparent 0%, black 60%, black 98%, transparent 100%);
+      -webkit-mask-image: linear-gradient(90deg, transparent 0%, black 60%, black 98%, transparent 100%);
+      animation: dataWipeSweep 4.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    .data-stream-code::before {
+      content: "01001100 01001100 01000010 2027 0x9A4F 10110010 SYS_INIT 01110101 00110010 01001100 01001100 01000010 2027 0x9A4F 10110010 SYS_INIT 01110101 00110010 01001100 01001100 01000010 2027 0x9A4F 10110010 SYS_INIT 01110101 00110010 01001100 01001100 01000010 2027 0x9A4F 10110010 SYS_INIT 01110101 00110010";
+      position: absolute;
+      inset: 0;
+      font-family: 'Courier New', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      line-height: 1.35;
+      letter-spacing: 2px;
+      color: #4dd4ac;
+      text-shadow: 0 0 8px #4dd4ac;
+      word-break: break-all;
+      animation: dataJitter 0.25s steps(2) infinite;
+    }
+
+    /* Digital Scanline & Signal Noise Overlay */
+    .glitch-scanlines {
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, 0) 0px,
+        rgba(255, 255, 255, 0) 2px,
+        rgba(77, 212, 172, 0.05) 3px
+      );
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    /* Synced with the 4.2s Data-Stream Wipe cycle */
+    @keyframes dataWipeSweep {
+      0% {
+        left: -35%;
+        opacity: 0;
+      }
+      12% {
+        opacity: 1;
+      }
+      55% {
+        left: 105%;
+        opacity: 1;
+      }
+      58%, 100% {
+        left: 105%;
+        opacity: 0;
+      }
+    }
+
+    /* Micro-glitch bursts triggered right as the data wipe passes */
+    @keyframes glitchSliceCyan {
+      0%, 14%, 58%, 100% {
+        opacity: 0;
+        transform: translate(0, 0);
+        clip-path: inset(0 0 100% 0);
+      }
+      16% {
+        opacity: 0.85;
+        transform: translate(-8px, -2px);
+        clip-path: inset(15% 0 65% 0);
+      }
+      19% {
+        opacity: 0.9;
+        transform: translate(6px, 2px);
+        clip-path: inset(48% 0 32% 0);
+      }
+      22% {
+        opacity: 0;
+        clip-path: inset(0 0 100% 0);
+      }
+      42% {
+        opacity: 0.85;
+        transform: translate(-10px, 1px);
+        clip-path: inset(62% 0 18% 0);
+      }
+      45% {
+        opacity: 0.9;
+        transform: translate(7px, -2px);
+        clip-path: inset(25% 0 55% 0);
+      }
+      48% {
+        opacity: 0;
+        clip-path: inset(0 0 100% 0);
+      }
+    }
+
+    @keyframes glitchSliceMagenta {
+      0%, 15%, 59%, 100% {
+        opacity: 0;
+        transform: translate(0, 0);
+        clip-path: inset(100% 0 0 0);
+      }
+      17% {
+        opacity: 0.85;
+        transform: translate(9px, 2px);
+        clip-path: inset(40% 0 42% 0);
+      }
+      20% {
+        opacity: 0.85;
+        transform: translate(-6px, -1px);
+        clip-path: inset(70% 0 12% 0);
+      }
+      23% {
+        opacity: 0;
+        clip-path: inset(100% 0 0 0);
+      }
+      43% {
+        opacity: 0.85;
+        transform: translate(8px, -2px);
+        clip-path: inset(12% 0 68% 0);
+      }
+      46% {
+        opacity: 0.85;
+        transform: translate(-7px, 2px);
+        clip-path: inset(52% 0 28% 0);
+      }
+      49% {
+        opacity: 0;
+        clip-path: inset(100% 0 0 0);
+      }
+    }
+
+    @keyframes dataJitter {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-4px); }
+      100% { transform: translateY(2px); }
+    }
+  </style>
+
+  <div class="container" data-aos="fade-up" data-aos-delay="100">
+    <div class="glitch-wipe-container">
+      <!-- Main Banner Image -->
+      <img 
+        src="assets/img/llb-update-banner.png" 
+        alt="Palamuru University - University College of Law - LLB 1st Yr - Sem - Update Available From January 1st 2027" 
+        class="glitch-wipe-base"
+      />
+
+      <!-- Chromatic RGB Glitch Slice Clones -->
+      <img src="assets/img/llb-update-banner.png" alt="" aria-hidden="true" class="glitch-slice cyan-shift" />
+      <img src="assets/img/llb-update-banner.png" alt="" aria-hidden="true" class="glitch-slice magenta-shift" />
+
+      <!-- Digital Scanlines & Data-Stream Wipe -->
+      <div class="glitch-scanlines"></div>
+      <div class="data-stream-wipe"></div>
+      <div class="data-stream-code"></div>
+    </div>
+  </div>
+</section><!-- /LLB Update Announcement Banner -->
+		
+		
+		
+		
+       <!-- <tbody>
 
                    <tr>
             <td class="col-icon"><i class="bi bi-chevron-bar-contract"></i></td>
@@ -1144,7 +1392,7 @@
               <a class="notes-link docx" href="Paper_II_Family_Law_I_UNIT-1.pdf" download>
                 <i class="bi bi-file-earmark-word"></i> Download
               </a>
-            </td> -->
+            </td> 
 			<td class="col-link">
               <a class="notes-link docx" href="FACULTY NOTES/FAMILY LAW -1/FL_UNIT-1.pdf" download>
                 <i class="bi bi-file-earmark-word"></i> Unit-1 Download
@@ -1214,7 +1462,7 @@
             </td>
           </tr>
 
-        </tbody>
+        </tbody> -->
       </table>
     </div>
 
@@ -1743,7 +1991,7 @@
           <div class="row align-items-center">
             <div class="col-lg-8">
               <h3>Like what you see?</h3>
-              <p>Donec rutrum congue leo eget malesuada. Vivamus suscipit tortor eget felis porttitor volutpat.</p>
+              <p>Great things happen when great minds work together...</p>
             </div>
             <div class="col-lg-4 text-lg-end">
               <a href="#contact" class="btn btn-accent">Let's Work Together</a>
@@ -1841,6 +2089,122 @@
       </div>
 
     </section><!-- /Contact Section -->
+
+    <!-- Visitors Section (merged: live visitor count + current session) -->
+    <section id="visitors" class="section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <span class="subtitle">Visitors</span>
+        <p>Live visitor count and your current session</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="vx-panel">
+
+          <div class="vx-counts">
+            <div class="vx-count">
+              <span class="vx-live"><span class="vx-dot"></span>Live</span>
+              <p id="vx-total" class="vx-num">–</p>
+              <h3>Total visitors</h3>
+            </div>
+            <div class="vx-count">
+              <p id="vx-today" class="vx-num vx-num-sm">–</p>
+              <h3>Visitors today</h3>
+            </div>
+          </div>
+
+          <div class="vx-session">
+            <h3 class="vx-head">Your session</h3>
+            <dl>
+              <div><dt><i class="bi bi-globe2"></i> IP address</dt><dd id="vx-ip">Fetching…</dd></div>
+              <div>
+                <dt><i class="bi bi-geo-alt"></i> Location</dt>
+                <dd>
+                  <span id="vx-loc">Fetching…</span>
+                  <small id="vx-loc-detail">Approximate, based on your network</small>
+                  <button type="button" id="vx-gps-btn" class="vx-btn"><i class="bi bi-crosshair"></i> Use my precise location</button>
+                </dd>
+              </div>
+              <div><dt><i id="vx-device-icon" class="bi bi-laptop"></i> Device / OS</dt><dd id="vx-device">Detecting…</dd></div>
+              <div><dt><i class="bi bi-window"></i> Browser</dt><dd id="vx-browser">Detecting…</dd></div>
+              <div><dt><i class="bi bi-aspect-ratio"></i> Screen</dt><dd id="vx-screen">–</dd></div>
+              <div><dt><i class="bi bi-clock"></i> Time zone</dt><dd id="vx-tz">–</dd></div>
+            </dl>
+          </div>
+
+        </div>
+
+        <h3 class="vx-head vx-log-head">Your recent visits on this device</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th style="width: 60px;">#</th>
+                <th>Device / Platform</th>
+                <th>IP Address</th>
+                <th>Browser</th>
+                <th class="col-year" style="width: 180px;">Time</th>
+              </tr>
+            </thead>
+            <tbody id="vx-log">
+              <tr><td colspan="5" style="text-align:center; color: var(--muted);">Loading…</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="vx-note">Each browser is counted once per visit, so refreshing doesn't add to the count. Your IP and location are shown only to you and are not sent to the site owner.</p>
+      </div>
+
+      <style>
+        #visitors .vx-panel {
+          display: grid; grid-template-columns: minmax(220px, 1fr) 2fr;
+          background: var(--card, #171a23); border: 1px solid var(--border, #262b3a);
+          border-radius: 20px; overflow: hidden;
+        }
+        #visitors .vx-counts {
+          display: flex; flex-direction: column; justify-content: center; gap: 28px;
+          padding: 32px 28px; border-right: 1px solid var(--border, #262b3a);
+          background: linear-gradient(160deg, rgba(77,212,172,.10), transparent 60%);
+        }
+        #visitors .vx-count h3 { font-size: .95rem; font-weight: 500; color: var(--muted, #9aa1b4); margin: 4px 0 0; }
+        #visitors .vx-num { font-size: 3.2rem; line-height: 1; font-weight: 700; margin: 8px 0 0; color: var(--accent3, #4dd4ac); font-variant-numeric: tabular-nums; }
+        #visitors .vx-num-sm { font-size: 2rem; color: var(--accent2, #c792ea); }
+        #visitors .vx-live { display: inline-flex; align-items: center; gap: 6px; font-size: .8rem; color: var(--accent3, #4dd4ac); }
+        #visitors .vx-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent3, #4dd4ac); animation: vxPulse 2s infinite; }
+        @keyframes vxPulse { 0% { box-shadow: 0 0 0 0 rgba(77,212,172,.6); } 70% { box-shadow: 0 0 0 8px rgba(77,212,172,0); } 100% { box-shadow: 0 0 0 0 rgba(77,212,172,0); } }
+        @media (prefers-reduced-motion: reduce) { #visitors .vx-dot { animation: none; } }
+        #visitors .vx-session { padding: 24px 28px; }
+        #visitors .vx-head { font-size: 1.05rem; font-weight: 600; color: var(--text, #eef0f5); margin: 0 0 12px; }
+        #visitors dl { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; }
+        #visitors dl > div { padding: 12px 0; border-bottom: 1px solid var(--border, #262b3a); }
+        #visitors dt { font-size: .82rem; font-weight: 500; color: var(--muted, #9aa1b4); margin-bottom: 4px; }
+        #visitors dt i { color: var(--accent1, #6c8cff); margin-right: 4px; }
+        #visitors dd { margin: 0; font-weight: 600; color: var(--text, #eef0f5); word-break: break-word; }
+        #visitors #vx-ip { color: var(--accent1, #6c8cff); font-variant-numeric: tabular-nums; }
+        #visitors dd small { display: block; font-weight: 400; font-size: .78rem; color: var(--muted, #9aa1b4); margin-top: 4px; }
+        #visitors dd small a { color: var(--accent1, #6c8cff); }
+        #visitors .vx-btn {
+          margin-top: 10px; padding: 6px 12px; font-size: .82rem; cursor: pointer;
+          background: transparent; color: var(--accent1, #6c8cff);
+          border: 1px solid var(--accent1, #6c8cff); border-radius: 999px;
+        }
+        #visitors .vx-btn:hover { background: rgba(108,140,255,.12); }
+        #visitors .vx-btn:focus-visible { outline: 2px solid var(--accent1, #6c8cff); outline-offset: 2px; }
+        #visitors .vx-btn:disabled { opacity: .6; cursor: default; }
+        #visitors .vx-log-head { margin-top: 32px; }
+        #visitors .vx-note { font-size: .85rem; color: var(--muted, #9aa1b4); margin: 16px 0 0; text-align: center; }
+        @media (max-width: 991px) {
+          #visitors .vx-panel { grid-template-columns: 1fr; }
+          #visitors .vx-counts { flex-direction: row; flex-wrap: wrap; border-right: 0; border-bottom: 1px solid var(--border, #262b3a); }
+        }
+        @media (max-width: 575px) { #visitors dl { grid-template-columns: 1fr; } }
+      </style>
+
+    </section><!-- /Visitors Section -->
+
+
+    
+
 	
 	
 	
@@ -2359,7 +2723,181 @@ refreshAll();
           100% { opacity: 1; }
         }
       </style>
+	  
+	  
 
+
+  
+
+
+  
+
+  <!-- Visitors Script (counts, session details, precise location, visit log) -->
+  <script>
+  (function () {
+    // Free, no-signup counter. Keep NAMESPACE the same once live, or the count restarts.
+    var COUNTER = "https://abacus.jasoncameron.dev";
+    var NAMESPACE = "anvesh-kumar-aavula-site";
+    var $ = function (id) { return document.getElementById(id); };
+    var setText = function (id, t) { var el = $(id); if (el) el.textContent = t; };
+    var getJSON = function (url) {
+      return fetch(url, { cache: "no-store" }).then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      });
+    };
+    var fmt = function (n) { return typeof n === "number" ? n.toLocaleString("en-IN") : "Unavailable"; };
+    var session = { ip: "Unavailable" };
+
+    /* ---------- Device, browser, screen, time zone ---------- */
+    function detectDevice() {
+      var ua = navigator.userAgent, type = "Computer", name = "Desktop", icon = "bi-laptop";
+      if (/Mobi|Android|iPhone|iPad|iPod/i.test(ua)) {
+        type = "Mobile"; icon = "bi-phone";
+        if (/iPad/i.test(ua)) { type = "Tablet"; name = "Apple iPad"; icon = "bi-tablet"; }
+        else if (/iPhone/i.test(ua)) name = "Apple iPhone";
+        else if (/Android/i.test(ua)) {
+          var m = ua.match(/Android\s+[\d.]+;\s+([^;)]+)/i);
+          name = m && m[1] && m[1].trim() !== "K" ? "Android (" + m[1].trim() + ")" : "Android";
+        } else name = "Mobile device";
+      } else if (/Windows/i.test(ua)) name = "Windows PC";
+      else if (/CrOS/i.test(ua)) name = "Chromebook";
+      else if (/Mac OS X/i.test(ua)) name = "Apple Mac";
+      else if (/Linux/i.test(ua)) name = "Linux";
+
+      var browser = "Browser";
+      if (/Edg\//i.test(ua)) browser = "Microsoft Edge";
+      else if (/OPR\//i.test(ua)) browser = "Opera";
+      else if (/SamsungBrowser/i.test(ua)) browser = "Samsung Internet";
+      else if (/Firefox|FxiOS/i.test(ua)) browser = "Mozilla Firefox";
+      else if (/Chrome|CriOS/i.test(ua)) browser = "Google Chrome";
+      else if (/Safari/i.test(ua)) browser = "Apple Safari";
+
+      session.device = type + " – " + name;
+      session.browser = browser;
+      setText("vx-device", session.device);
+      setText("vx-browser", browser);
+      $("vx-device-icon").className = "bi " + icon;
+      setText("vx-screen", screen.width + " × " + screen.height + " px");
+      try { setText("vx-tz", Intl.DateTimeFormat().resolvedOptions().timeZone || "–"); } catch (e) {}
+    }
+
+    /* ---------- Visitor counts (once per browser session) ---------- */
+    function counter(key) {
+      var flag = "vx_counted_" + key, counted = false;
+      try { counted = sessionStorage.getItem(flag) === "1"; } catch (e) {}
+      var url = function (action) { return COUNTER + "/" + action + "/" + NAMESPACE + "/" + key; };
+      return getJSON(url(counted ? "get" : "hit"))
+        .catch(function () { if (counted) return getJSON(url("hit")); throw new Error("down"); })
+        .then(function (d) {
+          try { sessionStorage.setItem(flag, "1"); } catch (e) {}
+          return typeof d.value === "number" ? d.value : d.count;
+        });
+    }
+    function loadCounts() {
+      var d = new Date();
+      var today = "visits-" + d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+      counter("visits-total").then(function (n) { setText("vx-total", fmt(n)); }).catch(function () { setText("vx-total", "Unavailable"); });
+      counter(today).then(function (n) { setText("vx-today", fmt(n)); }).catch(function () { setText("vx-today", "Unavailable"); });
+    }
+
+    /* ---------- IP address + approximate location ---------- */
+    function loadIP() {
+      return getJSON("https://ipapi.co/json/")
+        .then(function (d) {
+          if (!d || !d.ip) throw new Error("no ip");
+          session.ip = d.ip;
+          if ($("vx-loc").dataset.source !== "gps")
+            setText("vx-loc", [d.city, d.region, d.country_name].filter(Boolean).join(", ") || "Unavailable");
+        })
+        .catch(function () {
+          return getJSON("https://api.ipify.org?format=json")
+            .then(function (d) { session.ip = d.ip || "Unavailable"; })
+            .catch(function () { session.ip = "Blocked by browser or ad blocker"; })
+            .then(function () { if ($("vx-loc").dataset.source !== "gps") setText("vx-loc", "Unavailable"); });
+        })
+        .then(function () { setText("vx-ip", session.ip); });
+    }
+
+    /* ---------- Precise location (GPS on phones, Wi-Fi/network on computers) ---------- */
+    function locate() {
+      var btn = $("vx-gps-btn"), detail = $("vx-loc-detail");
+      if (!("geolocation" in navigator)) { detail.textContent = "This browser doesn't support location."; return; }
+      if (!window.isSecureContext) { detail.textContent = "Precise location only works when the site is opened over https://."; return; }
+      btn.disabled = true;
+      btn.innerHTML = '<i class="bi bi-hourglass-split"></i> Locating…';
+      navigator.geolocation.getCurrentPosition(function (pos) {
+        var lat = pos.coords.latitude.toFixed(5), lon = pos.coords.longitude.toFixed(5);
+        var acc = Math.round(pos.coords.accuracy);
+        var loc = $("vx-loc");
+        loc.dataset.source = "gps";
+        loc.textContent = lat + ", " + lon;
+        detail.innerHTML = "Accuracy about " + acc.toLocaleString("en-IN") + " m (" + (acc <= 100 ? "GPS" : "Wi-Fi / network") +
+          ') · <a href="https://www.google.com/maps?q=' + lat + "," + lon + '" target="_blank" rel="noopener">View on map</a>';
+        btn.disabled = false;
+        btn.innerHTML = '<i class="bi bi-arrow-clockwise"></i> Refresh location';
+        getJSON("https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=" + lat + "&longitude=" + lon + "&localityLanguage=en")
+          .then(function (d) {
+            var parts = [d.locality || d.city, d.principalSubdivision, d.countryName, d.postcode].filter(Boolean);
+            if (parts.length) loc.textContent = parts.join(", ");
+          }).catch(function () {});
+      }, function (err) {
+        detail.textContent =
+          err.code === 1 ? "Location permission was denied. Allow it in your browser's site settings and try again." :
+          err.code === 2 ? "Location isn't available right now. Turn on GPS or Wi-Fi and try again." :
+          err.code === 3 ? "Finding your location took too long. Try again." : "Couldn't get your precise location.";
+        btn.disabled = false;
+        btn.innerHTML = '<i class="bi bi-crosshair"></i> Try again';
+      }, { enableHighAccuracy: true, timeout: 15000, maximumAge: 60000 });
+    }
+
+    /* ---------- Recent visits on this device ---------- */
+    function renderLog() {
+      var logs = [];
+      try { logs = JSON.parse(localStorage.getItem("vx_visit_log") || "[]"); } catch (e) {}
+      var newVisit = false;
+      try { newVisit = sessionStorage.getItem("vx_logged") !== "1"; } catch (e) {}
+      if (newVisit) {
+        logs.unshift({
+          device: session.device, ip: session.ip, browser: session.browser,
+          time: new Date().toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" })
+        });
+        logs = logs.slice(0, 10);
+        try { localStorage.setItem("vx_visit_log", JSON.stringify(logs)); sessionStorage.setItem("vx_logged", "1"); } catch (e) {}
+      }
+      var tbody = $("vx-log");
+      tbody.textContent = "";
+      logs.forEach(function (v, i) {
+        var tr = document.createElement("tr");
+        [[String(i + 1).padStart(2, "0"), "idx"], [v.device, "title"], [v.ip, "issn"], [v.browser, "venue"], [v.time, "col-year"]]
+          .forEach(function (c) {
+            var td = document.createElement("td");
+            if (c[1] === "title" || c[1] === "issn") {
+              var inner = document.createElement(c[1] === "title" ? "div" : "span");
+              inner.className = c[1]; inner.textContent = c[0]; td.appendChild(inner);
+            } else { td.className = c[1]; td.textContent = c[0]; }
+            tr.appendChild(td);
+          });
+        tbody.appendChild(tr);
+      });
+    }
+
+    function init() {
+      if (!$("visitors")) return;
+      detectDevice();
+      loadCounts();
+      loadIP().then(renderLog);
+      $("vx-gps-btn").addEventListener("click", locate);
+      if (navigator.permissions && navigator.permissions.query) {
+        navigator.permissions.query({ name: "geolocation" }).then(function (p) { if (p.state === "granted") locate(); }).catch(function () {});
+      }
+    }
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+    else init();
+  })();
+  </script>
+  
+  
 </body>
 
 </html>

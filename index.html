@@ -2922,7 +2922,7 @@ refreshAll();
   
   <!-- ============================================================
      PALAMURU LAW BOT — Self-Contained Floating Widget + HUD Icon
-     (Scoped under #plb-root so existing styles remain untouched)
+     (Full Sem-I Topic-Wise Definitions, Essential Sections & FIRAC)
      ============================================================ -->
 <div id="plb-root">
   <style>
@@ -3011,8 +3011,8 @@ refreshAll();
       position: fixed;
       right: 22px;
       bottom: 164px;
-      width: min(410px, calc(100vw - 32px));
-      height: min(600px, calc(100vh - 190px));
+      width: min(440px, calc(100vw - 28px));
+      height: min(640px, calc(100vh - 188px));
       background: var(--plb-bg);
       border: 1px solid var(--plb-border);
       border-radius: 18px;
@@ -3083,10 +3083,10 @@ refreshAll();
       gap: 10px;
     }
     .plb-msg {
-      max-width: 90%;
+      max-width: 94%;
       padding: 10px 12px;
       border-radius: 12px;
-      font-size: 13px;
+      font-size: 12.5px;
       line-height: 1.5;
     }
     .plb-msg.bot {
@@ -3100,15 +3100,29 @@ refreshAll();
       background: linear-gradient(135deg, #0891b2, #2563eb);
       color: #fff;
     }
+    .plb-sec {
+      margin-top: 6px;
+      padding: 6px 8px;
+      background: rgba(34, 211, 238, 0.08);
+      border-left: 3px solid var(--plb-cyan);
+      border-radius: 6px;
+      font-size: 11.5px;
+    }
+    .plb-sec b { color: var(--plb-cyan); }
     .plb-firac {
       margin-top: 8px;
       padding: 8px 10px;
       border-left: 3px solid var(--plb-gold);
       background: rgba(245, 158, 11, 0.08);
       border-radius: 6px;
-      font-size: 12px;
+      font-size: 11.5px;
     }
     .plb-firac strong { color: var(--plb-gold); }
+    .plb-unit-list {
+      margin: 6px 0 0;
+      padding-left: 16px;
+    }
+    .plb-unit-list li { margin-bottom: 4px; }
 
     .plb-input-row {
       display: flex;
@@ -3175,32 +3189,33 @@ refreshAll();
         </svg>
         <div>
           <h4>Palamuru Law Bot</h4>
-          <!--<span>LL.B (3-YDC) • FIRAC Case Assistant</span> -->
-		  <span> Under Process...</span>
+          <span>LL.B (3-YDC) Sem–I • Definitions, Sections &amp; FIRAC</span>
         </div>
       </div>
       <button id="plb-close" class="plb-close" type="button" aria-label="Close">&times;</button>
     </div>
 
     <div class="plb-toolbar">
-      <button class="plb-chip active" data-q="syllabus">All 6 Semesters</button>
-      <button class="plb-chip" data-q="carlill">Carlill Case</button>
-      <button class="plb-chip" data-q="kesavananda">Kesavananda</button>
-      <button class="plb-chip" data-q="mohori">Mohori Bibee</button>
-      <button class="plb-chip" data-q="puttaswamy">Puttaswamy</button>
-      <button class="plb-chip" data-q="donoghue">Donoghue</button>
+      <button class="plb-chip active" data-q="syllabus">All Subjects</button>
+      <button class="plb-chip" data-q="llb-101">Contracts-I</button>
+      <button class="plb-chip" data-q="llb-102">Hindu Law</button>
+      <button class="plb-chip" data-q="llb-103">Constitution-I</button>
+      <button class="plb-chip" data-q="llb-104">Torts &amp; CPA</button>
+      <button class="plb-chip" data-q="llb-105">Environment</button>
     </div>
 
     <div id="plb-messages">
       <div class="plb-msg bot">
-      <!-- Hi Everyone..!!! Myself Anvesh Kumar Aavula.. Welcome to <strong>Palamuru Law Bot</strong>! Ask me about any subject from the Palamuru University LL.B (3-YDC) syllabus (Sem I–VI), essential sections, or landmark cases in <strong>FIRAC format</strong>. -->
-	    Hi Everyone..!!!<br> Myself Anvesh Kumar Aavula..<br> Welcome to <strong> Palamuru University LL.B (3-YDC), University College Of Law, Mahabubnagar</strong> <br> Currently.., Palamuru Law Bot is Under Process.. Will be Updated Shortly..
-		<!-- <strong>Palamuru Law Bot</strong>! Ask me about any subject from the Palamuru University LL.B (3-YDC) syllabus (Sem I–VI), essential sections, or landmark cases in <strong>FIRAC format</strong>. -->
+        Hi Everyone..!!!<br>
+        Myself <strong>Anvesh Kumar Aavula</strong>..<br>
+        Welcome to <strong>Palamuru University LL.B (3-YDC), University College of Law, Mahabubnagar</strong>.<br>
+ <br> Currently.., Palamuru Law Bot is Under Process.. Will be Updated Shortly..
+       <!-- Ask me about any Sem–I paper (<code>LLB-101</code> to <code>LLB-105</code>), topic definition, essential section, or landmark case in <strong>FIRAC format</strong>. -->
       </div>
     </div>
 
     <form id="plb-form" class="plb-input-row">
-      <input id="plb-input" type="text" placeholder="Ask a topic, section, or case name..." autocomplete="off" />
+      <input id="plb-input" type="text" placeholder="Ask paper code, topic, section, or case..." autocomplete="off" />
       <button id="plb-send" type="submit">Send</button>
     </form>
   </div>
@@ -3209,68 +3224,182 @@ refreshAll();
   (function () {
     const KB = [
       {
-        keys: ['syllabus', 'semester', 'sem', 'subjects', 'all'],
-        html: `<strong>Palamuru University LL.B (3-YDC) Syllabus:</strong><br>
-        • <b>Sem I:</b> Contracts-I, Family Law-I (Hindu), Constitutional Law-I, Torts &amp; Consumer, Environmental Law.<br>
-        • <b>Sem II:</b> Contracts-II, Family Law-II (Muslim), Constitutional Law-II, Law of Crimes (BNS 2023), Evidence (BSA 2023).<br>
-        • <b>Sem III:</b> Jurisprudence, Property, Administrative, Company, Labour Law-I.<br>
-        • <b>Sem IV:</b> Labour Law-II, Public Int. Law, Interpretation of Statutes, Land Laws (Bhu Bharati 2025), IPR.<br>
-        • <b>Sem V:</b> CPC &amp; Limitation, BNSS 2023 &amp; JJ Act, Banking &amp; NI Act, ADR, Professional Ethics.<br>
-        • <b>Sem VI:</b> Taxation (Income Tax Act 2025 &amp; GST), IT Law &amp; DPDP 2023, Optional (Women/HR/Securities), DPC, Moot Courts.`
+        keys: ['syllabus', 'all', 'subjects', 'sem', 'semester', 'menu'],
+        html: `<strong>Palamuru University LL.B (3-YDC) Semester – I (W.E.F. 2026–2027)</strong>
+        <ul class="plb-unit-list">
+          <li><b>LLB-101:</b> Law of Contracts – I (Units I–V)</li>
+          <li><b>LLB-102:</b> Family Law – I: Hindu Law (Units I–V)</li>
+          <li><b>LLB-103:</b> Constitutional Law – I (Units I–V)</li>
+          <li><b>LLB-104:</b> Law of Torts incl. MV Accidents &amp; Consumer Protection Laws (Units I–V)</li>
+          <li><b>LLB-105:</b> Environmental Law (Units I–V)</li>
+        </ul>
+        <i>Type any paper code (e.g., <b>LLB-101</b>), topic (e.g., <b>frustration</b>, <b>karta</b>, <b>writs</b>, <b>ccpa</b>, <b>ngt</b>), or case name (e.g., <b>Carlill</b>, <b>Vineeta Sharma</b>, <b>Kesavananda</b>, <b>Donoghue</b>, <b>Vellore</b>).</i>`
       },
+
+      /* ===================== LLB-101: LAW OF CONTRACTS – I ===================== */
       {
-        keys: ['carlill', 'contract', 'offer', 'acceptance', '101'],
-        html: `<strong>Law of Contracts-I (LLB-101) — General Offer</strong><br>
-        <i>Essential Sections:</i> Sec. 2(a) Offer, 2(b) Acceptance, 2(h) Contract, Sec. 8 Performance of conditions.
-        <div class="plb-firac"><strong>FIRAC — Carlill v. Carbolic Smoke Ball Co. [1893]:</strong><br>
-        <b>F:</b> Co. promised £100 to anyone catching flu after using its smoke ball; Mrs. Carlill used it and fell ill.<br>
-        <b>I:</b> Was the ad a binding general offer to the world at large?<br>
-        <b>R:</b> Unilateral general offers can be accepted by performing conditions without prior notice.<br>
-        <b>A:</b> £1000 deposit showed intent to be bound; compliance constituted valid acceptance.<br>
-        <b>C:</b> Company held liable to pay £100.</div>`
-      },
-      {
-        keys: ['mohori', 'minor', 'capacity', 'void', '11'],
-        html: `<strong>Capacity of Parties — Minor's Agreement</strong><br>
-        <i>Essential Section:</i> Sec. 11, Indian Contract Act, 1872.
-        <div class="plb-firac"><strong>FIRAC — Mohori Bibee v. Dharmodas Ghose (1903):</strong><br>
-        <b>F:</b> A minor mortgaged his property for a loan; the lender sued to recover.<br>
+        keys: ['llb-101', '101', 'contract', 'contracts-i', 'offer', 'acceptance', 'consideration', 'privity', 'capacity', 'free consent', 'frustration', 'quasi', 'specific relief', 'carlill', 'mohori', 'balfour', 'hadley', 'lalman', 'dunlop', 'kedar', 'felthouse', 'satyabrata', 'ongc', 'energy watchdog', 'nabha', 'gannon'],
+        html: `<strong>PAPER – I | LLB-101: Law of Contracts – I</strong>
+        <ul class="plb-unit-list">
+          <li><b>Unit I (Formation &amp; Privity):</b> Contract is an agreement enforceable by law; essentials include offer, unconditional acceptance, lawful consideration, competence, free consent, and lawful object. Electronic contracts are valid. Under Privity of Contract, only parties can sue or be sued (exceptions: trusts, family settlements, agency). Standard form contracts are pre-drafted 'take-it-or-leave-it' agreements.</li>
+          <li><b>Unit II (Capacity &amp; Free Consent):</b> Parties must be majors, sound mind, and not disqualified (minor's agreement is void ab initio). Consent must be free from coercion, undue influence, fraud, misrepresentation, or mistake. Immoral, illegal, uncertain, and wagering agreements are void. Contingent contracts depend on a collateral uncertain event.</li>
+          <li><b>Unit III (Discharge):</b> Terminated by performance, appropriation of payments, joint promisors, novation, remission, accord &amp; satisfaction, Doctrine of Frustration (impossibility), or actual/anticipatory breach.</li>
+          <li><b>Unit IV (Quasi-Contracts &amp; Remedies):</b> Equity-based obligations preventing unjust enrichment: necessaries to incapable persons, payment by interested persons, non-gratuitous acts, finder of lost goods, mistake/coercion payments. Remedies: quantum meruit, unliquidated/liquidated damages, duty to mitigate.</li>
+          <li><b>Unit V (Specific Relief Act, 1963 incl. 2018 Amend.):</b> Recovery of possession, specific performance as a general rule, substituted performance, rectification, rescission, cancellation, declaratory decrees, injunctions, bar on delaying infrastructure projects, arbitration/mediation &amp; force majeure.</li>
+        </ul>
+        <div class="plb-sec"><b>Essential Sections:</b> ICA 1872: Sec. 2(a),(b),(d),(h),(i),(j), 3–10, 11–12, 13–23, 25, 29–36, 37–39, 42–45, 56, 59–63, 68–75; Constitution Art. 299; IT Act Sec. 10A; SRA 1963: Sec. 5–8, 10, 14, 20, 20A, 26–27, 31, 34, 36–42.</div>
+        <div class="plb-firac"><strong>FIRAC — Carlill v. Carbolic Smoke Ball Co., [1893] 1 QB 256 (CA):</strong><br>
+        <b>F:</b> Co. offered £100 to anyone catching flu after using its smoke ball, depositing £1,000 in a bank; Mrs. Carlill complied and fell ill.<br>
+        <b>I:</b> Was the public ad a binding general offer accepted without prior notice?<br>
+        <b>R:</b> Unilateral general offers are accepted by performing the conditions (Sec. 8, ICA).<br>
+        <b>A:</b> £1,000 deposit showed serious intent; product use was valid acceptance &amp; consideration.<br>
+        <b>C:</b> Company held liable to pay £100.</div>
+        <div class="plb-firac"><strong>FIRAC — Mohori Bibee v. Dharmodas Ghose, (1903) 30 IA 114 (PC):</strong><br>
+        <b>F:</b> A minor mortgaged his property for a loan.<br>
         <b>I:</b> Is a minor's agreement voidable or void ab initio?<br>
-        <b>R:</b> Under Sec. 11, a person incompetent to contract cannot form a valid agreement.<br>
-        <b>A:</b> Because a minor lacks contractual capacity, no obligation arises at all.<br>
-        <b>C:</b> Mortgage declared <i>void ab initio</i>; restitution refused.</div>`
+        <b>R:</b> Sec. 11 requires majority for contractual capacity.<br>
+        <b>A:</b> No legal obligation arises from a minor's agreement; restitution refused.<br>
+        <b>C:</b> Agreement declared <i>void ab initio</i>.</div>
+        <div class="plb-firac"><strong>FIRAC — Hadley v. Baxendale, (1854) 9 Exch 341:</strong><br>
+        <b>F:</b> Delayed delivery of a broken mill shaft caused lost profits; carrier was not told the mill had no spare.<br>
+        <b>I:</b> Are extraordinary lost profits recoverable?<br>
+        <b>R:</b> Only natural or reasonably contemplated losses at formation are recoverable (Sec. 73).<br>
+        <b>A:</b> Lack of spare shaft was not communicated, making the loss too remote.<br>
+        <b>C:</b> Carrier not liable for extraordinary lost profits.</div>
+        <div class="plb-firac"><strong>FIRAC — Satyabrata Ghose v. Mugneeram Bangur &amp; Co., AIR 1954 SC 44:</strong><br>
+        <b>F:</b> Temporary wartime requisition delayed plot development.<br>
+        <b>I:</b> Did requisition frustrate the contract under Sec. 56?<br>
+        <b>R:</b> Sec. 56 covers supervening impossibility destroying the contract's foundation.<br>
+        <b>A:</b> Temporary delay without a strict deadline did not destroy the foundation.<br>
+        <b>C:</b> Contract was not frustrated.</div>`
       },
+
+      /* ===================== LLB-102: FAMILY LAW – I (HINDU LAW) ===================== */
       {
-        keys: ['kesavananda', 'constitution', 'basic structure', '368', '103'],
-        html: `<strong>Constitutional Law-I (LLB-103) — Basic Structure Doctrine</strong><br>
-        <i>Essential Provision:</i> Art. 368 (Amendment power), Art. 13.
-        <div class="plb-firac"><strong>FIRAC — Kesavananda Bharati v. State of Kerala (1973):</strong><br>
-        <b>F:</b> Kerala land reform laws were challenged along with the 24th, 25th &amp; 29th Amendments.<br>
-        <b>I:</b> Can Parliament amend any part of the Constitution, including Fundamental Rights?<br>
-        <b>R:</b> Art. 368 permits amendment, but not destruction of the Constitution's basic structure.<br>
+        keys: ['llb-102', '102', 'family', 'hindu', 'mitakshara', 'dayabhaga', 'karta', 'coparcenary', 'partition', 'marriage', 'saptapadi', 'divorce', 'adoption', 'hama', 'hmga', 'hsa', 'succession', 'vineeta', 'githa', 'sarla mudgal', 'yagnapurushdasji', 'savitri'],
+        html: `<strong>PAPER – II | LLB-102: Family Law – I (Hindu Law)</strong>
+        <ul class="plb-unit-list">
+          <li><b>Unit I (Sources, Schools &amp; Joint Family):</b> Ancient sources (Shruti, Smriti, Commentaries, Custom) and Modern sources (Equity, Precedent, Legislation). Mitakshara gives coparcenary by birth; Dayabhaga vests on father's death. Karta manages Joint Family property and can alienate for legal necessity, benefit of estate, or pious obligation. Partition severs joint status.</li>
+          <li><b>Unit II (Hindu Marriage):</b> Combines sacramental roots with contractual consent/registration. Conditions: monogamy, sound mind, age (18 F / 21 M), no prohibited or sapinda relationship unless allowed by custom. Ceremonies include Saptapadi.</li>
+          <li><b>Unit III (Matrimonial Remedies):</b> Restitution of Conjugal Rights, Nullity (void/voidable), Judicial Separation, Divorce (fault or mutual consent), Maintenance pendente lite, conciliation &amp; Family Courts.</li>
+          <li><b>Unit IV (Adoption, Maintenance &amp; Guardianship):</b> Adoption transfers child permanently to adoptive family (in-country/inter-country). Maintenance supports wife, children, aged parents. Guardianship keeps minor's welfare paramount.</li>
+          <li><b>Unit V (Intestate Succession):</b> 1986 AP Amendment &amp; 2005 Central Amendment granted daughters equal coparcenary rights by birth. Sec. 14 enlarges a woman's limited estate into absolute estate. Notional partition computes shares for Class I/II heirs.</li>
+        </ul>
+        <div class="plb-sec"><b>Essential Sections:</b> HMA 1955: Sec. 5, 7, 8, 9, 10, 11–12, 13, 13B, 24–25; Family Courts Act 1984; HAMA 1956: Sec. 6–12, 18–23; HMGA 1956: Sec. 6, 13; HSA 1956: Sec. 6 (2005 Amend.), 8–10, 14–16.</div>
+        <div class="plb-firac"><strong>FIRAC — Vineeta Sharma v. Rakesh Sharma, (2020) 9 SCC 1:</strong><br>
+        <b>F:</b> Dispute over daughter's coparcenary right when father died before 09.09.2005.<br>
+        <b>I:</b> Must the father be alive on 09.09.2005 for amended Sec. 6 HSA to apply?<br>
+        <b>R:</b> Coparcenary is acquired by birth under Mitakshara law, not succession.<br>
+        <b>A:</b> Amended Sec. 6 confers equal rights by birth retroactively.<br>
+        <b>C:</b> Overruled <i>Prakash v. Phulavati</i>; daughters are coparceners by birth.</div>
+        <div class="plb-firac"><strong>FIRAC — Githa Hariharan v. Reserve Bank of India, (1999) 2 SCC 228:</strong><br>
+        <b>F:</b> RBI rejected mother's bond application as natural guardian while father was alive.<br>
+        <b>I:</b> Meaning of 'after him' in Sec. 6(a) HMGA 1956.<br>
+        <b>R:</b> Laws must harmonize with gender equality (Art. 14–15) and child welfare.<br>
+        <b>A:</b> 'After' means 'in the absence of', not solely after the father's death.<br>
+        <b>C:</b> Mother recognized as natural guardian even while father is alive.</div>
+        <div class="plb-firac"><strong>FIRAC — Sarla Mudgal v. Union of India, (1995) 3 SCC 635:</strong><br>
+        <b>F:</b> Hindu husband converted to Islam solely to marry a second wife.<br>
+        <b>I:</b> Is the second marriage valid without dissolving the first?<br>
+        <b>R:</b> Religious conversion cannot be misused to evade existing marital obligations.<br>
+        <b>A:</b> First marriage persists; second marriage constitutes bigamy.<br>
+        <b>C:</b> Convicted for bigamy; Court urged consideration of a Uniform Civil Code.</div>`
+      },
+
+      /* ===================== LLB-103: CONSTITUTIONAL LAW – I ===================== */
+      {
+        keys: ['llb-103', '103', 'constitution', 'constitutional', 'preamble', 'judicial review', 'fundamental rights', 'equality', 'art 14', 'art 19', 'art 21', 'writs', 'art 32', 'dpsp', 'duties', 'kesavananda', 'maneka', 'minerva', 'indra sawhney', 'shreya singhal', 'puttaswamy', 'navtej', 'joseph shine', 'anuradha', 'kaushal'],
+        html: `<strong>PAPER – III | LLB-103: Constitutional Law – I</strong>
+        <ul class="plb-unit-list">
+          <li><b>Unit I (Constitutionalism &amp; Framing):</b> Supreme fundamental law; Constitutionalism means limited government; Constitutional Morality demands adherence to core democratic values. Evolved from GoI Acts 1919 &amp; 1935 and Constituent Assembly Drafting Committee.</li>
+          <li><b>Unit II (Features, Preamble &amp; Art. 12–13):</b> Sovereign, Socialist, Secular, Democratic Republic. 'State' (Art. 12) includes legislatures, governments, local authorities, and instrumentalities. Art. 13 enables Judicial Review.</li>
+          <li><b>Unit III (Equality, Freedoms &amp; Art. 21):</b> Equality (Art. 14–18), six freedoms &amp; reasonable restrictions (Art. 19), ex-post facto/double jeopardy/self-incrimination (Art. 20), Life &amp; Personal Liberty (Art. 21), Education (Art. 21A), arrest safeguards (Art. 22).</li>
+          <li><b>Unit IV (Exploitation, Religion &amp; Remedies):</b> Anti-exploitation (Art. 23–24), religion (Art. 25–28), minority rights (Art. 29–30), Writs (Art. 32: Habeas Corpus, Mandamus, Prohibition, Quo Warranto, Certiorari). Limitations under Art. 31A–C, 335, 358–359.</li>
+          <li><b>Unit V (DPSP &amp; Duties):</b> Non-justiciable socio-economic goals (Part IV, Art. 36–51) harmonized with Part III; civic Fundamental Duties (Art. 51A).</li>
+        </ul>
+        <div class="plb-sec"><b>Essential Articles:</b> Preamble; Art. 1–4, 5–11, 12, 13, 14–18, 19–22, 23–30, 31A–C, 32, 36–51A, 335, 358–359, 368.</div>
+        <div class="plb-firac"><strong>FIRAC — Kesavananda Bharati v. State of Kerala, (1973) 4 SCC 225:</strong><br>
+        <b>F:</b> Challenge to Kerala land reforms and 24th, 25th &amp; 29th Amendments.<br>
+        <b>I:</b> Is Parliament's Art. 368 amending power unlimited?<br>
+        <b>R:</b> Parliament may amend any part, but cannot destroy the Constitution's 'Basic Structure'.<br>
         <b>A:</b> Judicial review, federalism, secularism, and rule of law are immutable.<br>
-        <b>C:</b> 13-judge bench established the <i>Basic Structure Doctrine</i> (7:6).</div>`
+        <b>C:</b> 13-judge bench (7:6) established the Basic Structure Doctrine.</div>
+        <div class="plb-firac"><strong>FIRAC — Maneka Gandhi v. Union of India, (1978) 1 SCC 248:</strong><br>
+        <b>F:</b> Petitioner's passport was impounded without hearing or reasons.<br>
+        <b>I:</b> Scope of 'procedure established by law' under Art. 21.<br>
+        <b>R:</b> Procedure must be fair, just, and reasonable, linking Art. 14, 19, and 21 (Golden Triangle).<br>
+        <b>A:</b> Arbitrary impounding violated natural justice and personal liberty.<br>
+        <b>C:</b> Expanded Art. 21 into a substantive due process guarantee.</div>
+        <div class="plb-firac"><strong>FIRAC — Justice K.S. Puttaswamy v. Union of India, (2017) 10 SCC 1:</strong><br>
+        <b>F:</b> Aadhaar scheme challenged for infringing privacy.<br>
+        <b>I:</b> Is Right to Privacy a Fundamental Right?<br>
+        <b>R:</b> Privacy is intrinsic to life, dignity, and liberty under Art. 21.<br>
+        <b>A:</b> Earlier contrary rulings overruled.<br>
+        <b>C:</b> Unanimous 9-judge bench affirmed Privacy as fundamental.</div>`
       },
+
+      /* ===================== LLB-104: LAW OF TORTS & CPA ===================== */
       {
-        keys: ['puttaswamy', 'privacy', '21', 'fundamental'],
-        html: `<strong>Constitutional Law — Right to Privacy</strong><br>
-        <i>Essential Provision:</i> Art. 21 (Life &amp; Personal Liberty).
-        <div class="plb-firac"><strong>FIRAC — Justice K.S. Puttaswamy v. Union of India (2017):</strong><br>
-        <b>F:</b> Aadhaar scheme challenged on the ground of violating privacy.<br>
-        <b>I:</b> Is the Right to Privacy a guaranteed Fundamental Right under the Constitution?<br>
-        <b>R:</b> Privacy is intrinsic to human dignity, liberty, and autonomy under Art. 21.<br>
-        <b>A:</b> Earlier rulings (M.P. Sharma, Kharak Singh) were overruled to the extent inconsistent.<br>
-        <b>C:</b> Unanimous 9-judge bench affirmed Privacy as a Fundamental Right.</div>`
+        keys: ['llb-104', '104', 'tort', 'torts', 'injuria', 'damnum', 'strict liability', 'absolute liability', 'negligence', 'defamation', 'mv act', 'motor vehicle', 'consumer', 'cpa', 'ccpa', 'donoghue', 'rylands', 'mc mehta', 'ashby', 'gloucester', 'bhim singh', 'v.p. shantha', 'm.k. gupta', 'd.k. gandhi'],
+        html: `<strong>PAPER – IV | LLB-104: Law of Torts incl. MV Accidents &amp; Consumer Protection</strong>
+        <ul class="plb-unit-list">
+          <li><b>Unit I (Nature &amp; Liability):</b> Civil wrong independent of contract with unliquidated damages. Elements: wrongful act/omission, legal damage, legal remedy. <i>Injuria sine damno</i> is actionable; <i>damnum sine injuria</i> is not.</li>
+          <li><b>Unit II (Defences &amp; No-Fault Doctrines):</b> Volenti non fit injuria, Act of God, inevitable accident, statutory authority. Vicarious liability, Strict Liability (Rylands, with exceptions), Absolute Liability (M.C. Mehta, no exceptions).</li>
+          <li><b>Unit III (Specific Torts):</b> Assault, Battery, False Imprisonment, Malicious Prosecution, Nervous Shock, Digital Torts, Trespass to land, Public/Private Nuisance.</li>
+          <li><b>Unit IV (Movables, MV Act &amp; Defamation):</b> Motor Vehicle accident liability (no-fault/fault compensation), Defamation (libel/slander), Negligence, Injurious Falsehood, Negligent Misstatement, Passing Off, Conspiracy.</li>
+          <li><b>Unit V (Consumer Protection Act, 2019):</b> Defective goods, deficient services, unfair trade practices, CCPA, product liability, e-filing, ADR/mediation, misleading ad penalties, 3-tier Commissions.</li>
+        </ul>
+        <div class="plb-sec"><b>Essential Sections:</b> MV Act 1988 (amended 2019): Sec. 140/164, 165 (MACT), 166; CPA 2019: Sec. 2(7) Consumer, 10 (CCPA), 34/47/58 (Jurisdiction), 82–87 (Product Liability).</div>
+        <div class="plb-firac"><strong>FIRAC — Donoghue v. Stevenson, [1932] AC 562 (HL):</strong><br>
+        <b>F:</b> Decomposed snail in opaque ginger beer bottle injured consumer with no contract.<br>
+        <b>I:</b> Does a manufacturer owe a duty of care to an ultimate consumer?<br>
+        <b>R:</b> Neighbour Principle: take reasonable care to avoid foreseeable harm.<br>
+        <b>A:</b> Sealed bottle precluded intermediate inspection.<br>
+        <b>C:</b> Manufacturer owed a direct duty of care in negligence.</div>
+        <div class="plb-firac"><strong>FIRAC — M.C. Mehta v. Union of India (Oleum Gas Leak), (1987) 1 SCC 395:</strong><br>
+        <b>F:</b> Toxic oleum gas leaked from Shriram Foods in Delhi.<br>
+        <b>I:</b> Liability standard for inherently hazardous enterprises?<br>
+        <b>R:</b> Absolute Liability applies with zero exceptions.<br>
+        <b>A:</b> Enterprise owes a non-delegable duty to community safety.<br>
+        <b>C:</b> Held absolutely liable; compensation scales with enterprise capacity.</div>
+        <div class="plb-firac"><strong>FIRAC — Ashby v. White, (1703) 2 Ld Raym 938:</strong><br>
+        <b>F:</b> Returning officer wrongfully prevented a qualified voter from voting.<br>
+        <b>I:</b> Is violation of a legal right actionable without monetary loss?<br>
+        <b>R:</b> <i>Injuria sine damno</i> &amp; <i>Ubi jus ibi remedium</i>.<br>
+        <b>A:</b> The right to vote is a valuable legal right.<br>
+        <b>C:</b> Action held maintainable despite no financial loss.</div>`
       },
+
+      /* ===================== LLB-105: ENVIRONMENTAL LAW ===================== */
       {
-        keys: ['donoghue', 'tort', 'negligence', '104'],
-        html: `<strong>Law of Torts (LLB-104) — Duty of Care &amp; Negligence</strong>
-        <div class="plb-firac"><strong>FIRAC — Donoghue v. Stevenson [1932]:</strong><br>
-        <b>F:</b> Plaintiff consumed ginger beer containing a decomposed snail and fell ill.<br>
-        <b>I:</b> Does a manufacturer owe a duty of care to an ultimate consumer without a contract?<br>
-        <b>R:</b> Lord Atkin's <i>Neighbour Principle</i>: take reasonable care to avoid foreseeable harm.<br>
-        <b>A:</b> Sealed opaque bottle meant no intermediate inspection was possible.<br>
-        <b>C:</b> Manufacturer owed a direct duty of care in tort.</div>`
+        keys: ['llb-105', '105', 'environment', 'environmental', 'ecology', 'climate', 'ngt', '48a', '51a', 'public trust', 'polluter pays', 'precautionary', 'vellore', 'subhash kumar', 'kamal nath', 'enviro-legal', 'godavarman', 'taj trapezium', 'nagaraja', 'alembic'],
+        html: `<strong>PAPER – V | LLB-105: Environmental Law</strong>
+        <ul class="plb-unit-list">
+          <li><b>Unit I (Ecology &amp; Climate Justice):</b> Environment encompasses water, air, land &amp; living organisms. Covers ecosystems, biosphere, ozone depletion, global warming, climate justice, ancient Indian ethos &amp; bioethics.</li>
+          <li><b>Unit II (Common Law &amp; BNS/BNSS):</b> Tort remedies (trespass, negligence, strict/absolute liability), public nuisance abatement under BNS/BNSS, SRA injunctions, noise rules, AI &amp; war environmental impacts.</li>
+          <li><b>Unit III (Statutes &amp; NGT):</b> Wildlife, Forest, Water, Air, EPA 1986, Biological Diversity Act 2002, Hazardous Waste rules, National Green Tribunal (NGT).</li>
+          <li><b>Unit IV (Constitutional Mandate):</b> State duty (Art. 48A), citizen duty (Art. 51A(g)), Right to wholesome environment (Art. 21), green belt development.</li>
+          <li><b>Unit V (International Regime):</b> Stockholm 1972, UNEP, Ramsar 1971, Bonn, Earth Summit/CBD 1992, Kyoto 1997, UNFCCC, Paris Agreement 2016, UN SDGs.</li>
+        </ul>
+        <div class="plb-sec"><b>Essential Provisions:</b> EPA 1986: Sec. 2(a); NGT Act 2010: Sec. 14–16; Constitution: Art. 21, 31C, 32, 48A, 51A(g), 226; Wildlife Act 1972; Water Act 1974; Air Act 1981; Biological Diversity Act 2002.</div>
+        <div class="plb-firac"><strong>FIRAC — Vellore Citizens Welfare Forum v. Union of India, (1996) 5 SCC 647:</strong><br>
+        <b>F:</b> Tanneries discharged untreated toxic effluent into the Palar River.<br>
+        <b>I:</b> How to balance development with ecological protection?<br>
+        <b>R:</b> Sustainable Development includes <i>Precautionary</i> &amp; <i>Polluter Pays</i> Principles.<br>
+        <b>A:</b> Industries must bear remediation and compensation costs.<br>
+        <b>C:</b> Fines imposed; common effluent treatment plants ordered.</div>
+        <div class="plb-firac"><strong>FIRAC — M.C. Mehta v. Kamal Nath, (1997) 1 SCC 388:</strong><br>
+        <b>F:</b> Motel diverted a river course for private commercial benefit.<br>
+        <b>I:</b> Can the State lease ecologically vital public resources to private parties?<br>
+        <b>R:</b> Public Trust Doctrine: State holds natural resources in trust for the public.<br>
+        <b>A:</b> Diverting a river violated public trust.<br>
+        <b>C:</b> Lease cancelled; ecological restoration ordered.</div>
+        <div class="plb-firac"><strong>FIRAC — Subhash Kumar v. State of Bihar, (1991) 1 SCC 598:</strong><br>
+        <b>F:</b> PIL against industrial slurry discharge polluting the Bokaro River.<br>
+        <b>I:</b> Is pollution-free water and air part of Art. 21?<br>
+        <b>R:</b> Right to Life includes right to enjoy wholesome, pollution-free air and water.<br>
+        <b>A:</b> Any affected citizen may invoke Art. 32 to protect the environment.<br>
+        <b>C:</b> Affirmed environmental protection as a Fundamental Right under Art. 21.</div>`
       }
     ];
 
@@ -3295,7 +3424,7 @@ refreshAll();
       if (match) {
         addMsg(match.html, 'bot');
       } else {
-        addMsg(`I found no exact match for <i>"${text.replace(/</g,'&lt;')}"</i>. Try asking about <strong>syllabus</strong>, <strong>Carlill</strong>, <strong>Mohori Bibee</strong>, <strong>Kesavananda</strong>, <strong>Puttaswamy</strong>, or <strong>Donoghue</strong>.`, 'bot');
+        addMsg(`I found no exact match for <i>"${text.replace(/</g,'&lt;')}"</i>. Try asking for <strong>syllabus</strong>, <strong>LLB-101</strong> to <strong>LLB-105</strong>, or a topic/case like <strong>Carlill</strong>, <strong>Vineeta Sharma</strong>, <strong>Kesavananda</strong>, <strong>Donoghue</strong>, or <strong>Vellore</strong>.`, 'bot');
       }
     }
 
@@ -3326,7 +3455,7 @@ refreshAll();
   </script>
 </div>
 <!-- /PALAMURU LAW BOT -->
-  
+
   
 </body>
 

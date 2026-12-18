@@ -937,6 +937,26 @@
           </div>
 
 		  
+		    <div class="col-lg-3 col-md-6 aos-init aos-animate" data-aos="zoom-in" data-aos-delay="200">
+            <div class="service-item featured">
+              <!--<div class="featured-tag">Featured</div> -->
+			  <a href="Internship_2026_Senior.html" class="read-more">
+              <div class="icon-wrapper">
+			  <i class="bi bi-geo-fill"></i>
+                <!--<i class="bi bi-layout-text-window-reverse"></i>-->
+              </div>
+			  			   <a href="Internship_2026_Senior.html" class="read-more">
+              <h4>Internship 2026(Seniors) Rules and Regulations </h4>
+              <!-- <h4>UI/UX Design</h4>
+              <p>Vestibulum ac diam sit amet quam vehicula elementum sed sit amet dui donec rutrum.</p>
+              <a href="service-details.html" class="read-more">
+                <span>Explore</span>
+                <i class="bi bi-arrow-right"></i>-->
+              </a>
+            </div>
+          </div>
+		  
+		  
 		  </div>
 
         <div class="row mt-5">
@@ -2897,6 +2917,415 @@ refreshAll();
     else init();
   })();
   </script>
+  
+  
+  
+  <!-- ============================================================
+     PALAMURU LAW BOT — Self-Contained Floating Widget + HUD Icon
+     (Scoped under #plb-root so existing styles remain untouched)
+     ============================================================ -->
+<div id="plb-root">
+  <style>
+    #plb-root {
+      --plb-bg: #0b0f19;
+      --plb-panel: #111827;
+      --plb-card: #161f32;
+      --plb-border: rgba(34, 211, 238, 0.28);
+      --plb-cyan: #22d3ee;
+      --plb-gold: #f59e0b;
+      --plb-text: #f1f5f9;
+      --plb-muted: #94a3b8;
+      font-family: 'Raleway', 'Roboto', system-ui, sans-serif;
+      position: fixed;
+      right: 22px;
+      bottom: 84px; /* sits cleanly above Craftivo's #scroll-top button */
+      z-index: 99990;
+    }
+
+    /* ---------- HUD Continuous Scan Sweep Icon Button ---------- */
+    #plb-launcher {
+      position: relative;
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(34, 211, 238, 0.65);
+      background: radial-gradient(circle at center, #0e2238 0%, #070d18 75%);
+      box-shadow: 0 0 22px rgba(34, 211, 238, 0.45), inset 0 0 14px rgba(34, 211, 238, 0.25);
+      cursor: pointer;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    #plb-launcher:hover {
+      transform: scale(1.07);
+      box-shadow: 0 0 32px rgba(34, 211, 238, 0.75), inset 0 0 18px rgba(34, 211, 238, 0.35);
+    }
+    .plb-hud-ring {
+      position: absolute;
+      inset: 3px;
+      border-radius: 50%;
+      border: 1.5px dashed rgba(34, 211, 238, 0.55);
+      animation: plbSpin 9s linear infinite;
+      pointer-events: none;
+    }
+    .plb-hud-sweep {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      background: conic-gradient(from 0deg, rgba(34,211,238,0) 0deg, rgba(34,211,238,0.45) 55deg, rgba(34,211,238,0) 62deg);
+      animation: plbSpin 2.6s linear infinite;
+      pointer-events: none;
+    }
+    .plb-hud-scanline {
+      position: absolute;
+      left: 8px;
+      right: 8px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #22d3ee, transparent);
+      box-shadow: 0 0 8px #22d3ee;
+      animation: plbScanY 2.2s ease-in-out infinite alternate;
+      pointer-events: none;
+    }
+    .plb-hud-label {
+      position: absolute;
+      right: 78px;
+      white-space: nowrap;
+      background: rgba(11, 15, 25, 0.92);
+      color: var(--plb-cyan);
+      border: 1px solid var(--plb-border);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+      pointer-events: none;
+    }
+    @keyframes plbSpin { to { transform: rotate(360deg); } }
+    @keyframes plbScanY { from { top: 14px; opacity: .25; } to { top: 52px; opacity: 1; } }
+
+    /* ---------- Chat Window ---------- */
+    #plb-window {
+      position: fixed;
+      right: 22px;
+      bottom: 164px;
+      width: min(410px, calc(100vw - 32px));
+      height: min(600px, calc(100vh - 190px));
+      background: var(--plb-bg);
+      border: 1px solid var(--plb-border);
+      border-radius: 18px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65), 0 0 24px rgba(34, 211, 238, 0.12);
+      display: none;
+      flex-direction: column;
+      overflow: hidden;
+      color: var(--plb-text);
+    }
+    #plb-window.open { display: flex; }
+
+    .plb-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 14px;
+      background: linear-gradient(135deg, #0f172a 0%, #0b192c 100%);
+      border-bottom: 1px solid var(--plb-border);
+    }
+    .plb-brand { display: flex; align-items: center; gap: 10px; }
+    .plb-brand h4 { margin: 0; font-size: 14px; font-weight: 700; color: #fff; }
+    .plb-brand span { display: block; font-size: 11px; color: var(--plb-cyan); }
+    .plb-close {
+      background: transparent;
+      border: 1px solid rgba(255,255,255,0.16);
+      color: #cbd5e1;
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      line-height: 1;
+    }
+    .plb-close:hover { background: rgba(255,255,255,0.1); color: #fff; }
+
+    .plb-toolbar {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 12px;
+      background: var(--plb-panel);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      overflow-x: auto;
+    }
+    .plb-chip {
+      flex: 0 0 auto;
+      background: rgba(34, 211, 238, 0.1);
+      color: var(--plb-cyan);
+      border: 1px solid rgba(34, 211, 238, 0.3);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .plb-chip:hover, .plb-chip.active {
+      background: var(--plb-cyan);
+      color: #06131f;
+    }
+
+    #plb-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .plb-msg {
+      max-width: 90%;
+      padding: 10px 12px;
+      border-radius: 12px;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .plb-msg.bot {
+      align-self: flex-start;
+      background: var(--plb-card);
+      border: 1px solid rgba(255,255,255,0.08);
+      color: var(--plb-text);
+    }
+    .plb-msg.user {
+      align-self: flex-end;
+      background: linear-gradient(135deg, #0891b2, #2563eb);
+      color: #fff;
+    }
+    .plb-firac {
+      margin-top: 8px;
+      padding: 8px 10px;
+      border-left: 3px solid var(--plb-gold);
+      background: rgba(245, 158, 11, 0.08);
+      border-radius: 6px;
+      font-size: 12px;
+    }
+    .plb-firac strong { color: var(--plb-gold); }
+
+    .plb-input-row {
+      display: flex;
+      gap: 8px;
+      padding: 10px 12px;
+      background: var(--plb-panel);
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    #plb-input {
+      flex: 1;
+      background: #0b1120;
+      border: 1px solid rgba(255,255,255,0.14);
+      color: #fff;
+      border-radius: 10px;
+      padding: 9px 12px;
+      font-size: 13px;
+      outline: none;
+    }
+    #plb-input:focus { border-color: var(--plb-cyan); }
+    #plb-send {
+      background: var(--plb-cyan);
+      color: #06131f;
+      border: none;
+      border-radius: 10px;
+      padding: 0 14px;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    @media (max-width: 575px) {
+      #plb-root { right: 14px; bottom: 74px; }
+      #plb-window { right: 10px; bottom: 150px; }
+      .plb-hud-label { display: none; }
+    }
+  </style>
+
+  <!-- Floating HUD Icon Button -->
+  <button id="plb-launcher" type="button" aria-label="Open Palamuru Law Bot" title="Palamuru Law Bot">
+    <span class="plb-hud-label">Palamuru Law Bot</span>
+    <span class="plb-hud-sweep" aria-hidden="true"></span>
+    <span class="plb-hud-ring" aria-hidden="true"></span>
+    <span class="plb-hud-scanline" aria-hidden="true"></span>
+    <!-- Scales of Justice SVG -->
+    <svg width="34" height="34" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+      <line x1="32" y1="10" x2="32" y2="52" stroke="#22d3ee" stroke-width="2.6" stroke-linecap="round"/>
+      <line x1="18" y1="52" x2="46" y2="52" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="14" y1="20" x2="50" y2="20" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M14 20 L8 34 H20 Z" stroke="#22d3ee" stroke-width="1.8" fill="rgba(34,211,238,0.18)"/>
+      <path d="M50 20 L44 34 H56 Z" stroke="#22d3ee" stroke-width="1.8" fill="rgba(34,211,238,0.18)"/>
+      <circle cx="32" cy="10" r="3" fill="#f59e0b"/>
+    </svg>
+  </button>
+
+  <!-- Chat Window -->
+  <div id="plb-window" role="dialog" aria-label="Palamuru Law Bot">
+    <div class="plb-header">
+      <div class="plb-brand">
+        <svg width="24" height="24" viewBox="0 0 64 64" fill="none">
+          <line x1="32" y1="10" x2="32" y2="52" stroke="#22d3ee" stroke-width="3"/>
+          <line x1="18" y1="52" x2="46" y2="52" stroke="#f59e0b" stroke-width="3.5"/>
+          <line x1="14" y1="20" x2="50" y2="20" stroke="#f59e0b" stroke-width="2.6"/>
+          <path d="M14 20 L8 34 H20 Z" stroke="#22d3ee" stroke-width="2" fill="rgba(34,211,238,0.2)"/>
+          <path d="M50 20 L44 34 H56 Z" stroke="#22d3ee" stroke-width="2" fill="rgba(34,211,238,0.2)"/>
+        </svg>
+        <div>
+          <h4>Palamuru Law Bot</h4>
+          <!--<span>LL.B (3-YDC) • FIRAC Case Assistant</span> -->
+		  <span> Under Process...</span>
+        </div>
+      </div>
+      <button id="plb-close" class="plb-close" type="button" aria-label="Close">&times;</button>
+    </div>
+
+    <div class="plb-toolbar">
+      <button class="plb-chip active" data-q="syllabus">All 6 Semesters</button>
+      <button class="plb-chip" data-q="carlill">Carlill Case</button>
+      <button class="plb-chip" data-q="kesavananda">Kesavananda</button>
+      <button class="plb-chip" data-q="mohori">Mohori Bibee</button>
+      <button class="plb-chip" data-q="puttaswamy">Puttaswamy</button>
+      <button class="plb-chip" data-q="donoghue">Donoghue</button>
+    </div>
+
+    <div id="plb-messages">
+      <div class="plb-msg bot">
+      <!-- Hi Everyone..!!! Myself Anvesh Kumar Aavula.. Welcome to <strong>Palamuru Law Bot</strong>! Ask me about any subject from the Palamuru University LL.B (3-YDC) syllabus (Sem I–VI), essential sections, or landmark cases in <strong>FIRAC format</strong>. -->
+	    Hi Everyone..!!!<br> Myself Anvesh Kumar Aavula..<br> Welcome to <strong> Palamuru University LL.B (3-YDC), University College Of Law, Mahabubnagar</strong> <br> Currently.., Palamuru Law Bot is Under Process.. Will be Updated Shortly..
+		<!-- <strong>Palamuru Law Bot</strong>! Ask me about any subject from the Palamuru University LL.B (3-YDC) syllabus (Sem I–VI), essential sections, or landmark cases in <strong>FIRAC format</strong>. -->
+      </div>
+    </div>
+
+    <form id="plb-form" class="plb-input-row">
+      <input id="plb-input" type="text" placeholder="Ask a topic, section, or case name..." autocomplete="off" />
+      <button id="plb-send" type="submit">Send</button>
+    </form>
+  </div>
+
+  <script>
+  (function () {
+    const KB = [
+      {
+        keys: ['syllabus', 'semester', 'sem', 'subjects', 'all'],
+        html: `<strong>Palamuru University LL.B (3-YDC) Syllabus:</strong><br>
+        • <b>Sem I:</b> Contracts-I, Family Law-I (Hindu), Constitutional Law-I, Torts &amp; Consumer, Environmental Law.<br>
+        • <b>Sem II:</b> Contracts-II, Family Law-II (Muslim), Constitutional Law-II, Law of Crimes (BNS 2023), Evidence (BSA 2023).<br>
+        • <b>Sem III:</b> Jurisprudence, Property, Administrative, Company, Labour Law-I.<br>
+        • <b>Sem IV:</b> Labour Law-II, Public Int. Law, Interpretation of Statutes, Land Laws (Bhu Bharati 2025), IPR.<br>
+        • <b>Sem V:</b> CPC &amp; Limitation, BNSS 2023 &amp; JJ Act, Banking &amp; NI Act, ADR, Professional Ethics.<br>
+        • <b>Sem VI:</b> Taxation (Income Tax Act 2025 &amp; GST), IT Law &amp; DPDP 2023, Optional (Women/HR/Securities), DPC, Moot Courts.`
+      },
+      {
+        keys: ['carlill', 'contract', 'offer', 'acceptance', '101'],
+        html: `<strong>Law of Contracts-I (LLB-101) — General Offer</strong><br>
+        <i>Essential Sections:</i> Sec. 2(a) Offer, 2(b) Acceptance, 2(h) Contract, Sec. 8 Performance of conditions.
+        <div class="plb-firac"><strong>FIRAC — Carlill v. Carbolic Smoke Ball Co. [1893]:</strong><br>
+        <b>F:</b> Co. promised £100 to anyone catching flu after using its smoke ball; Mrs. Carlill used it and fell ill.<br>
+        <b>I:</b> Was the ad a binding general offer to the world at large?<br>
+        <b>R:</b> Unilateral general offers can be accepted by performing conditions without prior notice.<br>
+        <b>A:</b> £1000 deposit showed intent to be bound; compliance constituted valid acceptance.<br>
+        <b>C:</b> Company held liable to pay £100.</div>`
+      },
+      {
+        keys: ['mohori', 'minor', 'capacity', 'void', '11'],
+        html: `<strong>Capacity of Parties — Minor's Agreement</strong><br>
+        <i>Essential Section:</i> Sec. 11, Indian Contract Act, 1872.
+        <div class="plb-firac"><strong>FIRAC — Mohori Bibee v. Dharmodas Ghose (1903):</strong><br>
+        <b>F:</b> A minor mortgaged his property for a loan; the lender sued to recover.<br>
+        <b>I:</b> Is a minor's agreement voidable or void ab initio?<br>
+        <b>R:</b> Under Sec. 11, a person incompetent to contract cannot form a valid agreement.<br>
+        <b>A:</b> Because a minor lacks contractual capacity, no obligation arises at all.<br>
+        <b>C:</b> Mortgage declared <i>void ab initio</i>; restitution refused.</div>`
+      },
+      {
+        keys: ['kesavananda', 'constitution', 'basic structure', '368', '103'],
+        html: `<strong>Constitutional Law-I (LLB-103) — Basic Structure Doctrine</strong><br>
+        <i>Essential Provision:</i> Art. 368 (Amendment power), Art. 13.
+        <div class="plb-firac"><strong>FIRAC — Kesavananda Bharati v. State of Kerala (1973):</strong><br>
+        <b>F:</b> Kerala land reform laws were challenged along with the 24th, 25th &amp; 29th Amendments.<br>
+        <b>I:</b> Can Parliament amend any part of the Constitution, including Fundamental Rights?<br>
+        <b>R:</b> Art. 368 permits amendment, but not destruction of the Constitution's basic structure.<br>
+        <b>A:</b> Judicial review, federalism, secularism, and rule of law are immutable.<br>
+        <b>C:</b> 13-judge bench established the <i>Basic Structure Doctrine</i> (7:6).</div>`
+      },
+      {
+        keys: ['puttaswamy', 'privacy', '21', 'fundamental'],
+        html: `<strong>Constitutional Law — Right to Privacy</strong><br>
+        <i>Essential Provision:</i> Art. 21 (Life &amp; Personal Liberty).
+        <div class="plb-firac"><strong>FIRAC — Justice K.S. Puttaswamy v. Union of India (2017):</strong><br>
+        <b>F:</b> Aadhaar scheme challenged on the ground of violating privacy.<br>
+        <b>I:</b> Is the Right to Privacy a guaranteed Fundamental Right under the Constitution?<br>
+        <b>R:</b> Privacy is intrinsic to human dignity, liberty, and autonomy under Art. 21.<br>
+        <b>A:</b> Earlier rulings (M.P. Sharma, Kharak Singh) were overruled to the extent inconsistent.<br>
+        <b>C:</b> Unanimous 9-judge bench affirmed Privacy as a Fundamental Right.</div>`
+      },
+      {
+        keys: ['donoghue', 'tort', 'negligence', '104'],
+        html: `<strong>Law of Torts (LLB-104) — Duty of Care &amp; Negligence</strong>
+        <div class="plb-firac"><strong>FIRAC — Donoghue v. Stevenson [1932]:</strong><br>
+        <b>F:</b> Plaintiff consumed ginger beer containing a decomposed snail and fell ill.<br>
+        <b>I:</b> Does a manufacturer owe a duty of care to an ultimate consumer without a contract?<br>
+        <b>R:</b> Lord Atkin's <i>Neighbour Principle</i>: take reasonable care to avoid foreseeable harm.<br>
+        <b>A:</b> Sealed opaque bottle meant no intermediate inspection was possible.<br>
+        <b>C:</b> Manufacturer owed a direct duty of care in tort.</div>`
+      }
+    ];
+
+    const launcher = document.getElementById('plb-launcher');
+    const win = document.getElementById('plb-window');
+    const closeBtn = document.getElementById('plb-close');
+    const form = document.getElementById('plb-form');
+    const input = document.getElementById('plb-input');
+    const messages = document.getElementById('plb-messages');
+
+    function addMsg(html, who) {
+      const div = document.createElement('div');
+      div.className = 'plb-msg ' + who;
+      div.innerHTML = html;
+      messages.appendChild(div);
+      messages.scrollTop = messages.scrollHeight;
+    }
+
+    function reply(text) {
+      const q = text.toLowerCase();
+      const match = KB.find(item => item.keys.some(k => q.includes(k)));
+      if (match) {
+        addMsg(match.html, 'bot');
+      } else {
+        addMsg(`I found no exact match for <i>"${text.replace(/</g,'&lt;')}"</i>. Try asking about <strong>syllabus</strong>, <strong>Carlill</strong>, <strong>Mohori Bibee</strong>, <strong>Kesavananda</strong>, <strong>Puttaswamy</strong>, or <strong>Donoghue</strong>.`, 'bot');
+      }
+    }
+
+    launcher.addEventListener('click', () => {
+      win.classList.toggle('open');
+      if (win.classList.contains('open')) input.focus();
+    });
+    closeBtn.addEventListener('click', () => win.classList.remove('open'));
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const val = input.value.trim();
+      if (!val) return;
+      addMsg(val.replace(/</g,'&lt;'), 'user');
+      input.value = '';
+      setTimeout(() => reply(val), 180);
+    });
+
+    document.querySelectorAll('#plb-root .plb-chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#plb-root .plb-chip').forEach(c => c.classList.remove('active'));
+        btn.classList.add('active');
+        addMsg(btn.textContent, 'user');
+        setTimeout(() => reply(btn.dataset.q), 160);
+      });
+    });
+  })();
+  </script>
+</div>
+<!-- /PALAMURU LAW BOT -->
   
   
 </body>
